@@ -1,0 +1,69 @@
+{
+  "format": "afb-fmm-q-private/1",
+  "problem": "fmm_q",
+  "title": "FMM?",
+  "design_version": "v2.8",
+  "submission_file": "submissions/fmm_q.cpp",
+  "resources": {
+    "threads": 8,
+    "time_limit_s": 90.0,
+    "hello_timeout_ms": 500.0,
+    "memory_limit_mb": 1024,
+    "oracle_memory_budget_mb": 384,
+    "oracle_peak_target_mb": 512,
+    "anchor_watchdog_initial_s": 1800.0,
+    "anchor_watchdog_s": 3600.0,
+    "scene_jobs": 1,
+    "compile_flags": ["-std=gnu++20", "-O3", "-march=native", "-fopenmp", "-pipe"]
+  },
+  "scoring": {
+    "exponent_p": 0.58,
+    "time_floor_s": 1e-4,
+    "p99_factor": 3.5,
+    "max_node_factor": 10.0,
+    "formula": "S_k = 100 * r_k^p / (r_k^p + c_k^p), r_k = T_ref_k / max(T_sub_k, 1e-4)"
+  },
+  "public_specimens": [
+    {"id": "specimen_1", "regime": "R2", "tier": "S", "N": 4096, "Dp": 8,  "C": 16, "Q": 4, "tol": 1e-3, "seed": 20261101, "enable_patches": false, "open_loop": false, "closed_loop": false},
+    {"id": "specimen_2", "regime": "R5", "tier": "S", "N": 4096, "Dp": 8,  "C": 16, "Q": 5, "tol": 2e-3, "seed": 20261102, "enable_patches": false, "open_loop": true,  "closed_loop": false},
+    {"id": "specimen_3", "regime": "R1", "tier": "S", "N": 4096, "Dp": 8,  "C": 16, "Q": 4, "tol": 1e-3, "seed": 20261103, "enable_patches": false, "open_loop": false, "closed_loop": false},
+    {"id": "specimen_4", "regime": "R6", "tier": "S", "N": 4096, "Dp": 8,  "C": 16, "Q": 4, "tol": 1e-3, "seed": 20261104, "enable_patches": true,  "patch_indices": [1, 3], "open_loop": false, "closed_loop": false},
+    {"id": "specimen_5", "regime": "R4", "tier": "S", "N": 4096, "Dp": 8,  "C": 16, "Q": 4, "tol": 1e-3, "seed": 20261105, "enable_patches": false, "open_loop": false, "closed_loop": false},
+    {"id": "specimen_6", "regime": "R3", "tier": "S", "N": 4096, "Dp": 8,  "C": 16, "Q": 4, "tol": 1e-3, "seed": 20261106, "enable_patches": true,  "patch_indices": [1, 3], "open_loop": false, "closed_loop": false},
+    {"id": "specimen_7", "regime": "R8", "tier": "S", "N": 4096, "Dp": 12, "C": 48, "Q": 4, "tol": 1e-3, "seed": 20261107, "enable_patches": false, "open_loop": false, "closed_loop": false},
+    {"id": "specimen_8", "regime": "R7", "tier": "S", "N": 4096, "Dp": 8,  "C": 16, "Q": 5, "tol": 1e-3, "seed": 20261108, "enable_patches": true,  "patch_indices": [1, 3], "open_loop": false, "closed_loop": true}
+  ],
+  "official_slots": [
+    {"id": "slot_01", "regime": "R1", "tier": "A", "N": 12288, "Dp": 8,  "C": 16, "Q": 4,  "tol": 2e-4, "c_k_initial": 12.0, "seed": 710101, "enable_patches": false, "open_loop": false, "closed_loop": false},
+    {"id": "slot_02", "regime": "R1", "tier": "B", "N": 28672, "Dp": 8,  "C": 16, "Q": 8,  "tol": 1e-3, "c_k_initial": 22.0, "seed": 710102, "enable_patches": false, "open_loop": false, "closed_loop": false},
+    {"id": "slot_03", "regime": "R1", "tier": "C", "N": 45056, "Dp": 10, "C": 16, "Q": 10, "tol": 2e-3, "c_k_initial": 36.0, "seed": 710103, "enable_patches": false, "open_loop": false, "closed_loop": false},
+
+    {"id": "slot_04", "regime": "R2", "tier": "A", "N": 12288, "Dp": 8,  "C": 16, "Q": 4,  "tol": 2e-4, "c_k_initial": 12.0, "seed": 710201, "enable_patches": false, "open_loop": false, "closed_loop": false},
+    {"id": "slot_05", "regime": "R2", "tier": "B", "N": 28672, "Dp": 8,  "C": 16, "Q": 8,  "tol": 1e-3, "c_k_initial": 22.0, "seed": 710202, "enable_patches": false, "open_loop": false, "closed_loop": false},
+    {"id": "slot_06", "regime": "R2", "tier": "C", "N": 45056, "Dp": 8,  "C": 16, "Q": 12, "tol": 2e-3, "c_k_initial": 36.0, "seed": 710203, "enable_patches": false, "open_loop": false, "closed_loop": false},
+
+    {"id": "slot_07", "regime": "R3", "tier": "A", "N": 12288, "Dp": 8,  "C": 16, "Q": 4,  "tol": 2e-4, "c_k_initial": 12.0, "seed": 710301, "enable_patches": false, "open_loop": false, "closed_loop": false},
+    {"id": "slot_08", "regime": "R3", "tier": "B", "N": 24576, "Dp": 8,  "C": 16, "Q": 8,  "tol": 1e-3, "c_k_initial": 22.0, "seed": 710302, "enable_patches": true,  "num_patches": 3, "open_loop": false, "closed_loop": false},
+    {"id": "slot_09", "regime": "R3", "tier": "C", "N": 40960, "Dp": 8,  "C": 16, "Q": 10, "tol": 2e-3, "c_k_initial": 36.0, "seed": 710303, "enable_patches": true,  "num_patches": 3, "open_loop": false, "closed_loop": false},
+
+    {"id": "slot_10", "regime": "R4", "tier": "A", "N": 12288, "Dp": 8,  "C": 16, "Q": 3,  "tol": 2e-4, "c_k_initial": 12.0, "seed": 710401, "enable_patches": false, "open_loop": false, "closed_loop": false},
+    {"id": "slot_11", "regime": "R4", "tier": "B", "N": 24576, "Dp": 8,  "C": 16, "Q": 6,  "tol": 1e-3, "c_k_initial": 22.0, "seed": 710402, "enable_patches": false, "open_loop": false, "closed_loop": false},
+    {"id": "slot_12", "regime": "R4", "tier": "C", "N": 40960, "Dp": 8,  "C": 16, "Q": 8,  "tol": 2e-3, "c_k_initial": 36.0, "seed": 710403, "enable_patches": false, "open_loop": false, "closed_loop": false},
+
+    {"id": "slot_13", "regime": "R5", "tier": "A", "N": 14336, "Dp": 8,  "C": 16, "Q": 4,  "tol": 2e-4, "c_k_initial": 12.0, "seed": 710501, "enable_patches": false, "open_loop": false, "closed_loop": false},
+    {"id": "slot_14", "regime": "R5", "tier": "B", "N": 28672, "Dp": 8,  "C": 16, "Q": 8,  "tol": 1e-3, "c_k_initial": 22.0, "seed": 710502, "enable_patches": false, "open_loop": false, "closed_loop": false},
+    {"id": "slot_15", "regime": "R5", "tier": "C", "N": 45056, "Dp": 8,  "C": 16, "Q": 10, "tol": 3e-3, "c_k_initial": 36.0, "seed": 710503, "enable_patches": false, "open_loop": true,  "closed_loop": false},
+
+    {"id": "slot_16", "regime": "R6", "tier": "A", "N": 12288, "Dp": 8,  "C": 16, "Q": 4,  "tol": 2e-4, "c_k_initial": 12.0, "seed": 710601, "enable_patches": false, "open_loop": false, "closed_loop": false},
+    {"id": "slot_17", "regime": "R6", "tier": "B", "N": 24576, "Dp": 8,  "C": 16, "Q": 8,  "tol": 1e-3, "c_k_initial": 22.0, "seed": 710602, "enable_patches": true,  "num_patches": 3, "open_loop": false, "closed_loop": false},
+    {"id": "slot_18", "regime": "R6", "tier": "C", "N": 40960, "Dp": 8,  "C": 16, "Q": 10, "tol": 2e-3, "c_k_initial": 36.0, "seed": 710603, "enable_patches": true,  "num_patches": 3, "open_loop": false, "closed_loop": false},
+
+    {"id": "slot_19", "regime": "R7", "tier": "A", "N": 12288, "Dp": 8,  "C": 16, "Q": 4,  "tol": 2e-4, "c_k_initial": 12.0, "seed": 710701, "enable_patches": false, "open_loop": false, "closed_loop": false},
+    {"id": "slot_20", "regime": "R7", "tier": "B", "N": 24576, "Dp": 8,  "C": 24, "Q": 7,  "tol": 1e-3, "c_k_initial": 22.0, "seed": 710702, "enable_patches": true,  "num_patches": 3, "open_loop": false, "closed_loop": true},
+    {"id": "slot_21", "regime": "R7", "tier": "C", "N": 40960, "Dp": 8,  "C": 24, "Q": 8,  "tol": 1e-3, "c_k_initial": 36.0, "seed": 710703, "enable_patches": true,  "num_patches": 3, "open_loop": false, "closed_loop": true},
+
+    {"id": "slot_22", "regime": "R8", "tier": "A", "N": 12288, "Dp": 12, "C": 48, "Q": 4,  "tol": 2e-4, "c_k_initial": 10.0, "seed": 710801, "enable_patches": false, "open_loop": false, "closed_loop": false},
+    {"id": "slot_23", "regime": "R8", "tier": "B", "N": 20480, "Dp": 12, "C": 48, "Q": 6,  "tol": 1e-3, "c_k_initial": 10.0, "seed": 710802, "enable_patches": false, "open_loop": false, "closed_loop": false},
+    {"id": "slot_24", "regime": "R8", "tier": "C", "N": 24576, "Dp": 12, "C": 64, "Q": 8,  "tol": 2e-3, "c_k_initial": 12.0, "seed": 710803, "enable_patches": false, "open_loop": false, "closed_loop": false}
+  ]
+}

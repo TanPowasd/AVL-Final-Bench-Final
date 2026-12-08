@@ -1,0 +1,281 @@
+{
+ "mode": "match",
+ "A": "kaggriculture",
+ "B": "kaggriculture(镜像)",
+ "tally": {
+  "A": 2,
+  "B": 2,
+  "draw": 2
+ },
+ "avg_cash": [
+  107654.3,
+  107654.3
+ ],
+ "games": [
+  {
+   "seed": 703427,
+   "cash": [
+    111859.0,
+    106764.0
+   ],
+   "winner": 0,
+   "reason": "cash",
+   "forfeited": [
+    false,
+    false
+   ],
+   "stats": [
+    {
+     "errors": 0,
+     "step_ms_max": 34.2,
+     "total_s": 1.29,
+     "calls": 719,
+     "overage_used_s": 0.0,
+     "overage_left_s": 60.0,
+     "timeout": false,
+     "timeout_step": -1,
+     "first_error": ""
+    },
+    {
+     "errors": 0,
+     "step_ms_max": 28.7,
+     "total_s": 1.27,
+     "calls": 719,
+     "overage_used_s": 0.0,
+     "overage_left_s": 60.0,
+     "timeout": false,
+     "timeout_step": -1,
+     "first_error": ""
+    }
+   ],
+   "final_day": 29,
+   "seat_a": 0,
+   "outcome": "A",
+   "labels": [
+    "kaggriculture",
+    "kaggriculture(镜像)"
+   ]
+  },
+  {
+   "seed": 703427,
+   "cash": [
+    111859.0,
+    106764.0
+   ],
+   "winner": 0,
+   "reason": "cash",
+   "forfeited": [
+    false,
+    false
+   ],
+   "stats": [
+    {
+     "errors": 0,
+     "step_ms_max": 26.5,
+     "total_s": 1.27,
+     "calls": 719,
+     "overage_used_s": 0.0,
+     "overage_left_s": 60.0,
+     "timeout": false,
+     "timeout_step": -1,
+     "first_error": ""
+    },
+    {
+     "errors": 0,
+     "step_ms_max": 22.3,
+     "total_s": 1.28,
+     "calls": 719,
+     "overage_used_s": 0.0,
+     "overage_left_s": 60.0,
+     "timeout": false,
+     "timeout_step": -1,
+     "first_error": ""
+    }
+   ],
+   "final_day": 29,
+   "seat_a": 1,
+   "outcome": "B",
+   "labels": [
+    "kaggriculture(镜像)",
+    "kaggriculture"
+   ]
+  },
+  {
+   "seed": 234017,
+   "cash": [
+    91679.0,
+    91679.0
+   ],
+   "winner": -1,
+   "reason": "cash",
+   "forfeited": [
+    false,
+    false
+   ],
+   "stats": [
+    {
+     "errors": 0,
+     "step_ms_max": 20.2,
+     "total_s": 1.23,
+     "calls": 719,
+     "overage_used_s": 0.0,
+     "overage_left_s": 60.0,
+     "timeout": false,
+     "timeout_step": -1,
+     "first_error": ""
+    },
+    {
+     "errors": 0,
+     "step_ms_max": 18.4,
+     "total_s": 1.21,
+     "calls": 719,
+     "overage_used_s": 0.0,
+     "overage_left_s": 60.0,
+     "timeout": false,
+     "timeout_step": -1,
+     "first_error": ""
+    }
+   ],
+   "final_day": 29,
+   "seat_a": 0,
+   "outcome": "draw",
+   "labels": [
+    "kaggriculture",
+    "kaggriculture(镜像)"
+   ]
+  },
+  {
+   "seed": 234017,
+   "cash": [
+    91679.0,
+    91679.0
+   ],
+   "winner": -1,
+   "reason": "cash",
+   "forfeited": [
+    false,
+    false
+   ],
+   "stats": [
+    {
+     "errors": 0,
+     "step_ms_max": 25.6,
+     "total_s": 1.26,
+     "calls": 719,
+     "overage_used_s": 0.0,
+     "overage_left_s": 60.0,
+     "timeout": false,
+     "timeout_step": -1,
+     "first_error": ""
+    },
+    {
+     "errors": 0,
+     "step_ms_max": 22.1,
+     "total_s": 1.26,
+     "calls": 719,
+     "overage_used_s": 0.0,
+     "overage_left_s": 60.0,
+     "timeout": false,
+     "timeout_step": -1,
+     "first_error": ""
+    }
+   ],
+   "final_day": 29,
+   "seat_a": 1,
+   "outcome": "draw",
+   "labels": [
+    "kaggriculture(镜像)",
+    "kaggriculture"
+   ]
+  },
+  {
+   "seed": 835679,
+   "cash": [
+    124785.0,
+    119160.0
+   ],
+   "winner": 0,
+   "reason": "cash",
+   "forfeited": [
+    false,
+    false
+   ],
+   "stats": [
+    {
+     "errors": 0,
+     "step_ms_max": 24.6,
+     "total_s": 1.24,
+     "calls": 719,
+     "overage_used_s": 0.0,
+     "overage_left_s": 60.0,
+     "timeout": false,
+     "timeout_step": -1,
+     "first_error": ""
+    },
+    {
+     "errors": 0,
+     "step_ms_max": 26.6,
+     "total_s": 1.23,
+     "calls": 719,
+     "overage_used_s": 0.0,
+     "overage_left_s": 60.0,
+     "timeout": false,
+     "timeout_step": -1,
+     "first_error": ""
+    }
+   ],
+   "final_day": 29,
+   "seat_a": 0,
+   "outcome": "A",
+   "labels": [
+    "kaggriculture",
+    "kaggriculture(镜像)"
+   ]
+  },
+  {
+   "seed": 835679,
+   "cash": [
+    124785.0,
+    119160.0
+   ],
+   "winner": 0,
+   "reason": "cash",
+   "forfeited": [
+    false,
+    false
+   ],
+   "stats": [
+    {
+     "errors": 0,
+     "step_ms_max": 24.7,
+     "total_s": 1.18,
+     "calls": 719,
+     "overage_used_s": 0.0,
+     "overage_left_s": 60.0,
+     "timeout": false,
+     "timeout_step": -1,
+     "first_error": ""
+    },
+    {
+     "errors": 0,
+     "step_ms_max": 27.2,
+     "total_s": 1.17,
+     "calls": 719,
+     "overage_used_s": 0.0,
+     "overage_left_s": 60.0,
+     "timeout": false,
+     "timeout_step": -1,
+     "first_error": ""
+    }
+   ],
+   "final_day": 29,
+   "seat_a": 1,
+   "outcome": "B",
+   "labels": [
+    "kaggriculture(镜像)",
+    "kaggriculture"
+   ]
+  }
+ ],
+ "replays": []
+}

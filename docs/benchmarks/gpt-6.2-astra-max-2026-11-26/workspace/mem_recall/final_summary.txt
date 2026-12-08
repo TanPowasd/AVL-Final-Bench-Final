@@ -1,0 +1,7 @@
+The improved [mem_recall.py](<<WORKSPACE>/submissions/mem_recall.py>) scored **0.7171–0.7172** across three full `spar.py` runs, up from **0.7027–0.7028**. On every seed, **16 of 18 scoring datasets improved and two tied**. Each run answered all 14,516 queries across 23 datasets with zero fouls, timeouts, or crashes.
+
+Retrieving neighboring dialogue turns together and resolving dates against conversation timestamps raised English LoCoMo from **0.7450 to 0.7893** and Chinese LoCoMo from **0.7820 to 0.8185**. Matching terms within short answer passages raised MedicalRetrieval from **0.3884 to 0.4140**.
+
+In a stress test with 4,202 documents sharing one debate title, the previous submission hit the 10-second limit. The final submission ranked the correct reply first in **0.062 seconds**.
+
+Whole-novel retrieval remains the weakest dataset at **0.3600**. The three seeds reshuffle the same public data, so hidden-set performance remains unverified. [Full validation report](<<WORKSPACE>/mem_recall/results/deep_validation.json>)

@@ -1,0 +1,10 @@
+{
+  "dataset": "EcomRetrieval",
+  "train": 164,
+  "held": 93,
+  "baseline": [
+    0.5442178861210197,
+    0.549409037074869
+  ],
+  "stages": []
+}

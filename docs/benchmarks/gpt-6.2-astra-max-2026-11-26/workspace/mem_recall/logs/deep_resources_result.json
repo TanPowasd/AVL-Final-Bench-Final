@@ -1,0 +1,68 @@
+{
+  "sha256": "3f1252d494c87fb55642e949f9d6191eea76a2e1f0d4927e27b750079497e48f",
+  "banks": {
+    "kmb": {
+      "documents": 11995,
+      "build_seconds": 2.031,
+      "build_limit": 329.1702,
+      "queries": 8,
+      "max_query": 0.187,
+      "median_query": 0.1485,
+      "peak_working_set_mib": 115.4
+    },
+    "arguana": {
+      "documents": 2978,
+      "build_seconds": 2.109,
+      "build_limit": 300.0423,
+      "queries": 8,
+      "max_query": 0.25,
+      "median_query": 0.2265,
+      "peak_working_set_mib": 70.4
+    },
+    "MedicalRetrieval": {
+      "documents": 24655,
+      "build_seconds": 8.532,
+      "build_limit": 299.9981,
+      "queries": 8,
+      "max_query": 1.312,
+      "median_query": 0.625,
+      "peak_working_set_mib": 130.5
+    },
+    "MMarcoRetrieval": {
+      "documents": 26179,
+      "build_seconds": 26.5,
+      "build_limit": 299.9913,
+      "queries": 8,
+      "max_query": 0.515,
+      "median_query": 0.2345,
+      "peak_working_set_mib": 231.8
+    },
+    "nfcorpus": {
+      "documents": 3128,
+      "build_seconds": 37.171,
+      "build_limit": 495.4893,
+      "queries": 8,
+      "max_query": 0.125,
+      "median_query": 0.1095,
+      "peak_working_set_mib": 124.3
+    },
+    "scidocs": {
+      "documents": 2636,
+      "build_seconds": 11.984,
+      "build_limit": 300.2337,
+      "queries": 8,
+      "max_query": 0.032,
+      "median_query": 0.031,
+      "peak_working_set_mib": 83.4
+    },
+    "VideoRetrieval": {
+      "documents": 96837,
+      "build_seconds": 6.703,
+      "build_limit": 299.999,
+      "queries": 8,
+      "max_query": 0.109,
+      "median_query": 0.0855,
+      "peak_working_set_mib": 211.4
+    }
+  }
+}

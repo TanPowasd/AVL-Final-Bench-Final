@@ -1,0 +1,22 @@
+{
+  "src": "..\\submissions\\minimum_effort.cpp",
+  "cases": [
+    {
+      "name": "mixed_420_18.in",
+      "id": "mixed_420_18.in",
+      "subtask": 0,
+      "points": 0.0,
+      "time_limit_ms": 2000,
+      "memory_limit_mb": 128,
+      "is_sample": true,
+      "time_ms": 1765.62,
+      "wall_ms": 1801.11,
+      "mem_mb": 8.7,
+      "verdict": "AC",
+      "raw_earned": 0.0,
+      "efficiency": 0.3237,
+      "earned": 0.0,
+      "msg": "Matched (896139114)"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "scoring_version": "scoring_v2",
+  "official": false,
+  "max_score": 100,
+  "mine": "response_trial",
+  "seed_count": 2,
+  "seeds": [
+    2021617,
+    520939
+  ],
+  "rows": [
+    {
+      "opp": "greedy",
+      "score": 98.9624805927447,
+      "w": 4,
+      "d": 0,
+      "l": 0,
+      "mine_cash": 204569.75,
+      "opp_cash": 4669.25,
+      "sec": 12.7,
+      "games": 4
+    }
+  ]
+}

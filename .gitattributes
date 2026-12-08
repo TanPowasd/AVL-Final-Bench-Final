@@ -1,0 +1,9 @@
+# Preserve exact bytes across Windows/Linux/macOS so frozen_files, manifest.json, and SHA256SUMS never drift.
+contestant/** -text
+organizer/** -text
+docs/benchmarks/** -text
+*.gz binary
+*.xz binary
+*.zip binary
+*.png binary
+*.bin binary

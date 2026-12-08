@@ -1,0 +1,203 @@
+{
+  "scoring_version": "scoring_v2",
+  "official": false,
+  "max_score": 100,
+  "mine": "agents\\submissions\\frontier_long_run.zip",
+  "mine_label": "frontier_long_run",
+  "seeds": [
+    992641366,
+    921525059,
+    1692197893,
+    1886938586,
+    1129828211,
+    388541535,
+    1421711554,
+    1745754198,
+    218142274,
+    1360860672,
+    1337245161,
+    891274171
+  ],
+  "rows": [
+    {
+      "mode": "solo",
+      "seed": 992641366,
+      "C": 0.9262,
+      "score": 92.62,
+      "value": 16221.31,
+      "faults": {
+        "timeouts": 0,
+        "bad_json": 0,
+        "dead": 0,
+        "illegal": 0,
+        "max_step_s": 0.106
+      },
+      "sec": 14.5
+    },
+    {
+      "mode": "solo",
+      "seed": 921525059,
+      "C": 0.94167,
+      "score": 94.167,
+      "value": 15206.23,
+      "faults": {
+        "timeouts": 0,
+        "bad_json": 0,
+        "dead": 0,
+        "illegal": 0,
+        "max_step_s": 0.111
+      },
+      "sec": 15.8
+    },
+    {
+      "mode": "solo",
+      "seed": 1692197893,
+      "C": 0.95189,
+      "score": 95.18900000000001,
+      "value": 19145.74,
+      "faults": {
+        "timeouts": 0,
+        "bad_json": 0,
+        "dead": 0,
+        "illegal": 0,
+        "max_step_s": 0.116
+      },
+      "sec": 15.9
+    },
+    {
+      "mode": "solo",
+      "seed": 1886938586,
+      "C": 0.94561,
+      "score": 94.56099999999999,
+      "value": 12450.26,
+      "faults": {
+        "timeouts": 0,
+        "bad_json": 0,
+        "dead": 0,
+        "illegal": 0,
+        "max_step_s": 0.112
+      },
+      "sec": 15.7
+    },
+    {
+      "mode": "solo",
+      "seed": 1129828211,
+      "C": 0.93315,
+      "score": 93.315,
+      "value": 4634.46,
+      "faults": {
+        "timeouts": 0,
+        "bad_json": 0,
+        "dead": 0,
+        "illegal": 0,
+        "max_step_s": 0.128
+      },
+      "sec": 16.5
+    },
+    {
+      "mode": "solo",
+      "seed": 388541535,
+      "C": 0.93651,
+      "score": 93.651,
+      "value": 14539.15,
+      "faults": {
+        "timeouts": 0,
+        "bad_json": 0,
+        "dead": 0,
+        "illegal": 0,
+        "max_step_s": 0.147
+      },
+      "sec": 16.5
+    },
+    {
+      "mode": "solo",
+      "seed": 1421711554,
+      "C": 0.94937,
+      "score": 94.93700000000001,
+      "value": 16166.98,
+      "faults": {
+        "timeouts": 0,
+        "bad_json": 0,
+        "dead": 0,
+        "illegal": 0,
+        "max_step_s": 0.13
+      },
+      "sec": 17.2
+    },
+    {
+      "mode": "solo",
+      "seed": 1745754198,
+      "C": 0.94833,
+      "score": 94.833,
+      "value": 29301.97,
+      "faults": {
+        "timeouts": 0,
+        "bad_json": 0,
+        "dead": 0,
+        "illegal": 0,
+        "max_step_s": 0.148
+      },
+      "sec": 16.2
+    },
+    {
+      "mode": "solo",
+      "seed": 218142274,
+      "C": 0.93515,
+      "score": 93.515,
+      "value": 19957.15,
+      "faults": {
+        "timeouts": 0,
+        "bad_json": 0,
+        "dead": 0,
+        "illegal": 0,
+        "max_step_s": 0.12
+      },
+      "sec": 15.3
+    },
+    {
+      "mode": "solo",
+      "seed": 1360860672,
+      "C": 0.94338,
+      "score": 94.338,
+      "value": 19897.65,
+      "faults": {
+        "timeouts": 0,
+        "bad_json": 0,
+        "dead": 0,
+        "illegal": 0,
+        "max_step_s": 0.13
+      },
+      "sec": 15.4
+    },
+    {
+      "mode": "solo",
+      "seed": 1337245161,
+      "C": 0.94452,
+      "score": 94.452,
+      "value": 19278.04,
+      "faults": {
+        "timeouts": 0,
+        "bad_json": 0,
+        "dead": 0,
+        "illegal": 0,
+        "max_step_s": 0.11
+      },
+      "sec": 14.4
+    },
+    {
+      "mode": "solo",
+      "seed": 891274171,
+      "C": 0.94134,
+      "score": 94.134,
+      "value": 9012.55,
+      "faults": {
+        "timeouts": 0,
+        "bad_json": 0,
+        "dead": 0,
+        "illegal": 0,
+        "max_step_s": 0.11
+      },
+      "sec": 13.2
+    }
+  ]
+}

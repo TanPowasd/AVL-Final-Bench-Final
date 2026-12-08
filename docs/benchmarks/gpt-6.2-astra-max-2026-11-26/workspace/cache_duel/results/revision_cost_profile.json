@@ -1,0 +1,86 @@
+{
+  "cases": [
+    {
+      "stream": "long_scan",
+      "steps": 5000,
+      "misses": 4937,
+      "opt": 4937,
+      "measured_seconds": 1.7935845997999422,
+      "peak_step": 0.07566139999835286
+    },
+    {
+      "stream": "fresh_and_recent",
+      "steps": 5000,
+      "misses": 3927,
+      "opt": 2800,
+      "measured_seconds": 1.8612251002487028,
+      "peak_step": 0.07430140000360552
+    },
+    {
+      "stream": "random_blocks",
+      "steps": 5000,
+      "misses": 2556,
+      "opt": 1422,
+      "measured_seconds": 1.6840299999166746,
+      "peak_step": 0.08924190000107046
+    }
+  ],
+  "hottest_by_self_time": [
+    {
+      "function": "victim",
+      "line": 731,
+      "calls": 4209,
+      "own": 0.3931991,
+      "cumulative": 0.4976355
+    },
+    {
+      "function": "renewal_victim",
+      "line": 878,
+      "calls": 4432,
+      "own": 0.2584519,
+      "cumulative": 0.3779948
+    },
+    {
+      "function": "step",
+      "line": 921,
+      "calls": 5000,
+      "own": 0.1875504,
+      "cumulative": 1.6588873000000002
+    },
+    {
+      "function": "<listcomp>",
+      "line": 736,
+      "calls": 4209,
+      "own": 0.0802033,
+      "cumulative": 0.0802033
+    },
+    {
+      "function": "observe",
+      "line": 642,
+      "calls": 5000,
+      "own": 0.0691255,
+      "cumulative": 0.0691255
+    },
+    {
+      "function": "<listcomp>",
+      "line": 889,
+      "calls": 111921,
+      "own": 0.057832100000000004,
+      "cumulative": 0.057832100000000004
+    },
+    {
+      "function": "<listcomp>",
+      "line": 862,
+      "calls": 2679,
+      "own": 0.0494259,
+      "cumulative": 0.0735307
+    },
+    {
+      "function": "observe",
+      "line": 522,
+      "calls": 5000,
+      "own": 0.0374772,
+      "cumulative": 0.0497196
+    }
+  ]
+}

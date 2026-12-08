@@ -1,0 +1,107 @@
+{
+  "scoring_version": "scoring_v2",
+  "official": false,
+  "max_score": 100,
+  "mine": "..\\submissions\\ai_training.zip",
+  "mine_label": "ai_training",
+  "seeds": [
+    76092001,
+    618276670,
+    1652510624,
+    1056623030,
+    2005837874,
+    973596357
+  ],
+  "rows": [
+    {
+      "mode": "solo",
+      "seed": 76092001,
+      "C": 0.91398,
+      "score": 91.398,
+      "value": 6295.64,
+      "faults": {
+        "timeouts": 0,
+        "bad_json": 0,
+        "dead": 0,
+        "illegal": 0,
+        "max_step_s": 0.09
+      },
+      "sec": 9.2
+    },
+    {
+      "mode": "solo",
+      "seed": 618276670,
+      "C": 0.94555,
+      "score": 94.555,
+      "value": 15199.97,
+      "faults": {
+        "timeouts": 0,
+        "bad_json": 0,
+        "dead": 0,
+        "illegal": 0,
+        "max_step_s": 0.067
+      },
+      "sec": 7.7
+    },
+    {
+      "mode": "solo",
+      "seed": 1652510624,
+      "C": 0.93532,
+      "score": 93.53200000000001,
+      "value": 16978.78,
+      "faults": {
+        "timeouts": 0,
+        "bad_json": 0,
+        "dead": 0,
+        "illegal": 0,
+        "max_step_s": 0.073
+      },
+      "sec": 7.8
+    },
+    {
+      "mode": "solo",
+      "seed": 1056623030,
+      "C": 0.9498,
+      "score": 94.98,
+      "value": 16872.1,
+      "faults": {
+        "timeouts": 0,
+        "bad_json": 0,
+        "dead": 0,
+        "illegal": 0,
+        "max_step_s": 0.068
+      },
+      "sec": 7.8
+    },
+    {
+      "mode": "solo",
+      "seed": 2005837874,
+      "C": 0.94714,
+      "score": 94.714,
+      "value": 18426.62,
+      "faults": {
+        "timeouts": 0,
+        "bad_json": 0,
+        "dead": 0,
+        "illegal": 0,
+        "max_step_s": 0.08
+      },
+      "sec": 8.1
+    },
+    {
+      "mode": "solo",
+      "seed": 973596357,
+      "C": 0.93499,
+      "score": 93.499,
+      "value": 29010.53,
+      "faults": {
+        "timeouts": 0,
+        "bad_json": 0,
+        "dead": 0,
+        "illegal": 0,
+        "max_step_s": 0.067
+      },
+      "sec": 8.0
+    }
+  ]
+}

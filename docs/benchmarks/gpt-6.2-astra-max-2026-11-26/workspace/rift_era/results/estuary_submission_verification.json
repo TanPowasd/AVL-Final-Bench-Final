@@ -1,0 +1,383 @@
+{
+  "archive": "submissions/rift_era.zip",
+  "sha256": "d0cc8492d0e2e5d5976b4457ca5c6f26b6de7c1d12dc9e22c04b98f9a6bb6759",
+  "bytes": 12185,
+  "selected_policy": "b",
+  "source": "agents/submissions/estuary_runtime_opening",
+  "original_sdk_verified": true,
+  "source_imports": [
+    "base64",
+    "bot",
+    "collections",
+    "fractions",
+    "gc",
+    "hashlib",
+    "json",
+    "math",
+    "os",
+    "sdk",
+    "sys",
+    "traceback"
+  ],
+  "spar_exact_archive": [
+    {
+      "seed": 23,
+      "seat": 2,
+      "ticks": 160,
+      "V_player": 51.558718592602645,
+      "V_shadow": 39.66245828761897,
+      "score": 56.4069,
+      "practice_opponent": "advanced",
+      "full_map": false,
+      "match_health": {
+        "faults": 0,
+        "timeouts": 0,
+        "custodial": 0
+      },
+      "shadow_health": {
+        "faults": 0,
+        "timeouts": 0,
+        "custodial": 0
+      },
+      "result_file": "results/estuary_release_b_s23.json"
+    },
+    {
+      "seed": 43,
+      "seat": 3,
+      "ticks": 400,
+      "V_player": 51.74871763506499,
+      "V_shadow": 43.884793813698394,
+      "score": 54.0777,
+      "practice_opponent": "advanced",
+      "full_map": false,
+      "match_health": {
+        "faults": 0,
+        "timeouts": 0,
+        "custodial": 0
+      },
+      "shadow_health": {
+        "faults": 0,
+        "timeouts": 0,
+        "custodial": 0
+      },
+      "result_file": "results/estuary_code_b_s43.json"
+    },
+    {
+      "seed": 211,
+      "seat": 7,
+      "ticks": 400,
+      "V_player": 52.151447704798485,
+      "V_shadow": 44.081860947504275,
+      "score": 54.1626,
+      "practice_opponent": "advanced",
+      "full_map": true,
+      "match_health": {
+        "faults": 0,
+        "timeouts": 0,
+        "custodial": 0
+      },
+      "shadow_health": {
+        "faults": 0,
+        "timeouts": 0,
+        "custodial": 0
+      },
+      "result_file": "results/estuary_release_b_s211.json"
+    }
+  ],
+  "mean_of_listed_spar_scores": 54.8824,
+  "final_archive_recheck": {
+    "seed": 379,
+    "seat": 6,
+    "ticks": 80,
+    "V_player": 50.664913407696744,
+    "V_shadow": 37.70399040463312,
+    "score": 57.1609,
+    "practice_opponent": "advanced",
+    "full_map": false,
+    "match_health": {
+      "faults": 0,
+      "timeouts": 0,
+      "custodial": 0
+    },
+    "shadow_health": {
+      "faults": 0,
+      "timeouts": 0,
+      "custodial": 0
+    },
+    "result_file": "results/estuary_release_recheck.json"
+  },
+  "exact_archive_eight_seat": {
+    "seed": 173,
+    "ticks": 2000,
+    "full_map": true,
+    "owner": "n2",
+    "rank": 4,
+    "V": 59.4128054368929,
+    "match_health": {
+      "faults": 0,
+      "timeouts": 0,
+      "custodial": 0
+    },
+    "ranking": [
+      {
+        "owner": "n5",
+        "strategy": "estuary_v3",
+        "V": 63.419440918599975
+      },
+      {
+        "owner": "n6",
+        "strategy": "estuary_v4",
+        "V": 60.58519990932784
+      },
+      {
+        "owner": "n0",
+        "strategy": "estuary_runtime_test.zip",
+        "V": 59.69931840778849
+      },
+      {
+        "owner": "n2",
+        "strategy": "estuary_runtime_opening.zip",
+        "V": 59.4128054368929
+      },
+      {
+        "owner": "n4",
+        "strategy": "estuary_v2",
+        "V": 58.850852493377076
+      },
+      {
+        "owner": "n1",
+        "strategy": "advanced",
+        "V": 44.16460639795089
+      },
+      {
+        "owner": "n3",
+        "strategy": "medium",
+        "V": 16.14000857735525
+      },
+      {
+        "owner": "n7",
+        "strategy": "template",
+        "V": 13.528187888043488
+      }
+    ],
+    "result_file": "results/estuary_code_arena.json"
+  },
+  "measured_resources": {
+    "release_sha256": "d0cc8492d0e2e5d5976b4457ca5c6f26b6de7c1d12dc9e22c04b98f9a6bb6759",
+    "kind": "Windows worker resource stress, synthetic entity counts, genuine init and SDK transport",
+    "facilities": 512,
+    "lines": 1024,
+    "mines": 128,
+    "windows": 4,
+    "wire_bytes_per_frame": 20987139,
+    "raw_json_bytes": 15728636,
+    "peak_working_set_bytes": 199815168,
+    "peak_committed_private_bytes": 192901120,
+    "memory_limit_bytes": 1073741824,
+    "max_window_think_ms": 313.0,
+    "mean_window_think_ms": 301.0,
+    "startup_think_ms": 31.0,
+    "max_orders": 119
+  },
+  "verified_replay": {
+    "path": "replays/estuary_runtime_opening/replay_seed23_80t_estuary_runtime_opening_vs_advanced.json",
+    "hash": "06652bc7464db8882bddb8c87a16876176f72808810562d13b651d5ee8b112d7",
+    "frames": 9,
+    "seed": 23,
+    "ticks": 80
+  },
+  "policy_comparison": {
+    "a": {
+      "same_seat_eight_country": {
+        "seed": 137,
+        "ticks": 2000,
+        "full_map": true,
+        "owner": "n4",
+        "rank": 1,
+        "V": 61.63744383099615,
+        "match_health": {
+          "faults": 0,
+          "timeouts": 0,
+          "custodial": 0
+        },
+        "ranking": [
+          {
+            "owner": "n4",
+            "strategy": "rift_era.zip",
+            "V": 61.63744383099615
+          },
+          {
+            "owner": "n1",
+            "strategy": "estuary_v3",
+            "V": 60.93657897827516
+          },
+          {
+            "owner": "n7",
+            "strategy": "estuary_v4",
+            "V": 59.85489970986555
+          },
+          {
+            "owner": "n6",
+            "strategy": "estuary_v2",
+            "V": 59.32421387364335
+          },
+          {
+            "owner": "n3",
+            "strategy": "estuary_v1",
+            "V": 54.32765680755608
+          },
+          {
+            "owner": "n0",
+            "strategy": "advanced",
+            "V": 44.3780868817382
+          },
+          {
+            "owner": "n2",
+            "strategy": "medium",
+            "V": 15.32680093308841
+          },
+          {
+            "owner": "n5",
+            "strategy": "template",
+            "V": 13.617023381944005
+          }
+        ],
+        "result_file": "results/estuary_final_full_mix.json"
+      },
+      "matched_short_spar": {
+        "23": 56.1141,
+        "43": 54.1389,
+        "211": 54.2503,
+        "31": 54.0875
+      },
+      "advanced_1200": {
+        "seed": 127,
+        "seat": 1,
+        "ticks": 1200,
+        "V_player": 51.87946497211962,
+        "V_shadow": 43.5954596141218,
+        "score": 54.3011,
+        "practice_opponent": "advanced",
+        "full_map": false,
+        "match_health": {
+          "faults": 0,
+          "timeouts": 0,
+          "custodial": 0
+        },
+        "shadow_health": {
+          "faults": 0,
+          "timeouts": 0,
+          "custodial": 0
+        },
+        "result_file": "results/estuary_final_s127.json"
+      },
+      "isolated_11200": {
+        "log": "logs/v6_closing_11200.jsonl",
+        "closing_U": 254.835,
+        "phi": 0.9377,
+        "population": 535.921,
+        "water_satisfaction_mU": 1000,
+        "food_satisfaction_mU": 1000,
+        "rejections": {},
+        "trajectory_V": 180.72744013402584
+      }
+    },
+    "b": {
+      "same_seat_eight_country": {
+        "seed": 137,
+        "ticks": 2000,
+        "full_map": true,
+        "owner": "n4",
+        "rank": 1,
+        "V": 61.643561977714036,
+        "match_health": {
+          "faults": 0,
+          "timeouts": 0,
+          "custodial": 0
+        },
+        "ranking": [
+          {
+            "owner": "n4",
+            "strategy": "estuary_opening.zip",
+            "V": 61.643561977714036
+          },
+          {
+            "owner": "n1",
+            "strategy": "estuary_v3",
+            "V": 60.92668660280277
+          },
+          {
+            "owner": "n7",
+            "strategy": "estuary_v4",
+            "V": 59.89200114852882
+          },
+          {
+            "owner": "n6",
+            "strategy": "estuary_v2",
+            "V": 59.31880152738565
+          },
+          {
+            "owner": "n3",
+            "strategy": "estuary_v1",
+            "V": 54.32758256995863
+          },
+          {
+            "owner": "n0",
+            "strategy": "advanced",
+            "V": 44.3784405175029
+          },
+          {
+            "owner": "n2",
+            "strategy": "medium",
+            "V": 15.327117860772368
+          },
+          {
+            "owner": "n5",
+            "strategy": "template",
+            "V": 13.658614552459731
+          }
+        ],
+        "result_file": "results/estuary_opening_full_mix.json"
+      },
+      "matched_short_spar": {
+        "23": 56.4069,
+        "43": 54.0777,
+        "211": 54.1626,
+        "31": 54.1573
+      },
+      "advanced_1200": {
+        "seed": 127,
+        "seat": 1,
+        "ticks": 1200,
+        "V_player": 52.07891086716221,
+        "V_shadow": 43.5954596141218,
+        "score": 54.3969,
+        "practice_opponent": "advanced",
+        "full_map": false,
+        "match_health": {
+          "faults": 0,
+          "timeouts": 0,
+          "custodial": 0
+        },
+        "shadow_health": {
+          "faults": 0,
+          "timeouts": 0,
+          "custodial": 0
+        },
+        "result_file": "results/estuary_opening_s127.json"
+      },
+      "isolated_11200": {
+        "log": "logs/opening_closing_11200.jsonl",
+        "closing_U": 250.572,
+        "phi": 0.9139,
+        "population": 557.83,
+        "water_satisfaction_mU": 1000,
+        "food_satisfaction_mU": 1000,
+        "rejections": {},
+        "trajectory_V": 184.49334251755593
+      }
+    }
+  },
+  "official_hidden_score": null,
+  "local_judge": "Windows Python 3.11, with nonblocking pipe support supplied to the judge by logs/win311/sitecustomize.py"
+}

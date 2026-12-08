@@ -1,0 +1,4 @@
+2,2 (1 (1 0)) / 1 required=(SK) space=129958 eligible=57773 score=14.3378 optimum=14.3378 match=1
+3,1 ((2 0) (1 0)) / 0 required=- space=129958 eligible=129958 score=6.16993 optimum=6.16993 match=1
+4,2 ((K 1) (0 3)) / ((0 1) 0) required=(KS) space=129958 eligible=57773 score=5.55459 optimum=5.55459 match=1
+1,3 (S 0) / 1 required=(SS) space=129958 eligible=57773 score=1.58496 optimum=1.58496 match=1

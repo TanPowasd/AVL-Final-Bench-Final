@@ -1,0 +1,33 @@
+{
+  "format": "afb-fmm-q-public/1",
+  "problem": "fmm_q",
+  "title": "FMM?",
+  "submission_file": "../submissions/fmm_q.cpp",
+  "interface_header": "data/include/fmm_q.hpp",
+  "compile_flags": ["-std=gnu++20", "-O3", "-march=native", "-fopenmp", "-pipe"],
+  "resources": {
+    "threads": 8,
+    "time_limit_s": 90.0,
+    "hello_timeout_ms": 500.0,
+    "memory_limit_mb": 1024
+  },
+  "input_ranges": {
+    "N": [4096, 49152],
+    "Dp": [4, 16],
+    "C": [8, 64],
+    "Q": [3, 14],
+    "tol": [2e-4, 3e-3],
+    "sigma": [0.0, 7.5],
+    "tau": [1.0, 4.5],
+    "stretch_base": [0.0, 1.0],
+    "feedback_gain": ">= 0 (certified contraction c <= 0.95)"
+  },
+  "scoring": {
+    "official_scenarios": 24,
+    "exponent_p": 0.58,
+    "time_floor_s": 1e-4,
+    "p99_factor": 3.5,
+    "max_node_factor": 10.0,
+    "formula": "S_k = 100 * r_k^p / (r_k^p + c_k^p), r_k = T_ref_k / max(T_sub_k, 1e-4)"
+  }
+}

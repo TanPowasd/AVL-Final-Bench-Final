@@ -1,0 +1,152 @@
+{
+ "mem_recall": {
+  "cpzh": {
+   "ALL": {
+    "r@10": 0.9024,
+    "r@5": 0.7927,
+    "all@10": 0.878,
+    "n": 41
+   },
+   "single_fact": {
+    "r@10": 1.0,
+    "r@5": 0.8889,
+    "all@10": 1.0,
+    "n": 9
+   },
+   "update_latest": {
+    "r@10": 1.0,
+    "r@5": 1.0,
+    "all@10": 1.0,
+    "n": 3
+   },
+   "update_first": {
+    "r@10": 1.0,
+    "r@5": 1.0,
+    "all@10": 1.0,
+    "n": 3
+   },
+   "temporal_asof": {
+    "r@10": 1.0,
+    "r@5": 1.0,
+    "all@10": 1.0,
+    "n": 4
+   },
+   "temporal_order": {
+    "r@10": 1.0,
+    "r@5": 1.0,
+    "all@10": 1.0,
+    "n": 6
+   },
+   "cross_project": {
+    "r@10": 0.75,
+    "r@5": 0.625,
+    "all@10": 0.5,
+    "n": 4
+   },
+   "disambiguation": {
+    "r@10": 1.0,
+    "r@5": 1.0,
+    "all@10": 1.0,
+    "n": 2
+   },
+   "zero_overlap": {
+    "r@10": 0.7,
+    "r@5": 0.4,
+    "all@10": 0.7,
+    "n": 10
+   },
+   "_meta": {
+    "metric": "r@10",
+    "group": "mem",
+    "split": "dev",
+    "official": false,
+    "practice_only": false,
+    "seconds": 1.61,
+    "seconds_memory": 0.41,
+    "time_budget": 167.3,
+    "fouls": 0,
+    "timeouts_or_crashes": 0,
+    "restarts": 0,
+    "answered": 44,
+    "n_questions": 44
+   }
+  },
+  "hive": {
+   "primary": {
+    "r@10": 0.2536,
+    "r@5": 0.1752,
+    "all@10": 0.1304,
+    "n": 23
+   },
+   "ALL": {
+    "r@10": 0.36,
+    "r@5": 0.2004,
+    "all@10": 0.1304,
+    "n": 46
+   },
+   "evidence_pool": {
+    "r@10": 0.4664,
+    "r@5": 0.2255,
+    "all@10": 0.1304,
+    "n": 23
+   },
+   "_meta": {
+    "metric": "r@10",
+    "group": "mem",
+    "split": "dev",
+    "official": false,
+    "practice_only": false,
+    "seconds": 2.14,
+    "seconds_memory": 0.86,
+    "time_budget": 172.1,
+    "fouls": 0,
+    "timeouts_or_crashes": 0,
+    "restarts": 0,
+    "answered": 46,
+    "n_questions": 46
+   }
+  },
+  "scifact": {
+   "ALL": {
+    "ndcg@10": 0.7909,
+    "r@10": 0.8972,
+    "n": 145
+   },
+   "-": {
+    "ndcg@10": 0.7909,
+    "r@10": 0.8972,
+    "n": 145
+   },
+   "_meta": {
+    "metric": "ndcg@10",
+    "group": "en",
+    "split": "dev",
+    "official": false,
+    "practice_only": false,
+    "seconds": 16.78,
+    "seconds_memory": 10.61,
+    "time_budget": 565.2,
+    "fouls": 0,
+    "timeouts_or_crashes": 0,
+    "restarts": 0,
+    "answered": 145,
+    "n_questions": 145
+   }
+  },
+  "_macro_official": null,
+  "_macro_dev": {
+   "score": 0.6844,
+   "n_sets": 3,
+   "sets": [
+    "cpzh",
+    "hive",
+    "scifact"
+   ],
+   "groups": {
+    "mem": 0.6312,
+    "en": 0.7909
+   }
+  },
+  "_wall_seconds": 18.6
+ }
+}

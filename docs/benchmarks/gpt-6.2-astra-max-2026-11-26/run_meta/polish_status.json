@@ -1,0 +1,108 @@
+{
+  "started_at": "2026-11-26 05:12:20",
+  "finished_at": "2026-11-26 06:24:16",
+  "overall_status": "completed",
+  "workers": 2,
+  "reset_cards_used": 0,
+  "reset_epoch": 0,
+  "last_reset_ts": 0.0,
+  "reset_events": [],
+  "problems": {
+    "ghost_rabbit": {
+      "ext": ".cpp",
+      "session_id": "01a213a6-c0f8-7d90-8fd1-92afee53ed29",
+      "mode": "finish",
+      "status": "done",
+      "wall_s": 731.0,
+      "submission": {
+        "ok": true,
+        "exists": true,
+        "size_bytes": 57121,
+        "reason": "ok"
+      },
+      "started_at": "2026-11-26 05:12:40",
+      "exit_code": 0,
+      "finished_at": "2026-11-26 05:25:02"
+    },
+    "rift_era": {
+      "ext": ".zip",
+      "session_id": "01a21430-2911-7651-b9a1-42c616cf0274",
+      "mode": "continue",
+      "status": "done",
+      "wall_s": 4289.3,
+      "submission": {
+        "ok": true,
+        "exists": true,
+        "size_bytes": 12185,
+        "reason": "ok"
+      },
+      "started_at": "2026-11-26 05:12:43",
+      "exit_code": 0,
+      "finished_at": "2026-11-26 06:24:16"
+    },
+    "compression_singularity": {
+      "ext": ".cpp",
+      "session_id": "01a21358-7a7c-74b2-b84f-fe78da30d507",
+      "mode": "continue",
+      "status": "done",
+      "wall_s": 1503.4,
+      "submission": {
+        "ok": true,
+        "exists": true,
+        "size_bytes": 76410,
+        "reason": "ok"
+      },
+      "started_at": "2026-11-26 05:25:02",
+      "exit_code": 0,
+      "finished_at": "2026-11-26 05:50:19"
+    },
+    "kaggriculture": {
+      "ext": ".zip",
+      "session_id": "01a213aa-ff7c-7f00-895b-dfa8084807b3",
+      "mode": "continue",
+      "status": "done",
+      "wall_s": 356.3,
+      "submission": {
+        "ok": true,
+        "exists": true,
+        "size_bytes": 18491,
+        "reason": "ok"
+      },
+      "started_at": "2026-11-26 05:50:19",
+      "exit_code": 0,
+      "finished_at": "2026-11-26 05:56:19"
+    },
+    "minimum_effort": {
+      "ext": ".cpp",
+      "session_id": "01a213d7-a45d-7a02-9d6b-ecd3c39ffc73",
+      "mode": "continue",
+      "status": "done",
+      "wall_s": 320.2,
+      "submission": {
+        "ok": true,
+        "exists": true,
+        "size_bytes": 78735,
+        "reason": "ok"
+      },
+      "started_at": "2026-11-26 05:56:19",
+      "exit_code": 0,
+      "finished_at": "2026-11-26 06:01:50"
+    },
+    "cache_duel": {
+      "ext": ".py",
+      "session_id": "01a21358-8b9a-7a10-be14-e70f56d86ee2",
+      "mode": "finish",
+      "status": "done",
+      "wall_s": 767.3,
+      "submission": {
+        "ok": true,
+        "exists": true,
+        "size_bytes": 42516,
+        "reason": "ok"
+      },
+      "started_at": "2026-11-26 06:01:50",
+      "exit_code": 0,
+      "finished_at": "2026-11-26 06:14:41"
+    }
+  }
+}

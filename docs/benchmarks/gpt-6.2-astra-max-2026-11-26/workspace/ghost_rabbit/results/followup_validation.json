@@ -1,0 +1,734 @@
+{
+  "submission": "../submissions/ghost_rabbit.cpp",
+  "sha256": "536aa3dfff6d497dd5641c8651259619125c0213da0c7af1849624e60b6b9229",
+  "incumbent_sha256": "4318739ce20b7bd567d3571f9690fc7fab8b5d452b4b343acbaba1101a2b0277",
+  "rate": "1/2",
+  "official": {
+    "incumbent": {
+      "captures": 585,
+      "games": 585,
+      "mean_score": 100.0,
+      "verdicts": {
+        "AC": 585
+      },
+      "median_capture_turn": 56,
+      "peak_cpu_ms": 156.25,
+      "peak_memory_mib": 7.98
+    },
+    "final": {
+      "captures": 585,
+      "games": 585,
+      "mean_score": 100.0,
+      "verdicts": {
+        "AC": 585
+      },
+      "median_capture_turn": 56,
+      "peak_cpu_ms": 125.0,
+      "peak_memory_mib": 8.02
+    },
+    "newly_captured": 0,
+    "newly_escaped": 0,
+    "by_opponent": {
+      "P1_BasicEscape": {
+        "incumbent": {
+          "captures": 195,
+          "games": 195,
+          "mean_score": 100.0,
+          "verdicts": {
+            "AC": 195
+          },
+          "median_capture_turn": 60,
+          "peak_cpu_ms": 93.75,
+          "peak_memory_mib": 7.87
+        },
+        "final": {
+          "captures": 195,
+          "games": 195,
+          "mean_score": 100.0,
+          "verdicts": {
+            "AC": 195
+          },
+          "median_capture_turn": 60,
+          "peak_cpu_ms": 109.38,
+          "peak_memory_mib": 7.88
+        }
+      },
+      "P2_PrimeGreedy": {
+        "incumbent": {
+          "captures": 195,
+          "games": 195,
+          "mean_score": 100.0,
+          "verdicts": {
+            "AC": 195
+          },
+          "median_capture_turn": 76,
+          "peak_cpu_ms": 156.25,
+          "peak_memory_mib": 7.88
+        },
+        "final": {
+          "captures": 195,
+          "games": 195,
+          "mean_score": 100.0,
+          "verdicts": {
+            "AC": 195
+          },
+          "median_capture_turn": 76,
+          "peak_cpu_ms": 109.38,
+          "peak_memory_mib": 7.89
+        }
+      },
+      "P3_LiteBelief": {
+        "incumbent": {
+          "captures": 195,
+          "games": 195,
+          "mean_score": 100.0,
+          "verdicts": {
+            "AC": 195
+          },
+          "median_capture_turn": 34,
+          "peak_cpu_ms": 93.75,
+          "peak_memory_mib": 7.98
+        },
+        "final": {
+          "captures": 195,
+          "games": 195,
+          "mean_score": 100.0,
+          "verdicts": {
+            "AC": 195
+          },
+          "median_capture_turn": 34,
+          "peak_cpu_ms": 125.0,
+          "peak_memory_mib": 8.02
+        }
+      }
+    },
+    "incumbent_report": "20261126-032531-127800/spar.json",
+    "final_report": "20261126-051420-221400/spar.json",
+    "seeds": "290001..290192 and 20261101..20261103",
+    "singularity": true
+  },
+  "held_out": {
+    "incumbent": {
+      "captures": 241,
+      "games": 336,
+      "mean_score": 71.7262,
+      "verdicts": {
+        "AC": 241,
+        "WA": 94,
+        "TLE": 1
+      },
+      "median_capture_turn": 110,
+      "peak_cpu_ms": 5125.0,
+      "peak_memory_mib": 10.84
+    },
+    "final": {
+      "captures": 250,
+      "games": 336,
+      "mean_score": 74.4048,
+      "verdicts": {
+        "AC": 250,
+        "WA": 86
+      },
+      "median_capture_turn": 117.0,
+      "peak_cpu_ms": 3031.25,
+      "peak_memory_mib": 10.9
+    },
+    "newly_captured": 22,
+    "newly_escaped": 13,
+    "by_opponent": {
+      "burrow": {
+        "incumbent": {
+          "captures": 0,
+          "games": 48,
+          "mean_score": 0.0,
+          "verdicts": {
+            "WA": 48
+          },
+          "median_capture_turn": null,
+          "peak_cpu_ms": 3593.75,
+          "peak_memory_mib": 9.38
+        },
+        "final": {
+          "captures": 0,
+          "games": 48,
+          "mean_score": 0.0,
+          "verdicts": {
+            "WA": 48
+          },
+          "median_capture_turn": null,
+          "peak_cpu_ms": 2437.5,
+          "peak_memory_mib": 10.66
+        }
+      },
+      "clearance": {
+        "incumbent": {
+          "captures": 24,
+          "games": 24,
+          "mean_score": 100.0,
+          "verdicts": {
+            "AC": 24
+          },
+          "median_capture_turn": 103.0,
+          "peak_cpu_ms": 328.12,
+          "peak_memory_mib": 8.89
+        },
+        "final": {
+          "captures": 24,
+          "games": 24,
+          "mean_score": 100.0,
+          "verdicts": {
+            "AC": 24
+          },
+          "median_capture_turn": 103.0,
+          "peak_cpu_ms": 281.25,
+          "peak_memory_mib": 9.12
+        }
+      },
+      "movinghome": {
+        "incumbent": {
+          "captures": 16,
+          "games": 24,
+          "mean_score": 66.6667,
+          "verdicts": {
+            "WA": 7,
+            "AC": 16,
+            "TLE": 1
+          },
+          "median_capture_turn": 197.5,
+          "peak_cpu_ms": 5125.0,
+          "peak_memory_mib": 10.67
+        },
+        "final": {
+          "captures": 19,
+          "games": 24,
+          "mean_score": 79.1667,
+          "verdicts": {
+            "AC": 19,
+            "WA": 5
+          },
+          "median_capture_turn": 188,
+          "peak_cpu_ms": 2062.5,
+          "peak_memory_mib": 10.2
+        }
+      },
+      "orbit": {
+        "incumbent": {
+          "captures": 23,
+          "games": 24,
+          "mean_score": 95.8333,
+          "verdicts": {
+            "AC": 23,
+            "WA": 1
+          },
+          "median_capture_turn": 257,
+          "peak_cpu_ms": 640.62,
+          "peak_memory_mib": 7.96
+        },
+        "final": {
+          "captures": 24,
+          "games": 24,
+          "mean_score": 100.0,
+          "verdicts": {
+            "AC": 24
+          },
+          "median_capture_turn": 268.0,
+          "peak_cpu_ms": 1093.75,
+          "peak_memory_mib": 9.07
+        }
+      },
+      "patrol": {
+        "incumbent": {
+          "captures": 19,
+          "games": 24,
+          "mean_score": 79.1667,
+          "verdicts": {
+            "AC": 19,
+            "WA": 5
+          },
+          "median_capture_turn": 24,
+          "peak_cpu_ms": 828.12,
+          "peak_memory_mib": 7.98
+        },
+        "final": {
+          "captures": 19,
+          "games": 24,
+          "mean_score": 79.1667,
+          "verdicts": {
+            "AC": 19,
+            "WA": 5
+          },
+          "median_capture_turn": 24,
+          "peak_cpu_ms": 1046.88,
+          "peak_memory_mib": 7.95
+        }
+      },
+      "sentinel": {
+        "incumbent": {
+          "captures": 20,
+          "games": 24,
+          "mean_score": 83.3333,
+          "verdicts": {
+            "AC": 20,
+            "WA": 4
+          },
+          "median_capture_turn": 294.5,
+          "peak_cpu_ms": 2921.88,
+          "peak_memory_mib": 10.84
+        },
+        "final": {
+          "captures": 19,
+          "games": 24,
+          "mean_score": 79.1667,
+          "verdicts": {
+            "WA": 5,
+            "AC": 19
+          },
+          "median_capture_turn": 286,
+          "peak_cpu_ms": 3031.25,
+          "peak_memory_mib": 10.9
+        }
+      },
+      "shadow": {
+        "incumbent": {
+          "captures": 23,
+          "games": 24,
+          "mean_score": 95.8333,
+          "verdicts": {
+            "AC": 23,
+            "WA": 1
+          },
+          "median_capture_turn": 173,
+          "peak_cpu_ms": 703.12,
+          "peak_memory_mib": 9.14
+        },
+        "final": {
+          "captures": 23,
+          "games": 24,
+          "mean_score": 95.8333,
+          "verdicts": {
+            "AC": 23,
+            "WA": 1
+          },
+          "median_capture_turn": 173,
+          "peak_cpu_ms": 812.5,
+          "peak_memory_mib": 9.14
+        }
+      },
+      "shelter": {
+        "incumbent": {
+          "captures": 20,
+          "games": 48,
+          "mean_score": 41.6667,
+          "verdicts": {
+            "AC": 20,
+            "WA": 28
+          },
+          "median_capture_turn": 341.0,
+          "peak_cpu_ms": 1734.38,
+          "peak_memory_mib": 8.52
+        },
+        "final": {
+          "captures": 26,
+          "games": 48,
+          "mean_score": 54.1667,
+          "verdicts": {
+            "AC": 26,
+            "WA": 22
+          },
+          "median_capture_turn": 295.5,
+          "peak_cpu_ms": 1234.38,
+          "peak_memory_mib": 8.61
+        }
+      },
+      "sprint": {
+        "incumbent": {
+          "captures": 24,
+          "games": 24,
+          "mean_score": 100.0,
+          "verdicts": {
+            "AC": 24
+          },
+          "median_capture_turn": 32.0,
+          "peak_cpu_ms": 125.0,
+          "peak_memory_mib": 8.1
+        },
+        "final": {
+          "captures": 24,
+          "games": 24,
+          "mean_score": 100.0,
+          "verdicts": {
+            "AC": 24
+          },
+          "median_capture_turn": 32.0,
+          "peak_cpu_ms": 109.38,
+          "peak_memory_mib": 8.13
+        }
+      },
+      "switchback": {
+        "incumbent": {
+          "captures": 24,
+          "games": 24,
+          "mean_score": 100.0,
+          "verdicts": {
+            "AC": 24
+          },
+          "median_capture_turn": 109.5,
+          "peak_cpu_ms": 281.25,
+          "peak_memory_mib": 8.64
+        },
+        "final": {
+          "captures": 24,
+          "games": 24,
+          "mean_score": 100.0,
+          "verdicts": {
+            "AC": 24
+          },
+          "median_capture_turn": 109.5,
+          "peak_cpu_ms": 234.38,
+          "peak_memory_mib": 8.65
+        }
+      },
+      "uniform": {
+        "incumbent": {
+          "captures": 24,
+          "games": 24,
+          "mean_score": 100.0,
+          "verdicts": {
+            "AC": 24
+          },
+          "median_capture_turn": 33.5,
+          "peak_cpu_ms": 78.12,
+          "peak_memory_mib": 7.7
+        },
+        "final": {
+          "captures": 24,
+          "games": 24,
+          "mean_score": 100.0,
+          "verdicts": {
+            "AC": 24
+          },
+          "median_capture_turn": 33.5,
+          "peak_cpu_ms": 62.5,
+          "peak_memory_mib": 7.7
+        }
+      },
+      "wander": {
+        "incumbent": {
+          "captures": 24,
+          "games": 24,
+          "mean_score": 100.0,
+          "verdicts": {
+            "AC": 24
+          },
+          "median_capture_turn": 131.5,
+          "peak_cpu_ms": 1187.5,
+          "peak_memory_mib": 9.1
+        },
+        "final": {
+          "captures": 24,
+          "games": 24,
+          "mean_score": 100.0,
+          "verdicts": {
+            "AC": 24
+          },
+          "median_capture_turn": 131.5,
+          "peak_cpu_ms": 234.38,
+          "peak_memory_mib": 8.04
+        }
+      }
+    }
+  },
+  "held_out_seed_ranges": {
+    "shelter_and_burrow": "22721..22768",
+    "other_ten": "22721..22744"
+  },
+  "held_out_reports": {
+    "incumbent": [
+      "followup_incumbent_blind",
+      "followup_incumbent_fastblind",
+      "followup_incumbent_mixblind",
+      "followup_incumbent_walkblind"
+    ],
+    "final": [
+      "followup_final_blind",
+      "followup_final_fastblind",
+      "followup_final_mixblind",
+      "followup_final_walkblind"
+    ]
+  },
+  "isolated_time_limit_recheck": {
+    "incumbent": {
+      "name": "movinghome_22732",
+      "family": "movinghome",
+      "strategy": "movinghome",
+      "seed": 22732,
+      "verdict": "WA",
+      "msg": "Rabbit escaped after 5000 turns",
+      "P": 1,
+      "Q": 2,
+      "P_red": 1,
+      "Q_red": 2,
+      "q": 0.5,
+      "captured": false,
+      "singularity": false,
+      "raw_score": 0.0,
+      "norm_score": 0.0,
+      "turns": 5000,
+      "traps_placed": 145,
+      "bounces": 8,
+      "prime_flashes": 4521,
+      "cpu_ms": 3015.62,
+      "active_ms": 3005.97,
+      "interactor_ms": 342.99,
+      "wall_ms": 3497.36,
+      "mem_mb": 10.64
+    },
+    "final": {
+      "name": "movinghome_22732",
+      "family": "movinghome",
+      "strategy": "movinghome",
+      "seed": 22732,
+      "verdict": "AC",
+      "msg": "Captured on turn 1543 with 136 traps",
+      "P": 1,
+      "Q": 2,
+      "P_red": 1,
+      "Q_red": 2,
+      "q": 0.5,
+      "captured": true,
+      "singularity": true,
+      "raw_score": 0.0,
+      "norm_score": 100.0,
+      "turns": 1543,
+      "traps_placed": 136,
+      "bounces": 8,
+      "prime_flashes": 1474,
+      "cpu_ms": 1171.88,
+      "active_ms": 1210.74,
+      "interactor_ms": 145.73,
+      "wall_ms": 1526.74,
+      "mem_mb": 10.27
+    }
+  },
+  "calibration_camp": {
+    "incumbent": {
+      "captures": 30,
+      "games": 136,
+      "mean_score": 22.0588,
+      "verdicts": {
+        "WA": 106,
+        "AC": 30
+      },
+      "median_capture_turn": 349.5,
+      "peak_cpu_ms": 1796.88,
+      "peak_memory_mib": 9.45
+    },
+    "final": {
+      "captures": 42,
+      "games": 136,
+      "mean_score": 30.8824,
+      "verdicts": {
+        "WA": 94,
+        "AC": 42
+      },
+      "median_capture_turn": 308.0,
+      "peak_cpu_ms": 2468.75,
+      "peak_memory_mib": 9.51
+    },
+    "newly_captured": 22,
+    "newly_escaped": 10,
+    "by_opponent": {
+      "burrow": {
+        "incumbent": {
+          "captures": 0,
+          "games": 68,
+          "mean_score": 0.0,
+          "verdicts": {
+            "WA": 68
+          },
+          "median_capture_turn": null,
+          "peak_cpu_ms": 1796.88,
+          "peak_memory_mib": 9.45
+        },
+        "final": {
+          "captures": 0,
+          "games": 68,
+          "mean_score": 0.0,
+          "verdicts": {
+            "WA": 68
+          },
+          "median_capture_turn": null,
+          "peak_cpu_ms": 2468.75,
+          "peak_memory_mib": 9.51
+        }
+      },
+      "shelter": {
+        "incumbent": {
+          "captures": 30,
+          "games": 68,
+          "mean_score": 44.1176,
+          "verdicts": {
+            "WA": 38,
+            "AC": 30
+          },
+          "median_capture_turn": 349.5,
+          "peak_cpu_ms": 1218.75,
+          "peak_memory_mib": 9.0
+        },
+        "final": {
+          "captures": 42,
+          "games": 68,
+          "mean_score": 61.7647,
+          "verdicts": {
+            "WA": 26,
+            "AC": 42
+          },
+          "median_capture_turn": 308.0,
+          "peak_cpu_ms": 1125.0,
+          "peak_memory_mib": 8.61
+        }
+      }
+    }
+  },
+  "calibration_camp_seeds": "901..916, 4301..4316, 4711..4722 and 6901..6924",
+  "calibration_camp_reports": {
+    "incumbent": [
+      "stress_verified_regression",
+      "stress_verified_unseen",
+      "stress_incumbent_pair2",
+      "stress_incumbent_newA"
+    ],
+    "final": "followup_final_campcal"
+  },
+  "calibration_extra": {
+    "incumbent": {
+      "captures": 87,
+      "games": 96,
+      "mean_score": 90.625,
+      "verdicts": {
+        "AC": 87,
+        "WA": 9
+      },
+      "median_capture_turn": 181,
+      "peak_cpu_ms": 2390.62,
+      "peak_memory_mib": 10.62
+    },
+    "final": {
+      "captures": 90,
+      "games": 96,
+      "mean_score": 93.75,
+      "verdicts": {
+        "AC": 90,
+        "WA": 6
+      },
+      "median_capture_turn": 190.5,
+      "peak_cpu_ms": 2796.88,
+      "peak_memory_mib": 10.57
+    },
+    "newly_captured": 6,
+    "newly_escaped": 3,
+    "by_opponent": {
+      "movinghome": {
+        "incumbent": {
+          "captures": 17,
+          "games": 24,
+          "mean_score": 70.8333,
+          "verdicts": {
+            "AC": 17,
+            "WA": 7
+          },
+          "median_capture_turn": 181,
+          "peak_cpu_ms": 2390.62,
+          "peak_memory_mib": 10.62
+        },
+        "final": {
+          "captures": 21,
+          "games": 24,
+          "mean_score": 87.5,
+          "verdicts": {
+            "AC": 21,
+            "WA": 3
+          },
+          "median_capture_turn": 222,
+          "peak_cpu_ms": 2796.88,
+          "peak_memory_mib": 10.57
+        }
+      },
+      "orbit": {
+        "incumbent": {
+          "captures": 24,
+          "games": 24,
+          "mean_score": 100.0,
+          "verdicts": {
+            "AC": 24
+          },
+          "median_capture_turn": 249.0,
+          "peak_cpu_ms": 453.12,
+          "peak_memory_mib": 8.27
+        },
+        "final": {
+          "captures": 24,
+          "games": 24,
+          "mean_score": 100.0,
+          "verdicts": {
+            "AC": 24
+          },
+          "median_capture_turn": 308.0,
+          "peak_cpu_ms": 734.38,
+          "peak_memory_mib": 8.43
+        }
+      },
+      "sentinel": {
+        "incumbent": {
+          "captures": 22,
+          "games": 24,
+          "mean_score": 91.6667,
+          "verdicts": {
+            "AC": 22,
+            "WA": 2
+          },
+          "median_capture_turn": 210.5,
+          "peak_cpu_ms": 1781.25,
+          "peak_memory_mib": 10.38
+        },
+        "final": {
+          "captures": 21,
+          "games": 24,
+          "mean_score": 87.5,
+          "verdicts": {
+            "WA": 3,
+            "AC": 21
+          },
+          "median_capture_turn": 206,
+          "peak_cpu_ms": 1203.12,
+          "peak_memory_mib": 9.38
+        }
+      },
+      "switchback": {
+        "incumbent": {
+          "captures": 24,
+          "games": 24,
+          "mean_score": 100.0,
+          "verdicts": {
+            "AC": 24
+          },
+          "median_capture_turn": 109.5,
+          "peak_cpu_ms": 375.0,
+          "peak_memory_mib": 8.93
+        },
+        "final": {
+          "captures": 24,
+          "games": 24,
+          "mean_score": 100.0,
+          "verdicts": {
+            "AC": 24
+          },
+          "median_capture_turn": 109.5,
+          "peak_cpu_ms": 359.38,
+          "peak_memory_mib": 8.96
+        }
+      }
+    }
+  },
+  "independent_geometry": "PASS 7180 sanctuary changes matched the judge, 1438 safe placements recovered from the old blanket veto; 16799 final-turn information sets and 506618 legal trap choices checked exhaustively, 24 strictly larger capture masses than the previous per-position shot ranking"
+}

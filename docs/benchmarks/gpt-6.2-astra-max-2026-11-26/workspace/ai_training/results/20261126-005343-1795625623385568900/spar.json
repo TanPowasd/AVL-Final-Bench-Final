@@ -1,0 +1,44 @@
+{
+  "scoring_version": "scoring_v2",
+  "official": false,
+  "max_score": 100,
+  "mine": "agents\\submissions\\frontier_long_run.zip",
+  "mine_label": "frontier_long_run",
+  "seeds": [
+    992641366,
+    921525059,
+    1692197893,
+    1886938586,
+    1129828211,
+    388541535,
+    1421711554,
+    1745754198,
+    218142274,
+    1360860672,
+    1337245161,
+    891274171
+  ],
+  "rows": [
+    {
+      "opp": "blank",
+      "score": 89.8096920741695,
+      "mine_mean": 16250.68083333333,
+      "opp_mean": 515.3325000000001,
+      "faults": {
+        "timeouts": 0,
+        "bad_json": 0,
+        "dead": 0,
+        "illegal": 0,
+        "max_step_s": 0.148
+      },
+      "opp_faults": {
+        "timeouts": 0,
+        "bad_json": 0,
+        "dead": 0,
+        "illegal": 0,
+        "max_step_s": 0.067
+      },
+      "sec": 396.5
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "sha256": "3f1252d494c87fb55642e949f9d6191eea76a2e1f0d4927e27b750079497e48f",
+  "passed": [
+    "relative day across leap day",
+    "explicit month and year",
+    "no date present",
+    "invalid calendar date",
+    "word boundary in speaker names",
+    "possessive speaker name",
+    "paper with title only",
+    "empty documents and zero term variance",
+    "duplicate claim across headings seed 34",
+    "duplicate claim across headings seed 987",
+    "duplicate claim across headings seed 13223",
+    "unheaded arguments"
+  ]
+}

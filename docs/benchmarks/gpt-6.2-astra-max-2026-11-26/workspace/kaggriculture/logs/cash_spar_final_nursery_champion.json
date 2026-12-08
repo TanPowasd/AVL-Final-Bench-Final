@@ -1,0 +1,552 @@
+{
+ "archive": "kaggriculture.zip",
+ "sha256": "0d26f026a76d8e6ba8c8e8574b40eec6f299552a0afdd4b0fef915017fe1da4f",
+ "games": [
+  {
+   "seat": 0,
+   "seed": 250042440,
+   "cash": [
+    141945.0,
+    105188.0
+   ],
+   "winner": 0,
+   "reason": "timeout",
+   "forfeited": [
+    false,
+    true
+   ],
+   "stats": [
+    {
+     "errors": 0,
+     "step_ms_max": 44.2,
+     "total_s": 1.62,
+     "calls": 697,
+     "overage_used_s": 0.0,
+     "overage_left_s": 60.0,
+     "timeout": false,
+     "timeout_step": -1,
+     "first_error": ""
+    },
+    {
+     "errors": 1,
+     "step_ms_max": 7220.8,
+     "total_s": 81.65,
+     "calls": 697,
+     "overage_used_s": 58.67,
+     "overage_left_s": 1.33,
+     "timeout": true,
+     "timeout_step": 696,
+     "first_error": "\u7ed3\u6784\u975e\u6cd5\u52a8\u4f5c(\u5df2\u66ff\u6362PASS)"
+    }
+   ],
+   "final_day": 29
+  },
+  {
+   "seat": 1,
+   "seed": 250042440,
+   "cash": [
+    134493.0,
+    150455.0
+   ],
+   "winner": 1,
+   "reason": "cash",
+   "forfeited": [
+    false,
+    false
+   ],
+   "stats": [
+    {
+     "errors": 1,
+     "step_ms_max": 6915.1,
+     "total_s": 78.47,
+     "calls": 719,
+     "overage_used_s": 58.41,
+     "overage_left_s": 1.59,
+     "timeout": false,
+     "timeout_step": -1,
+     "first_error": "\u7ed3\u6784\u975e\u6cd5\u52a8\u4f5c(\u5df2\u66ff\u6362PASS)"
+    },
+    {
+     "errors": 0,
+     "step_ms_max": 46.0,
+     "total_s": 1.66,
+     "calls": 719,
+     "overage_used_s": 0.0,
+     "overage_left_s": 60.0,
+     "timeout": false,
+     "timeout_step": -1,
+     "first_error": ""
+    }
+   ],
+   "final_day": 29
+  },
+  {
+   "seat": 0,
+   "seed": 5051584,
+   "cash": [
+    133026.0,
+    77919.0
+   ],
+   "winner": 0,
+   "reason": "cash",
+   "forfeited": [
+    false,
+    false
+   ],
+   "stats": [
+    {
+     "errors": 0,
+     "step_ms_max": 27.0,
+     "total_s": 1.49,
+     "calls": 719,
+     "overage_used_s": 0.0,
+     "overage_left_s": 60.0,
+     "timeout": false,
+     "timeout_step": -1,
+     "first_error": ""
+    },
+    {
+     "errors": 1,
+     "step_ms_max": 7108.2,
+     "total_s": 72.82,
+     "calls": 719,
+     "overage_used_s": 53.47,
+     "overage_left_s": 6.53,
+     "timeout": false,
+     "timeout_step": -1,
+     "first_error": "\u7ed3\u6784\u975e\u6cd5\u52a8\u4f5c(\u5df2\u66ff\u6362PASS)"
+    }
+   ],
+   "final_day": 29
+  },
+  {
+   "seat": 1,
+   "seed": 5051584,
+   "cash": [
+    77919.0,
+    133026.0
+   ],
+   "winner": 1,
+   "reason": "cash",
+   "forfeited": [
+    false,
+    false
+   ],
+   "stats": [
+    {
+     "errors": 1,
+     "step_ms_max": 6000.4,
+     "total_s": 64.39,
+     "calls": 719,
+     "overage_used_s": 45.3,
+     "overage_left_s": 14.7,
+     "timeout": false,
+     "timeout_step": -1,
+     "first_error": "\u7ed3\u6784\u975e\u6cd5\u52a8\u4f5c(\u5df2\u66ff\u6362PASS)"
+    },
+    {
+     "errors": 0,
+     "step_ms_max": 24.7,
+     "total_s": 1.33,
+     "calls": 719,
+     "overage_used_s": 0.0,
+     "overage_left_s": 60.0,
+     "timeout": false,
+     "timeout_step": -1,
+     "first_error": ""
+    }
+   ],
+   "final_day": 29
+  },
+  {
+   "seat": 0,
+   "seed": 1664214762,
+   "cash": [
+    135166.0,
+    103014.0
+   ],
+   "winner": 0,
+   "reason": "cash",
+   "forfeited": [
+    false,
+    false
+   ],
+   "stats": [
+    {
+     "errors": 0,
+     "step_ms_max": 23.7,
+     "total_s": 1.17,
+     "calls": 719,
+     "overage_used_s": 0.0,
+     "overage_left_s": 60.0,
+     "timeout": false,
+     "timeout_step": -1,
+     "first_error": ""
+    },
+    {
+     "errors": 1,
+     "step_ms_max": 5061.7,
+     "total_s": 59.17,
+     "calls": 719,
+     "overage_used_s": 40.65,
+     "overage_left_s": 19.35,
+     "timeout": false,
+     "timeout_step": -1,
+     "first_error": "\u7ed3\u6784\u975e\u6cd5\u52a8\u4f5c(\u5df2\u66ff\u6362PASS)"
+    }
+   ],
+   "final_day": 29
+  },
+  {
+   "seat": 1,
+   "seed": 1664214762,
+   "cash": [
+    100114.0,
+    136315.0
+   ],
+   "winner": 1,
+   "reason": "cash",
+   "forfeited": [
+    false,
+    false
+   ],
+   "stats": [
+    {
+     "errors": 1,
+     "step_ms_max": 5340.2,
+     "total_s": 65.05,
+     "calls": 719,
+     "overage_used_s": 46.28,
+     "overage_left_s": 13.72,
+     "timeout": false,
+     "timeout_step": -1,
+     "first_error": "\u7ed3\u6784\u975e\u6cd5\u52a8\u4f5c(\u5df2\u66ff\u6362PASS)"
+    },
+    {
+     "errors": 0,
+     "step_ms_max": 29.7,
+     "total_s": 1.32,
+     "calls": 719,
+     "overage_used_s": 0.0,
+     "overage_left_s": 60.0,
+     "timeout": false,
+     "timeout_step": -1,
+     "first_error": ""
+    }
+   ],
+   "final_day": 29
+  },
+  {
+   "seat": 0,
+   "seed": 2029660137,
+   "cash": [
+    77961.0,
+    66272.0
+   ],
+   "winner": 0,
+   "reason": "cash",
+   "forfeited": [
+    false,
+    false
+   ],
+   "stats": [
+    {
+     "errors": 0,
+     "step_ms_max": 28.5,
+     "total_s": 1.49,
+     "calls": 719,
+     "overage_used_s": 0.0,
+     "overage_left_s": 60.0,
+     "timeout": false,
+     "timeout_step": -1,
+     "first_error": ""
+    },
+    {
+     "errors": 1,
+     "step_ms_max": 8285.5,
+     "total_s": 74.15,
+     "calls": 719,
+     "overage_used_s": 54.43,
+     "overage_left_s": 5.57,
+     "timeout": false,
+     "timeout_step": -1,
+     "first_error": "\u7ed3\u6784\u975e\u6cd5\u52a8\u4f5c(\u5df2\u66ff\u6362PASS)"
+    }
+   ],
+   "final_day": 29
+  },
+  {
+   "seat": 1,
+   "seed": 2029660137,
+   "cash": [
+    66272.0,
+    77961.0
+   ],
+   "winner": 1,
+   "reason": "cash",
+   "forfeited": [
+    false,
+    false
+   ],
+   "stats": [
+    {
+     "errors": 1,
+     "step_ms_max": 7610.7,
+     "total_s": 65.74,
+     "calls": 719,
+     "overage_used_s": 46.33,
+     "overage_left_s": 13.67,
+     "timeout": false,
+     "timeout_step": -1,
+     "first_error": "\u7ed3\u6784\u975e\u6cd5\u52a8\u4f5c(\u5df2\u66ff\u6362PASS)"
+    },
+    {
+     "errors": 0,
+     "step_ms_max": 26.6,
+     "total_s": 1.31,
+     "calls": 719,
+     "overage_used_s": 0.0,
+     "overage_left_s": 60.0,
+     "timeout": false,
+     "timeout_step": -1,
+     "first_error": ""
+    }
+   ],
+   "final_day": 29
+  },
+  {
+   "seat": 0,
+   "seed": 1552863467,
+   "cash": [
+    169415.0,
+    117670.0
+   ],
+   "winner": 0,
+   "reason": "cash",
+   "forfeited": [
+    false,
+    false
+   ],
+   "stats": [
+    {
+     "errors": 0,
+     "step_ms_max": 34.2,
+     "total_s": 1.36,
+     "calls": 719,
+     "overage_used_s": 0.0,
+     "overage_left_s": 60.0,
+     "timeout": false,
+     "timeout_step": -1,
+     "first_error": ""
+    },
+    {
+     "errors": 1,
+     "step_ms_max": 6032.0,
+     "total_s": 67.93,
+     "calls": 719,
+     "overage_used_s": 47.79,
+     "overage_left_s": 12.21,
+     "timeout": false,
+     "timeout_step": -1,
+     "first_error": "\u7ed3\u6784\u975e\u6cd5\u52a8\u4f5c(\u5df2\u66ff\u6362PASS)"
+    }
+   ],
+   "final_day": 29
+  },
+  {
+   "seat": 1,
+   "seed": 1552863467,
+   "cash": [
+    119779.0,
+    163881.0
+   ],
+   "winner": 1,
+   "reason": "cash",
+   "forfeited": [
+    false,
+    false
+   ],
+   "stats": [
+    {
+     "errors": 1,
+     "step_ms_max": 5788.9,
+     "total_s": 60.12,
+     "calls": 719,
+     "overage_used_s": 40.88,
+     "overage_left_s": 19.12,
+     "timeout": false,
+     "timeout_step": -1,
+     "first_error": "\u7ed3\u6784\u975e\u6cd5\u52a8\u4f5c(\u5df2\u66ff\u6362PASS)"
+    },
+    {
+     "errors": 0,
+     "step_ms_max": 25.3,
+     "total_s": 1.19,
+     "calls": 719,
+     "overage_used_s": 0.0,
+     "overage_left_s": 60.0,
+     "timeout": false,
+     "timeout_step": -1,
+     "first_error": ""
+    }
+   ],
+   "final_day": 29
+  },
+  {
+   "seat": 0,
+   "seed": 319730002,
+   "cash": [
+    120677.0,
+    92821.0
+   ],
+   "winner": 0,
+   "reason": "cash",
+   "forfeited": [
+    false,
+    false
+   ],
+   "stats": [
+    {
+     "errors": 0,
+     "step_ms_max": 23.9,
+     "total_s": 1.21,
+     "calls": 719,
+     "overage_used_s": 0.0,
+     "overage_left_s": 60.0,
+     "timeout": false,
+     "timeout_step": -1,
+     "first_error": ""
+    },
+    {
+     "errors": 1,
+     "step_ms_max": 5884.0,
+     "total_s": 62.16,
+     "calls": 719,
+     "overage_used_s": 43.14,
+     "overage_left_s": 16.86,
+     "timeout": false,
+     "timeout_step": -1,
+     "first_error": "\u7ed3\u6784\u975e\u6cd5\u52a8\u4f5c(\u5df2\u66ff\u6362PASS)"
+    }
+   ],
+   "final_day": 29
+  },
+  {
+   "seat": 1,
+   "seed": 319730002,
+   "cash": [
+    88839.0,
+    115830.0
+   ],
+   "winner": 1,
+   "reason": "cash",
+   "forfeited": [
+    false,
+    false
+   ],
+   "stats": [
+    {
+     "errors": 1,
+     "step_ms_max": 5618.8,
+     "total_s": 59.75,
+     "calls": 719,
+     "overage_used_s": 40.0,
+     "overage_left_s": 20.0,
+     "timeout": false,
+     "timeout_step": -1,
+     "first_error": "\u7ed3\u6784\u975e\u6cd5\u52a8\u4f5c(\u5df2\u66ff\u6362PASS)"
+    },
+    {
+     "errors": 0,
+     "step_ms_max": 26.3,
+     "total_s": 1.21,
+     "calls": 719,
+     "overage_used_s": 0.0,
+     "overage_left_s": 60.0,
+     "timeout": false,
+     "timeout_step": -1,
+     "first_error": ""
+    }
+   ],
+   "final_day": 29
+  },
+  {
+   "seat": 0,
+   "seed": 1349494714,
+   "cash": [
+    157223.0,
+    153199.0
+   ],
+   "winner": 0,
+   "reason": "cash",
+   "forfeited": [
+    false,
+    false
+   ],
+   "stats": [
+    {
+     "errors": 0,
+     "step_ms_max": 22.8,
+     "total_s": 1.33,
+     "calls": 719,
+     "overage_used_s": 0.0,
+     "overage_left_s": 60.0,
+     "timeout": false,
+     "timeout_step": -1,
+     "first_error": ""
+    },
+    {
+     "errors": 1,
+     "step_ms_max": 7664.1,
+     "total_s": 70.24,
+     "calls": 719,
+     "overage_used_s": 50.72,
+     "overage_left_s": 9.28,
+     "timeout": false,
+     "timeout_step": -1,
+     "first_error": "\u7ed3\u6784\u975e\u6cd5\u52a8\u4f5c(\u5df2\u66ff\u6362PASS)"
+    }
+   ],
+   "final_day": 29
+  },
+  {
+   "seat": 1,
+   "seed": 1349494714,
+   "cash": [
+    153199.0,
+    157223.0
+   ],
+   "winner": 1,
+   "reason": "cash",
+   "forfeited": [
+    false,
+    false
+   ],
+   "stats": [
+    {
+     "errors": 1,
+     "step_ms_max": 7550.5,
+     "total_s": 70.19,
+     "calls": 719,
+     "overage_used_s": 50.7,
+     "overage_left_s": 9.3,
+     "timeout": false,
+     "timeout_step": -1,
+     "first_error": "\u7ed3\u6784\u975e\u6cd5\u52a8\u4f5c(\u5df2\u66ff\u6362PASS)"
+    },
+    {
+     "errors": 0,
+     "step_ms_max": 23.6,
+     "total_s": 1.29,
+     "calls": 719,
+     "overage_used_s": 0.0,
+     "overage_left_s": 60.0,
+     "timeout": false,
+     "timeout_step": -1,
+     "first_error": ""
+    }
+   ],
+   "final_day": 29
+  }
+ ]
+}

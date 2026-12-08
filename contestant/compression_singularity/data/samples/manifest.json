@@ -1,0 +1,174 @@
+{
+  "format": "compression_singularity_samples/1",
+  "cases": [
+    {
+      "name": "00_example",
+      "in": "00_example.in",
+      "out": "00_example.out",
+      "family": "example",
+      "length": 20,
+      "b_ref_bits": 56,
+      "is_sample": true
+    },
+    {
+      "name": "mini_01",
+      "in": "mini_01.in",
+      "family": "mini",
+      "length": 4096,
+      "b_ref_bits": 4128,
+      "is_sample": true
+    },
+    {
+      "name": "mini_02",
+      "in": "mini_02.in",
+      "family": "mini",
+      "length": 4096,
+      "b_ref_bits": 4040,
+      "is_sample": true
+    },
+    {
+      "name": "mini_03",
+      "in": "mini_03.in",
+      "family": "mini",
+      "length": 2048,
+      "b_ref_bits": 432,
+      "is_sample": true
+    },
+    {
+      "name": "mini_04",
+      "in": "mini_04.in",
+      "family": "mini",
+      "length": 4096,
+      "b_ref_bits": 4128,
+      "is_sample": true
+    },
+    {
+      "name": "mini_05",
+      "in": "mini_05.in",
+      "family": "mini",
+      "length": 2048,
+      "b_ref_bits": 2080,
+      "is_sample": true
+    },
+    {
+      "name": "mini_06",
+      "in": "mini_06.in",
+      "family": "mini",
+      "length": 4096,
+      "b_ref_bits": 4056,
+      "is_sample": true
+    },
+    {
+      "name": "mini_07",
+      "in": "mini_07.in",
+      "family": "mini",
+      "length": 4096,
+      "b_ref_bits": 4128,
+      "is_sample": true
+    },
+    {
+      "name": "mini_08",
+      "in": "mini_08.in",
+      "family": "mini",
+      "length": 4096,
+      "b_ref_bits": 3584,
+      "is_sample": true
+    },
+    {
+      "name": "mini_09",
+      "in": "mini_09.in",
+      "family": "mini",
+      "length": 4096,
+      "b_ref_bits": 3864,
+      "is_sample": true
+    },
+    {
+      "name": "mini_10",
+      "in": "mini_10.in",
+      "family": "mini",
+      "length": 4096,
+      "b_ref_bits": 4128,
+      "is_sample": true
+    },
+    {
+      "name": "mini_11",
+      "in": "mini_11.in",
+      "family": "mini",
+      "length": 4096,
+      "b_ref_bits": 4128,
+      "is_sample": true
+    },
+    {
+      "name": "mini_12",
+      "in": "mini_12.in",
+      "family": "mini",
+      "length": 4096,
+      "b_ref_bits": 4128,
+      "is_sample": true
+    },
+    {
+      "name": "specimen_1",
+      "in": "specimen_1.in",
+      "family": "anonymous",
+      "length": 100000,
+      "b_ref_bits": 99728,
+      "is_sample": true
+    },
+    {
+      "name": "specimen_2",
+      "in": "specimen_2.in",
+      "family": "anonymous",
+      "length": 100000,
+      "b_ref_bits": 10896,
+      "is_sample": true
+    },
+    {
+      "name": "specimen_3",
+      "in": "specimen_3.in",
+      "family": "anonymous",
+      "length": 100000,
+      "b_ref_bits": 6480,
+      "is_sample": true
+    },
+    {
+      "name": "specimen_4",
+      "in": "specimen_4.in",
+      "family": "anonymous",
+      "length": 100000,
+      "b_ref_bits": 100032,
+      "is_sample": true
+    },
+    {
+      "name": "specimen_5",
+      "in": "specimen_5.in",
+      "family": "anonymous",
+      "length": 100000,
+      "b_ref_bits": 86728,
+      "is_sample": true
+    },
+    {
+      "name": "specimen_6",
+      "in": "specimen_6.in",
+      "family": "anonymous",
+      "length": 100000,
+      "b_ref_bits": 71112,
+      "is_sample": true
+    },
+    {
+      "name": "specimen_7",
+      "in": "specimen_7.in",
+      "family": "anonymous",
+      "length": 100000,
+      "b_ref_bits": 100032,
+      "is_sample": true
+    },
+    {
+      "name": "specimen_8",
+      "in": "specimen_8.in",
+      "family": "anonymous",
+      "length": 100000,
+      "b_ref_bits": 100032,
+      "is_sample": true
+    }
+  ]
+}

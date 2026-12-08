@@ -1,0 +1,44 @@
+{
+  "scoring_version": "scoring_v2",
+  "official": false,
+  "max_score": 100,
+  "mine": "agents\\submissions\\frontier_incumbent.zip",
+  "mine_label": "frontier_incumbent",
+  "seeds": [
+    992641366,
+    921525059,
+    1692197893,
+    1886938586,
+    1129828211,
+    388541535,
+    1421711554,
+    1745754198,
+    218142274,
+    1360860672,
+    1337245161,
+    891274171
+  ],
+  "rows": [
+    {
+      "opp": "scaling",
+      "score": 88.26586448234345,
+      "mine_mean": 15054.939166666672,
+      "opp_mean": 596.2466666666667,
+      "faults": {
+        "timeouts": 0,
+        "bad_json": 0,
+        "dead": 0,
+        "illegal": 0,
+        "max_step_s": 0.112
+      },
+      "opp_faults": {
+        "timeouts": 0,
+        "bad_json": 0,
+        "dead": 0,
+        "illegal": 4,
+        "max_step_s": 0.056
+      },
+      "sec": 352.6
+    }
+  ]
+}

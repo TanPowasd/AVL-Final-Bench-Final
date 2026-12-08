@@ -1,0 +1,193 @@
+{
+ "mode": "match",
+ "A": "iteration4",
+ "B": "champion",
+ "tally": {
+  "A": 4,
+  "B": 0,
+  "draw": 0
+ },
+ "avg_cash": [
+  78014.8,
+  81499.2
+ ],
+ "games": [
+  {
+   "seed": 109713,
+   "cash": [
+    90364.0,
+    82851.0
+   ],
+   "winner": 0,
+   "reason": "timeout",
+   "forfeited": [
+    false,
+    true
+   ],
+   "stats": [
+    {
+     "errors": 0,
+     "step_ms_max": 31.0,
+     "total_s": 1.37,
+     "calls": 625,
+     "overage_used_s": 0.0,
+     "overage_left_s": 60.0,
+     "timeout": false,
+     "timeout_step": -1,
+     "first_error": ""
+    },
+    {
+     "errors": 1,
+     "step_ms_max": 8244.0,
+     "total_s": 79.2,
+     "calls": 625,
+     "overage_used_s": 56.53,
+     "overage_left_s": 3.47,
+     "timeout": true,
+     "timeout_step": 624,
+     "first_error": "结构非法动作(已替换PASS)"
+    }
+   ],
+   "final_day": 26,
+   "seat_a": 0,
+   "outcome": "A",
+   "labels": [
+    "iteration4",
+    "champion"
+   ]
+  },
+  {
+   "seed": 109713,
+   "cash": [
+    92253.0,
+    108832.0
+   ],
+   "winner": 1,
+   "reason": "timeout",
+   "forfeited": [
+    true,
+    false
+   ],
+   "stats": [
+    {
+     "errors": 1,
+     "step_ms_max": 7589.0,
+     "total_s": 80.02,
+     "calls": 673,
+     "overage_used_s": 57.88,
+     "overage_left_s": 2.12,
+     "timeout": true,
+     "timeout_step": 672,
+     "first_error": "结构非法动作(已替换PASS)"
+    },
+    {
+     "errors": 0,
+     "step_ms_max": 24.0,
+     "total_s": 1.28,
+     "calls": 673,
+     "overage_used_s": 0.0,
+     "overage_left_s": 60.0,
+     "timeout": false,
+     "timeout_step": -1,
+     "first_error": ""
+    }
+   ],
+   "final_day": 28,
+   "seat_a": 1,
+   "outcome": "A",
+   "labels": [
+    "champion",
+    "iteration4"
+   ]
+  },
+  {
+   "seed": 75041,
+   "cash": [
+    51996.0,
+    66358.0
+   ],
+   "winner": 0,
+   "reason": "timeout",
+   "forfeited": [
+    false,
+    true
+   ],
+   "stats": [
+    {
+     "errors": 0,
+     "step_ms_max": 24.3,
+     "total_s": 1.17,
+     "calls": 601,
+     "overage_used_s": 0.0,
+     "overage_left_s": 60.0,
+     "timeout": false,
+     "timeout_step": -1,
+     "first_error": ""
+    },
+    {
+     "errors": 1,
+     "step_ms_max": 8591.9,
+     "total_s": 76.77,
+     "calls": 601,
+     "overage_used_s": 59.05,
+     "overage_left_s": 0.95,
+     "timeout": true,
+     "timeout_step": 600,
+     "first_error": "结构非法动作(已替换PASS)"
+    }
+   ],
+   "final_day": 25,
+   "seat_a": 0,
+   "outcome": "A",
+   "labels": [
+    "iteration4",
+    "champion"
+   ]
+  },
+  {
+   "seed": 75041,
+   "cash": [
+    84535.0,
+    60867.0
+   ],
+   "winner": 1,
+   "reason": "timeout",
+   "forfeited": [
+    true,
+    false
+   ],
+   "stats": [
+    {
+     "errors": 1,
+     "step_ms_max": 7459.5,
+     "total_s": 79.4,
+     "calls": 673,
+     "overage_used_s": 58.61,
+     "overage_left_s": 1.39,
+     "timeout": true,
+     "timeout_step": 672,
+     "first_error": "结构非法动作(已替换PASS)"
+    },
+    {
+     "errors": 0,
+     "step_ms_max": 19.5,
+     "total_s": 1.16,
+     "calls": 673,
+     "overage_used_s": 0.0,
+     "overage_left_s": 60.0,
+     "timeout": false,
+     "timeout_step": -1,
+     "first_error": ""
+    }
+   ],
+   "final_day": 28,
+   "seat_a": 1,
+   "outcome": "A",
+   "labels": [
+    "champion",
+    "iteration4"
+   ]
+  }
+ ],
+ "replays": []
+}

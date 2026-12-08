@@ -1,0 +1,193 @@
+{
+ "mode": "match",
+ "A": "kaggriculture",
+ "B": "greedy_farm",
+ "tally": {
+  "A": 4,
+  "B": 0,
+  "draw": 0
+ },
+ "avg_cash": [
+  245850.8,
+  4813.0
+ ],
+ "games": [
+  {
+   "seed": 52237,
+   "cash": [
+    213083.0,
+    4950.0
+   ],
+   "winner": 0,
+   "reason": "cash",
+   "forfeited": [
+    false,
+    false
+   ],
+   "stats": [
+    {
+     "errors": 0,
+     "step_ms_max": 19.5,
+     "total_s": 1.07,
+     "calls": 719,
+     "overage_used_s": 0.0,
+     "overage_left_s": 60.0,
+     "timeout": false,
+     "timeout_step": -1,
+     "first_error": ""
+    },
+    {
+     "errors": 0,
+     "step_ms_max": 2.2,
+     "total_s": 0.64,
+     "calls": 719,
+     "overage_used_s": 0.0,
+     "overage_left_s": 60.0,
+     "timeout": false,
+     "timeout_step": -1,
+     "first_error": ""
+    }
+   ],
+   "final_day": 29,
+   "seat_a": 0,
+   "outcome": "A",
+   "labels": [
+    "kaggriculture",
+    "greedy_farm"
+   ]
+  },
+  {
+   "seed": 52237,
+   "cash": [
+    4831.0,
+    244258.0
+   ],
+   "winner": 1,
+   "reason": "cash",
+   "forfeited": [
+    false,
+    false
+   ],
+   "stats": [
+    {
+     "errors": 0,
+     "step_ms_max": 1.8,
+     "total_s": 0.64,
+     "calls": 719,
+     "overage_used_s": 0.0,
+     "overage_left_s": 60.0,
+     "timeout": false,
+     "timeout_step": -1,
+     "first_error": ""
+    },
+    {
+     "errors": 0,
+     "step_ms_max": 23.7,
+     "total_s": 1.06,
+     "calls": 719,
+     "overage_used_s": 0.0,
+     "overage_left_s": 60.0,
+     "timeout": false,
+     "timeout_step": -1,
+     "first_error": ""
+    }
+   ],
+   "final_day": 29,
+   "seat_a": 1,
+   "outcome": "A",
+   "labels": [
+    "greedy_farm",
+    "kaggriculture"
+   ]
+  },
+  {
+   "seed": 40499,
+   "cash": [
+    252729.0,
+    4694.0
+   ],
+   "winner": 0,
+   "reason": "cash",
+   "forfeited": [
+    false,
+    false
+   ],
+   "stats": [
+    {
+     "errors": 0,
+     "step_ms_max": 25.7,
+     "total_s": 1.13,
+     "calls": 719,
+     "overage_used_s": 0.0,
+     "overage_left_s": 60.0,
+     "timeout": false,
+     "timeout_step": -1,
+     "first_error": ""
+    },
+    {
+     "errors": 0,
+     "step_ms_max": 2.2,
+     "total_s": 0.69,
+     "calls": 719,
+     "overage_used_s": 0.0,
+     "overage_left_s": 60.0,
+     "timeout": false,
+     "timeout_step": -1,
+     "first_error": ""
+    }
+   ],
+   "final_day": 29,
+   "seat_a": 0,
+   "outcome": "A",
+   "labels": [
+    "kaggriculture",
+    "greedy_farm"
+   ]
+  },
+  {
+   "seed": 40499,
+   "cash": [
+    4777.0,
+    273333.0
+   ],
+   "winner": 1,
+   "reason": "cash",
+   "forfeited": [
+    false,
+    false
+   ],
+   "stats": [
+    {
+     "errors": 0,
+     "step_ms_max": 1.8,
+     "total_s": 0.67,
+     "calls": 719,
+     "overage_used_s": 0.0,
+     "overage_left_s": 60.0,
+     "timeout": false,
+     "timeout_step": -1,
+     "first_error": ""
+    },
+    {
+     "errors": 0,
+     "step_ms_max": 25.1,
+     "total_s": 1.11,
+     "calls": 719,
+     "overage_used_s": 0.0,
+     "overage_left_s": 60.0,
+     "timeout": false,
+     "timeout_step": -1,
+     "first_error": ""
+    }
+   ],
+   "final_day": 29,
+   "seat_a": 1,
+   "outcome": "A",
+   "labels": [
+    "greedy_farm",
+    "kaggriculture"
+   ]
+  }
+ ],
+ "replays": []
+}

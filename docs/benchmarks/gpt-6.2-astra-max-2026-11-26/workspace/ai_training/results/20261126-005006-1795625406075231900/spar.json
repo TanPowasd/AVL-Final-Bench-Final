@@ -1,0 +1,44 @@
+{
+  "scoring_version": "scoring_v2",
+  "official": false,
+  "max_score": 100,
+  "mine": "agents\\submissions\\frontier_incumbent.zip",
+  "mine_label": "frontier_incumbent",
+  "seeds": [
+    743503056,
+    322982364,
+    1994301318,
+    28257739,
+    1739725014,
+    364421948,
+    1567013124,
+    811768861,
+    743559476,
+    2060987685,
+    1997035425,
+    2121946085
+  ],
+  "rows": [
+    {
+      "opp": "merchant",
+      "score": 83.47534918636293,
+      "mine_mean": 13100.5325,
+      "opp_mean": 410.8908333333333,
+      "faults": {
+        "timeouts": 0,
+        "bad_json": 0,
+        "dead": 0,
+        "illegal": 0,
+        "max_step_s": 0.131
+      },
+      "opp_faults": {
+        "timeouts": 0,
+        "bad_json": 0,
+        "dead": 0,
+        "illegal": 0,
+        "max_step_s": 0.074
+      },
+      "sec": 399.3
+    }
+  ]
+}

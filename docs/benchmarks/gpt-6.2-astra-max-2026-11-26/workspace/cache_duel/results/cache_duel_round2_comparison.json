@@ -1,0 +1,562 @@
+{
+  "source_sha256": "51f9e308e4f6a67c5be059ecb9470bc0f3b02ab1ae351d1d8873216957907954",
+  "public": {
+    "old": {
+      "fifo": {
+        "score": 96.59911458760993,
+        "attack": 93.5556,
+        "defense": 99.6427,
+        "faults": 0
+      },
+      "marking": {
+        "score": 87.92224645662529,
+        "attack": 80.5763,
+        "defense": 95.2682,
+        "faults": 0
+      },
+      "rand": {
+        "score": 65.98794715096321,
+        "attack": 86.3137,
+        "defense": 45.6622,
+        "faults": 0
+      },
+      "lru": {
+        "score": 96.77777777777774,
+        "attack": 93.5556,
+        "defense": 100.0,
+        "faults": 0
+      }
+    },
+    "final": {
+      "fifo": {
+        "score": 96.60402911752449,
+        "attack": 93.5654,
+        "defense": 99.6427,
+        "faults": 0
+      },
+      "marking": {
+        "score": 87.99868129343335,
+        "attack": 80.6377,
+        "defense": 95.3597,
+        "faults": 0
+      },
+      "rand": {
+        "score": 66.00963823071682,
+        "attack": 86.3723,
+        "defense": 45.647,
+        "faults": 0
+      },
+      "lru": {
+        "score": 96.78269230769232,
+        "attack": 93.5654,
+        "defense": 100.0,
+        "faults": 0
+      }
+    },
+    "paired": {
+      "old": 86.82177149324404,
+      "new": 86.84876023734174,
+      "delta": {
+        "mean": 0.026988744097694584,
+        "lower": 0.007683243989029975,
+        "upper": 0.046828546982890185
+      }
+    },
+    "holdout": {
+      "old": 86.82787676071216,
+      "new": 86.84795564970622,
+      "delta": {
+        "mean": 0.020078888994056854,
+        "lower": 0.003375440742236613,
+        "upper": 0.03698272053370022
+      }
+    },
+    "spar": "cache_duel_verified64/spar.json",
+    "previous": "20261126-003759-1795624679386385700/spar.json",
+    "seeds": 64,
+    "games": 1536,
+    "holdout_seeds": 128
+  },
+  "stress": {
+    "sequences": 792,
+    "average": {
+      "old": 72.26286185661804,
+      "new": 74.59060721598469
+    },
+    "per_case": {
+      "bursts": {
+        "old": 81.03574220556145,
+        "new": 81.03853985034739
+      },
+      "clockwork": {
+        "old": 98.25080296017181,
+        "new": 98.25080296017181
+      },
+      "cold_loops": {
+        "old": 91.81686521228437,
+        "new": 91.81686521228437
+      },
+      "conditional": {
+        "old": 60.251982191798184,
+        "new": 59.98393756981892
+      },
+      "interleaved": {
+        "old": 91.18600832855752,
+        "new": 91.17871015262662
+      },
+      "motif": {
+        "old": 95.37562505055965,
+        "new": 95.37520968450873
+      },
+      "moving_perms": {
+        "old": 46.122697087442475,
+        "new": 53.656924067231884
+      },
+      "offset_perms": {
+        "old": 94.28220878359336,
+        "new": 94.60114560084736
+      },
+      "phase_mix": {
+        "old": 44.12342175833998,
+        "new": 50.796945557396384
+      },
+      "self_trace": {
+        "old": 36.24491218465762,
+        "new": 47.56875550247127
+      },
+      "skew_shift": {
+        "old": 56.20121465983205,
+        "new": 56.22884321812679
+      }
+    }
+  },
+  "cross": {
+    "seed_count": 48,
+    "per_capacity": {
+      "8": {
+        "old_attack": 66.60294416204633,
+        "old_defense": 33.39705583795368,
+        "new_attack": 66.60294416204633,
+        "new_defense": 36.653878799302355,
+        "combined": 51.62841148067434
+      },
+      "32": {
+        "old_attack": 65.82508305068018,
+        "old_defense": 34.17491694931982,
+        "new_attack": 73.75227102083414,
+        "new_defense": 34.72217759826183,
+        "combined": 54.23722430954799
+      },
+      "64": {
+        "old_attack": 59.34222475005834,
+        "old_defense": 40.65777524994166,
+        "new_attack": 66.54717387158243,
+        "new_defense": 55.287629779743064,
+        "combined": 60.91740182566274
+      }
+    },
+    "combined": {
+      "mean": 55.59434587196169,
+      "lower": 55.45748366266416,
+      "upper": 55.72867063754
+    }
+  },
+  "additional_attack": {
+    "per_variant_games": 672,
+    "score": {
+      "old": 85.58909695780221,
+      "new": 85.6603171794949
+    }
+  },
+  "protocol": {
+    "sha256": "51f9e308e4f6a67c5be059ecb9470bc0f3b02ab1ae351d1d8873216957907954",
+    "imports": [
+      "bisect",
+      "json",
+      "random",
+      "sys"
+    ],
+    "protocol_cases": 16,
+    "max_total_seconds": 1.364439,
+    "max_single_step_seconds": 0.075004,
+    "cases": [
+      {
+        "role": "attacker",
+        "capacity": 1,
+        "universe": 2,
+        "length": 1,
+        "seed": 71993,
+        "measured_seconds": 0.064796,
+        "max_step_seconds": 0.064629,
+        "defender_misses": 1,
+        "opt_misses": 1
+      },
+      {
+        "role": "defender",
+        "capacity": 1,
+        "universe": 2,
+        "length": 1,
+        "seed": 71993,
+        "measured_seconds": 0.061746,
+        "max_step_seconds": 0.061538,
+        "defender_misses": 1,
+        "opt_misses": 1
+      },
+      {
+        "role": "attacker",
+        "capacity": 1,
+        "universe": 3,
+        "length": 84,
+        "seed": 71993,
+        "measured_seconds": 0.074499,
+        "max_step_seconds": 0.064747,
+        "defender_misses": 84,
+        "opt_misses": 84
+      },
+      {
+        "role": "defender",
+        "capacity": 1,
+        "universe": 3,
+        "length": 84,
+        "seed": 71993,
+        "measured_seconds": 0.078312,
+        "max_step_seconds": 0.066098,
+        "defender_misses": 62,
+        "opt_misses": 62
+      },
+      {
+        "role": "attacker",
+        "capacity": 2,
+        "universe": 3,
+        "length": 257,
+        "seed": 71993,
+        "measured_seconds": 0.090781,
+        "max_step_seconds": 0.066535,
+        "defender_misses": 162,
+        "opt_misses": 96
+      },
+      {
+        "role": "defender",
+        "capacity": 2,
+        "universe": 3,
+        "length": 257,
+        "seed": 71993,
+        "measured_seconds": 0.097155,
+        "max_step_seconds": 0.062981,
+        "defender_misses": 94,
+        "opt_misses": 80
+      },
+      {
+        "role": "attacker",
+        "capacity": 3,
+        "universe": 6,
+        "length": 813,
+        "seed": 71993,
+        "measured_seconds": 0.149222,
+        "max_step_seconds": 0.075004,
+        "defender_misses": 420,
+        "opt_misses": 142
+      },
+      {
+        "role": "defender",
+        "capacity": 3,
+        "universe": 6,
+        "length": 813,
+        "seed": 71993,
+        "measured_seconds": 0.182826,
+        "max_step_seconds": 0.069992,
+        "defender_misses": 379,
+        "opt_misses": 248
+      },
+      {
+        "role": "attacker",
+        "capacity": 12,
+        "universe": 18,
+        "length": 3,
+        "seed": 71993,
+        "measured_seconds": 0.067118,
+        "max_step_seconds": 0.066711,
+        "defender_misses": 3,
+        "opt_misses": 3
+      },
+      {
+        "role": "defender",
+        "capacity": 12,
+        "universe": 18,
+        "length": 3,
+        "seed": 71993,
+        "measured_seconds": 0.063383,
+        "max_step_seconds": 0.062861,
+        "defender_misses": 3,
+        "opt_misses": 3
+      },
+      {
+        "role": "attacker",
+        "capacity": 8,
+        "universe": 64,
+        "length": 3000,
+        "seed": 71993,
+        "measured_seconds": 0.332324,
+        "max_step_seconds": 0.07043,
+        "defender_misses": 664,
+        "opt_misses": 88
+      },
+      {
+        "role": "defender",
+        "capacity": 8,
+        "universe": 64,
+        "length": 3000,
+        "seed": 71993,
+        "measured_seconds": 0.513893,
+        "max_step_seconds": 0.065186,
+        "defender_misses": 1690,
+        "opt_misses": 1269
+      },
+      {
+        "role": "attacker",
+        "capacity": 32,
+        "universe": 256,
+        "length": 5000,
+        "seed": 71993,
+        "measured_seconds": 0.516993,
+        "max_step_seconds": 0.063486,
+        "defender_misses": 582,
+        "opt_misses": 66
+      },
+      {
+        "role": "defender",
+        "capacity": 32,
+        "universe": 256,
+        "length": 5000,
+        "seed": 71993,
+        "measured_seconds": 1.015044,
+        "max_step_seconds": 0.066617,
+        "defender_misses": 2485,
+        "opt_misses": 1908
+      },
+      {
+        "role": "attacker",
+        "capacity": 64,
+        "universe": 4096,
+        "length": 5000,
+        "seed": 71993,
+        "measured_seconds": 0.530025,
+        "max_step_seconds": 0.058661,
+        "defender_misses": 865,
+        "opt_misses": 129
+      },
+      {
+        "role": "defender",
+        "capacity": 64,
+        "universe": 4096,
+        "length": 5000,
+        "seed": 71993,
+        "measured_seconds": 1.364439,
+        "max_step_seconds": 0.069053,
+        "defender_misses": 3197,
+        "opt_misses": 2683
+      }
+    ]
+  },
+  "invariants": {
+    "prefix_cases": 450,
+    "prefix_lengths_checked": 12323,
+    "extra_marginal_cost_checks": 23461,
+    "paired_round_starts": 561
+  },
+  "fresh_spar": {
+    "path": "20261126-014036-1795628436554431000/spar.json",
+    "seeds": [
+      1437484001,
+      312771738,
+      797659112,
+      128938915,
+      43718131,
+      1265591991,
+      244517820,
+      1261961734
+    ],
+    "games": 192,
+    "score": 86.785210114313,
+    "rows": {
+      "fifo": {
+        "score": 96.61053460851642,
+        "attack": 93.5654,
+        "defense": 99.6557,
+        "faults": 0
+      },
+      "marking": {
+        "score": 88.12845636868353,
+        "attack": 80.6303,
+        "defense": 95.6266,
+        "faults": 0
+      },
+      "rand": {
+        "score": 65.61915717235975,
+        "attack": 85.7067,
+        "defense": 45.5316,
+        "faults": 0
+      },
+      "lru": {
+        "score": 96.78269230769229,
+        "attack": 93.5654,
+        "defense": 100.0,
+        "faults": 0
+      }
+    }
+  },
+  "repeated_spar": {
+    "path": "20261126-060420-1795644260312450900/spar.json",
+    "seeds": [
+      1419455616,
+      1433663814,
+      913169093,
+      1122222249
+    ],
+    "games": 96,
+    "score": 86.85260420495135,
+    "rows": {
+      "fifo": {
+        "score": 96.6102099599265,
+        "attack": 93.5654,
+        "defense": 99.655,
+        "faults": 0
+      },
+      "marking": {
+        "score": 88.05264729749968,
+        "attack": 80.6879,
+        "defense": 95.4174,
+        "faults": 0
+      },
+      "rand": {
+        "score": 65.96486725468691,
+        "attack": 86.337,
+        "defense": 45.5927,
+        "faults": 0
+      },
+      "lru": {
+        "score": 96.78269230769232,
+        "attack": 93.5654,
+        "defense": 100.0,
+        "faults": 0
+      }
+    }
+  },
+  "mirror": {
+    "path": "20261126-013558-1795628158164216000/match.json",
+    "games": 24,
+    "faults": 0
+  },
+  "boundary_games": {
+    "games": 204,
+    "configs": 17
+  },
+  "timing_stress": {
+    "cases": [
+      {
+        "stream": "long_scan",
+        "steps": 5000,
+        "misses": 4937,
+        "opt": 4937,
+        "measured_seconds": 1.7935845997999422,
+        "peak_step": 0.07566139999835286
+      },
+      {
+        "stream": "fresh_and_recent",
+        "steps": 5000,
+        "misses": 3927,
+        "opt": 2800,
+        "measured_seconds": 1.8612251002487028,
+        "peak_step": 0.07430140000360552
+      },
+      {
+        "stream": "random_blocks",
+        "steps": 5000,
+        "misses": 2556,
+        "opt": 1422,
+        "measured_seconds": 1.6840299999166746,
+        "peak_step": 0.08924190000107046
+      }
+    ],
+    "hottest_by_self_time": [
+      {
+        "function": "victim",
+        "line": 731,
+        "calls": 4209,
+        "own": 0.3931991,
+        "cumulative": 0.4976355
+      },
+      {
+        "function": "renewal_victim",
+        "line": 878,
+        "calls": 4432,
+        "own": 0.2584519,
+        "cumulative": 0.3779948
+      },
+      {
+        "function": "step",
+        "line": 921,
+        "calls": 5000,
+        "own": 0.1875504,
+        "cumulative": 1.6588873000000002
+      },
+      {
+        "function": "<listcomp>",
+        "line": 736,
+        "calls": 4209,
+        "own": 0.0802033,
+        "cumulative": 0.0802033
+      },
+      {
+        "function": "observe",
+        "line": 642,
+        "calls": 5000,
+        "own": 0.0691255,
+        "cumulative": 0.0691255
+      },
+      {
+        "function": "<listcomp>",
+        "line": 889,
+        "calls": 111921,
+        "own": 0.057832100000000004,
+        "cumulative": 0.057832100000000004
+      },
+      {
+        "function": "<listcomp>",
+        "line": 862,
+        "calls": 2679,
+        "own": 0.0494259,
+        "cumulative": 0.0735307
+      },
+      {
+        "function": "observe",
+        "line": 522,
+        "calls": 5000,
+        "own": 0.0374772,
+        "cumulative": 0.0497196
+      }
+    ]
+  },
+  "verified_replays": [
+    {
+      "path": "replays\\round2_verified\\replay_cfg0_seed29031727_fw.json",
+      "misses": 1664,
+      "opt": 382
+    },
+    {
+      "path": "replays\\round2_verified\\replay_cfg0_seed29031727_sw.json",
+      "misses": 375,
+      "opt": 341
+    },
+    {
+      "path": "replays\\round2_verified\\replay_cfg2_seed43112069_fw.json",
+      "misses": 925,
+      "opt": 129
+    },
+    {
+      "path": "replays\\round2_verified\\replay_cfg2_seed43112069_sw.json",
+      "misses": 2520,
+      "opt": 1080
+    }
+  ]
+}

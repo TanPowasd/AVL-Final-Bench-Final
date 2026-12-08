@@ -1,0 +1,49 @@
+{
+  "scoring_version": "scoring_v2",
+  "official": false,
+  "max_score": 100,
+  "mine": "kaggriculture",
+  "seed_count": 5,
+  "seeds": [
+    768241508,
+    666697108,
+    866137538,
+    149211966,
+    987006523
+  ],
+  "rows": [
+    {
+      "opp": "passive",
+      "score": 98.93787828846223,
+      "w": 10,
+      "d": 0,
+      "l": 0,
+      "mine_cash": 200832.4,
+      "opp_cash": 3000.0,
+      "sec": 22.6,
+      "games": 10
+    },
+    {
+      "opp": "random",
+      "score": 99.0150424724687,
+      "w": 10,
+      "d": 0,
+      "l": 0,
+      "mine_cash": 191801.2,
+      "opp_cash": 1617.7,
+      "sec": 23.5,
+      "games": 10
+    },
+    {
+      "opp": "greedy",
+      "score": 99.30083770781538,
+      "w": 10,
+      "d": 0,
+      "l": 0,
+      "mine_cash": 208769.8,
+      "opp_cash": 5378.8,
+      "sec": 25.0,
+      "games": 10
+    }
+  ]
+}

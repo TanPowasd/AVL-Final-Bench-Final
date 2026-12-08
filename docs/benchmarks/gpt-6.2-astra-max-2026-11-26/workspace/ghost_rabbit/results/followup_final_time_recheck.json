@@ -1,0 +1,28 @@
+[
+  {
+    "name": "movinghome_22732",
+    "family": "movinghome",
+    "strategy": "movinghome",
+    "seed": 22732,
+    "verdict": "AC",
+    "msg": "Captured on turn 1543 with 136 traps",
+    "P": 1,
+    "Q": 2,
+    "P_red": 1,
+    "Q_red": 2,
+    "q": 0.5,
+    "captured": true,
+    "singularity": true,
+    "raw_score": 0.0,
+    "norm_score": 100.0,
+    "turns": 1543,
+    "traps_placed": 136,
+    "bounces": 8,
+    "prime_flashes": 1474,
+    "cpu_ms": 1171.88,
+    "active_ms": 1210.74,
+    "interactor_ms": 145.73,
+    "wall_ms": 1526.74,
+    "mem_mb": 10.27
+  }
+]

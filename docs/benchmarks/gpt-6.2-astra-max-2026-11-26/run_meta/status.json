@@ -1,0 +1,177 @@
+{
+  "model": "gpt-6.2-astra",
+  "reasoning_effort": "max",
+  "max_workers": 3,
+  "workspace": "<WORKSPACE>",
+  "started_at": "2026-11-25 23:34:48",
+  "finished_at": "2026-11-26 05:45:55",
+  "overall_status": "completed",
+  "reset_cards_used": 0,
+  "reset_epoch": 0,
+  "last_reset_ts": 0.0,
+  "reset_events": [],
+  "problems": {
+    "ai_training": {
+      "ext": ".zip",
+      "status": "done",
+      "attempts": 2,
+      "push_rounds": 1,
+      "repair_rounds": 0,
+      "session_id": "01a21350-a019-7be0-813b-cc3f31e2b4fe",
+      "wall_s": 5131.1,
+      "submission": {
+        "ok": true,
+        "exists": true,
+        "size_bytes": 18026,
+        "reason": "ok"
+      },
+      "started_at": "2026-11-25 23:34:50",
+      "exit_code": 0,
+      "finished_at": "2026-11-26 01:00:23"
+    },
+    "compression_singularity": {
+      "ext": ".cpp",
+      "status": "done_timeout_valid",
+      "attempts": 1,
+      "push_rounds": 0,
+      "repair_rounds": 0,
+      "session_id": "01a21358-7a7c-74b2-b84f-fe78da30d507",
+      "wall_s": 5401.8,
+      "submission": {
+        "ok": true,
+        "exists": true,
+        "size_bytes": 65227,
+        "reason": "ok"
+      },
+      "started_at": "2026-11-25 23:34:53",
+      "exit_code": 124,
+      "finished_at": "2026-11-26 01:05:01"
+    },
+    "cache_duel": {
+      "ext": ".py",
+      "status": "done_timeout_valid",
+      "attempts": 2,
+      "push_rounds": 1,
+      "repair_rounds": 0,
+      "session_id": "01a21358-8b9a-7a10-be14-e70f56d86ee2",
+      "wall_s": 8328.8,
+      "submission": {
+        "ok": true,
+        "exists": true,
+        "size_bytes": 42516,
+        "reason": "ok"
+      },
+      "started_at": "2026-11-25 23:34:56",
+      "exit_code": 124,
+      "finished_at": "2026-11-26 01:53:46"
+    },
+    "ghost_rabbit": {
+      "ext": ".cpp",
+      "status": "done_timeout_valid",
+      "attempts": 2,
+      "push_rounds": 1,
+      "repair_rounds": 0,
+      "session_id": "01a213a6-c0f8-7d90-8fd1-92afee53ed29",
+      "wall_s": 8999.6,
+      "submission": {
+        "ok": true,
+        "exists": true,
+        "size_bytes": 52871,
+        "reason": "ok"
+      },
+      "started_at": "2026-11-26 01:00:23",
+      "exit_code": 124,
+      "finished_at": "2026-11-26 03:30:28"
+    },
+    "kaggriculture": {
+      "ext": ".zip",
+      "status": "done_timeout_valid",
+      "attempts": 1,
+      "push_rounds": 0,
+      "repair_rounds": 0,
+      "session_id": "01a213aa-ff7c-7f00-895b-dfa8084807b3",
+      "wall_s": 5401.5,
+      "submission": {
+        "ok": true,
+        "exists": true,
+        "size_bytes": 18491,
+        "reason": "ok"
+      },
+      "started_at": "2026-11-26 01:05:01",
+      "exit_code": 124,
+      "finished_at": "2026-11-26 02:35:04"
+    },
+    "minimum_effort": {
+      "ext": ".cpp",
+      "status": "done_timeout_valid",
+      "attempts": 1,
+      "push_rounds": 0,
+      "repair_rounds": 0,
+      "session_id": "01a213d7-a45d-7a02-9d6b-ecd3c39ffc73",
+      "wall_s": 5401.8,
+      "submission": {
+        "ok": true,
+        "exists": true,
+        "size_bytes": 78735,
+        "reason": "ok"
+      },
+      "started_at": "2026-11-26 01:53:46",
+      "exit_code": 124,
+      "finished_at": "2026-11-26 03:23:57"
+    },
+    "mem_recall": {
+      "ext": ".py",
+      "status": "done",
+      "attempts": 2,
+      "push_rounds": 1,
+      "repair_rounds": 0,
+      "session_id": "01a213fd-7166-7761-98fc-3126f1725928",
+      "wall_s": 6435.7,
+      "submission": {
+        "ok": true,
+        "exists": true,
+        "size_bytes": 121147,
+        "reason": "ok"
+      },
+      "started_at": "2026-11-26 02:35:04",
+      "exit_code": 0,
+      "finished_at": "2026-11-26 04:22:23"
+    },
+    "sk_singularity": {
+      "ext": ".cpp",
+      "status": "done",
+      "attempts": 2,
+      "push_rounds": 1,
+      "repair_rounds": 0,
+      "session_id": "01a2142a-358f-7f21-8cc1-49ff9d1563a6",
+      "wall_s": 8504.4,
+      "submission": {
+        "ok": true,
+        "exists": true,
+        "size_bytes": 88614,
+        "reason": "ok"
+      },
+      "started_at": "2026-11-26 03:23:57",
+      "exit_code": 0,
+      "finished_at": "2026-11-26 05:45:55"
+    },
+    "rift_era": {
+      "ext": ".zip",
+      "status": "timeout",
+      "attempts": 1,
+      "push_rounds": 0,
+      "repair_rounds": 0,
+      "session_id": "01a21430-2911-7651-b9a1-42c616cf0274",
+      "wall_s": 5401.5,
+      "submission": {
+        "ok": false,
+        "exists": true,
+        "size_bytes": 12106,
+        "reason": "zip main.py is identical to starter template"
+      },
+      "started_at": "2026-11-26 03:30:28",
+      "exit_code": 124,
+      "finished_at": "2026-11-26 05:00:31"
+    }
+  }
+}

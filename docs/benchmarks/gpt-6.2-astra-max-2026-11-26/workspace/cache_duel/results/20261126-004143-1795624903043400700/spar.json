@@ -1,0 +1,19 @@
+{
+  "scoring_version": "scoring_v2",
+  "official": false,
+  "max_score": 100,
+  "mine": "..\\submissions\\cache_duel.py",
+  "seeds": [
+    11303
+  ],
+  "rows": [
+    {
+      "opp": "marking",
+      "score": 88.18091248767493,
+      "defense": 95.58,
+      "attack": 80.7818,
+      "faults": 0,
+      "sec": 4.1
+    }
+  ]
+}

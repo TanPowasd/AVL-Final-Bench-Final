@@ -1,0 +1,28 @@
+[
+  {
+    "seed": 7001,
+    "general": 900,
+    "fixed": 1540,
+    "longer_shapes": 446,
+    "zero": 61,
+    "max_general_wall_ms": 79.3
+  },
+  {
+    "seed": 11003,
+    "general": 900,
+    "fixed": 1543,
+    "longer_shapes": 457,
+    "zero": 61,
+    "max_general_wall_ms": 86.8
+  },
+  {
+    "seed": 1093,
+    "deep_general": 320,
+    "output": "matched deep general 1093 320 {7: 50, 5: 66, 6: 60, 9: 36, 8: 61, 10: 47}"
+  },
+  {
+    "seed": 1933,
+    "deep_general": 320,
+    "output": "matched deep general 1933 320 {7: 49, 6: 56, 9: 44, 10: 51, 8: 51, 5: 69}"
+  }
+]

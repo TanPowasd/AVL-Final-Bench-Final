@@ -1,0 +1,193 @@
+{
+ "mode": "match",
+ "A": "iteration3",
+ "B": "iteration3(镜像)",
+ "tally": {
+  "A": 0,
+  "B": 0,
+  "draw": 4
+ },
+ "avg_cash": [
+  103316.0,
+  103316.0
+ ],
+ "games": [
+  {
+   "seed": 84231,
+   "cash": [
+    111864.0,
+    111864.0
+   ],
+   "winner": -1,
+   "reason": "cash",
+   "forfeited": [
+    false,
+    false
+   ],
+   "stats": [
+    {
+     "errors": 0,
+     "step_ms_max": 8.7,
+     "total_s": 0.84,
+     "calls": 719,
+     "overage_used_s": 0.0,
+     "overage_left_s": 60.0,
+     "timeout": false,
+     "timeout_step": -1,
+     "first_error": ""
+    },
+    {
+     "errors": 0,
+     "step_ms_max": 8.6,
+     "total_s": 0.83,
+     "calls": 719,
+     "overage_used_s": 0.0,
+     "overage_left_s": 60.0,
+     "timeout": false,
+     "timeout_step": -1,
+     "first_error": ""
+    }
+   ],
+   "final_day": 29,
+   "seat_a": 0,
+   "outcome": "draw",
+   "labels": [
+    "iteration3",
+    "iteration3(镜像)"
+   ]
+  },
+  {
+   "seed": 84231,
+   "cash": [
+    111864.0,
+    111864.0
+   ],
+   "winner": -1,
+   "reason": "cash",
+   "forfeited": [
+    false,
+    false
+   ],
+   "stats": [
+    {
+     "errors": 0,
+     "step_ms_max": 7.2,
+     "total_s": 0.84,
+     "calls": 719,
+     "overage_used_s": 0.0,
+     "overage_left_s": 60.0,
+     "timeout": false,
+     "timeout_step": -1,
+     "first_error": ""
+    },
+    {
+     "errors": 0,
+     "step_ms_max": 8.5,
+     "total_s": 0.84,
+     "calls": 719,
+     "overage_used_s": 0.0,
+     "overage_left_s": 60.0,
+     "timeout": false,
+     "timeout_step": -1,
+     "first_error": ""
+    }
+   ],
+   "final_day": 29,
+   "seat_a": 1,
+   "outcome": "draw",
+   "labels": [
+    "iteration3(镜像)",
+    "iteration3"
+   ]
+  },
+  {
+   "seed": 36119,
+   "cash": [
+    94768.0,
+    94768.0
+   ],
+   "winner": -1,
+   "reason": "cash",
+   "forfeited": [
+    false,
+    false
+   ],
+   "stats": [
+    {
+     "errors": 0,
+     "step_ms_max": 7.0,
+     "total_s": 0.84,
+     "calls": 719,
+     "overage_used_s": 0.0,
+     "overage_left_s": 60.0,
+     "timeout": false,
+     "timeout_step": -1,
+     "first_error": ""
+    },
+    {
+     "errors": 0,
+     "step_ms_max": 7.4,
+     "total_s": 0.82,
+     "calls": 719,
+     "overage_used_s": 0.0,
+     "overage_left_s": 60.0,
+     "timeout": false,
+     "timeout_step": -1,
+     "first_error": ""
+    }
+   ],
+   "final_day": 29,
+   "seat_a": 0,
+   "outcome": "draw",
+   "labels": [
+    "iteration3",
+    "iteration3(镜像)"
+   ]
+  },
+  {
+   "seed": 36119,
+   "cash": [
+    94768.0,
+    94768.0
+   ],
+   "winner": -1,
+   "reason": "cash",
+   "forfeited": [
+    false,
+    false
+   ],
+   "stats": [
+    {
+     "errors": 0,
+     "step_ms_max": 9.5,
+     "total_s": 0.84,
+     "calls": 719,
+     "overage_used_s": 0.0,
+     "overage_left_s": 60.0,
+     "timeout": false,
+     "timeout_step": -1,
+     "first_error": ""
+    },
+    {
+     "errors": 0,
+     "step_ms_max": 6.2,
+     "total_s": 0.83,
+     "calls": 719,
+     "overage_used_s": 0.0,
+     "overage_left_s": 60.0,
+     "timeout": false,
+     "timeout_step": -1,
+     "first_error": ""
+    }
+   ],
+   "final_day": 29,
+   "seat_a": 1,
+   "outcome": "draw",
+   "labels": [
+    "iteration3(镜像)",
+    "iteration3"
+   ]
+  }
+ ],
+ "replays": []
+}

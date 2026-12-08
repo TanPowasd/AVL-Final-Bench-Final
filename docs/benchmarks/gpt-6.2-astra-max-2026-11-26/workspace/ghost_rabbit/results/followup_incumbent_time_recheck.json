@@ -1,0 +1,28 @@
+[
+  {
+    "name": "movinghome_22732",
+    "family": "movinghome",
+    "strategy": "movinghome",
+    "seed": 22732,
+    "verdict": "WA",
+    "msg": "Rabbit escaped after 5000 turns",
+    "P": 1,
+    "Q": 2,
+    "P_red": 1,
+    "Q_red": 2,
+    "q": 0.5,
+    "captured": false,
+    "singularity": false,
+    "raw_score": 0.0,
+    "norm_score": 0.0,
+    "turns": 5000,
+    "traps_placed": 145,
+    "bounces": 8,
+    "prime_flashes": 4521,
+    "cpu_ms": 3015.62,
+    "active_ms": 3005.97,
+    "interactor_ms": 342.99,
+    "wall_ms": 3497.36,
+    "mem_mb": 10.64
+  }
+]

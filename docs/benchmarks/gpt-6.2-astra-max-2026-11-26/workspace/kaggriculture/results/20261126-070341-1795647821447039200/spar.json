@@ -1,0 +1,48 @@
+{
+  "scoring_version": "scoring_v2",
+  "official": false,
+  "max_score": 100,
+  "mine": "mixed_ranch",
+  "seed_count": 4,
+  "seeds": [
+    1157847733,
+    195597333,
+    178162585,
+    1929172717
+  ],
+  "rows": [
+    {
+      "opp": "passive",
+      "score": 99.4391270062742,
+      "w": 8,
+      "d": 0,
+      "l": 0,
+      "mine_cash": 217354.625,
+      "opp_cash": 3000.0,
+      "sec": 17.8,
+      "games": 8
+    },
+    {
+      "opp": "random",
+      "score": 99.03617081192272,
+      "w": 8,
+      "d": 0,
+      "l": 0,
+      "mine_cash": 191371.875,
+      "opp_cash": 1853.25,
+      "sec": 18.3,
+      "games": 8
+    },
+    {
+      "opp": "greedy",
+      "score": 99.1193626391498,
+      "w": 8,
+      "d": 0,
+      "l": 0,
+      "mine_cash": 196968.875,
+      "opp_cash": 5254.875,
+      "sec": 19.2,
+      "games": 8
+    }
+  ]
+}

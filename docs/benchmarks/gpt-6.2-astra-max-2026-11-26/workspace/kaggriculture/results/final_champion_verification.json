@@ -1,0 +1,30 @@
+{
+  "official": false,
+  "scoring_version": "scoring_v2",
+  "max_score": 100,
+  "archive_sha256": "8215006341c567832cc91f4ec3f918e6413b0cf3b6c9fd92e1b446a51fbd6841",
+  "seeds": [
+    1050966607,
+    87901825,
+    1676974072
+  ],
+  "seed_count": 3,
+  "rows": [
+    {
+      "opp": "champion",
+      "games": 6,
+      "score": 64.13074315301837,
+      "w": 3,
+      "d": 0,
+      "l": 3,
+      "mine_cash": 105647.33333333333,
+      "opp_cash": 126665.0
+    }
+  ],
+  "provenance": [
+    "logs/champion_before_resume_8215006341c5.json",
+    "logs/spar_games_8215006341c5_champion.json",
+    "results/20261126-055459-1795643699202776700/spar.json"
+  ],
+  "recovery": "The last incomplete seat pair was replayed in full. Exactly one game from each seat is included per seed."
+}

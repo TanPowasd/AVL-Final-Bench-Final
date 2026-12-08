@@ -1,0 +1,7 @@
+Saved the strongest verified version to [submissions/cache_duel.py](<<WORKSPACE>/submissions/cache_duel.py>). On 64 matched seeds, its public `spar.py` score rose from **86.8218 to 86.8488**. That exact file recorded **zero faults in 1,824 games**, including 288 games on fresh seeds.
+
+The clearest gains came against changing request patterns. Across 792 defensive stress traces, the average rose from **72.26 to 74.59**. In 48-seed head-to-head play against the previous version, the new submission scored **55.59/100** with roles swapped.
+
+Uniform-random requests remain the weakest public defense at **45.65**. One stress family where each request depends on the previous one also slipped by **0.27 points**.
+
+[Verified spar results](<<WORKSPACE>/cache_duel/results/cache_duel_verified64/spar.json>) · [Full comparison](<<WORKSPACE>/cache_duel/results/cache_duel_round2_comparison.json>)

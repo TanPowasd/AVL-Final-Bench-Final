@@ -1,0 +1,75 @@
+{
+  "scoring_version": "scoring_v2",
+  "official": false,
+  "max_score": 100,
+  "mine": "..\\submissions\\ai_training.zip",
+  "mine_label": "ai_training",
+  "seeds": [
+    41021
+  ],
+  "rows": [
+    {
+      "opp": "blank",
+      "score": 82.12382267282236,
+      "mine_mean": 9845.36,
+      "opp_mean": 155.34,
+      "faults": {
+        "timeouts": 0,
+        "bad_json": 0,
+        "dead": 0,
+        "illegal": 0,
+        "max_step_s": 0.084
+      },
+      "opp_faults": {
+        "timeouts": 0,
+        "bad_json": 0,
+        "dead": 0,
+        "illegal": 0,
+        "max_step_s": 0.04
+      },
+      "sec": 21.6
+    },
+    {
+      "opp": "scaling",
+      "score": 79.612653258785,
+      "mine_mean": 9500.85,
+      "opp_mean": 843.54,
+      "faults": {
+        "timeouts": 0,
+        "bad_json": 0,
+        "dead": 0,
+        "illegal": 0,
+        "max_step_s": 0.073
+      },
+      "opp_faults": {
+        "timeouts": 0,
+        "bad_json": 0,
+        "dead": 0,
+        "illegal": 0,
+        "max_step_s": 0.043
+      },
+      "sec": 20.6
+    },
+    {
+      "opp": "merchant",
+      "score": 81.78296185110908,
+      "mine_mean": 9590.64,
+      "opp_mean": 47.09,
+      "faults": {
+        "timeouts": 0,
+        "bad_json": 0,
+        "dead": 0,
+        "illegal": 0,
+        "max_step_s": 0.083
+      },
+      "opp_faults": {
+        "timeouts": 0,
+        "bad_json": 0,
+        "dead": 0,
+        "illegal": 0,
+        "max_step_s": 0.047
+      },
+      "sec": 20.6
+    }
+  ]
+}

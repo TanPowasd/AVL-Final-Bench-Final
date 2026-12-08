@@ -1,0 +1,25 @@
+{
+  "scoring_version": "scoring_v2",
+  "official": false,
+  "max_score": 100,
+  "mine": "iteration3",
+  "seed_count": 3,
+  "seeds": [
+    75041,
+    67431,
+    103529
+  ],
+  "rows": [
+    {
+      "opp": "champion",
+      "score": 47.85758999163395,
+      "w": 1,
+      "d": 0,
+      "l": 5,
+      "mine_cash": 120770.66666666667,
+      "opp_cash": 139709.83333333334,
+      "sec": 391.0,
+      "games": 6
+    }
+  ]
+}

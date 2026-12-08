@@ -1,0 +1,12 @@
+The final [kaggriculture.zip](<<WORKSPACE>/submissions/kaggriculture.zip>) passed `spar.py` verification. It won all 54 local games against the three standard opponents.
+
+| Public opponent | Wins–losses | Average score |
+|---|---:|---:|
+| Passive | 16–0 | 98.66 |
+| Random | 16–0 | 98.04 |
+| Greedy | 22–0 | 98.89 |
+| Champion | 3–3 | 64.13 |
+
+All three champion wins came from opponent timeouts. In the three games decided by final cash, the submission averaged **28.26**. It recorded zero action errors or timeouts across the six champion games and eight self-play games.
+
+In 24 additional games, the submission sold every item in storage and worker inventories before the finish. Unharvested goods averaged 930 in final market value. [Verification results](<<WORKSPACE>/kaggriculture/results/submission_verification.json>)

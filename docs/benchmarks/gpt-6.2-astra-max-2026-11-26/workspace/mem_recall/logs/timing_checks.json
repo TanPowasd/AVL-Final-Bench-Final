@@ -1,0 +1,42 @@
+{
+  "kmb": {
+    "docs": 11995,
+    "build_s": 0.59,
+    "build_limit_s": 329.17,
+    "tested_long_or_common_queries": 8,
+    "max_query_s": 0.0715,
+    "median_query_s": 0.0573
+  },
+  "arguana": {
+    "docs": 2978,
+    "build_s": 0.739,
+    "build_limit_s": 300.042,
+    "tested_long_or_common_queries": 7,
+    "max_query_s": 0.0774,
+    "median_query_s": 0.0609
+  },
+  "DuRetrieval": {
+    "docs": 8579,
+    "build_s": 3.641,
+    "build_limit_s": 299.986,
+    "tested_long_or_common_queries": 6,
+    "max_query_s": 0.0715,
+    "median_query_s": 0.0444
+  },
+  "EcomRetrieval": {
+    "docs": 90977,
+    "build_s": 4.595,
+    "build_limit_s": 300.0,
+    "tested_long_or_common_queries": 8,
+    "max_query_s": 0.1114,
+    "median_query_s": 0.0823
+  },
+  "MedicalRetrieval": {
+    "docs": 24655,
+    "build_s": 3.136,
+    "build_limit_s": 299.998,
+    "tested_long_or_common_queries": 5,
+    "max_query_s": 0.5111,
+    "median_query_s": 0.2566
+  }
+}

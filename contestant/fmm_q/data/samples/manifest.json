@@ -1,0 +1,101 @@
+{
+  "format": "afb-fmm-q-samples/1",
+  "specimens": [
+    {
+      "id": "specimen_1",
+      "N": 4096,
+      "Dp": 8,
+      "C": 16,
+      "Q": 4,
+      "tol": 0.001,
+      "file": "specimen_1.bin",
+      "ref_file": "specimen_1.ref.bin",
+      "bin_sha256": "17c4d1c9fe6a8715416bd0d1fc06a061fc488cad880dfa0de78dcc023292bf14",
+      "ref_sha256": "aea7c38c576f17416529bbd6074fb6443c9a36340a81748fdcbb69d0db75c15e"
+    },
+    {
+      "id": "specimen_2",
+      "N": 4096,
+      "Dp": 8,
+      "C": 16,
+      "Q": 5,
+      "tol": 0.002,
+      "file": "specimen_2.bin",
+      "ref_file": "specimen_2.ref.bin",
+      "bin_sha256": "716491dc1b98beeaa56d86a006e55cceec2a4d9a882f236b98be8171de96a5fa",
+      "ref_sha256": "101ca0dd13f736c5249ca487624f456b5fa9248a6f0a5e31cf8ff76865b87240"
+    },
+    {
+      "id": "specimen_3",
+      "N": 4096,
+      "Dp": 8,
+      "C": 16,
+      "Q": 4,
+      "tol": 0.001,
+      "file": "specimen_3.bin",
+      "ref_file": "specimen_3.ref.bin",
+      "bin_sha256": "fc67b19e21d33bd89780067c7dc0d5280f15960470a4ffe8beecd547dbd5ee97",
+      "ref_sha256": "f6023d6a758e0cdad1b3b11ce9620724cba7c2f6bcbccb1eba19f29bbf93e691"
+    },
+    {
+      "id": "specimen_4",
+      "N": 4096,
+      "Dp": 8,
+      "C": 16,
+      "Q": 4,
+      "tol": 0.001,
+      "file": "specimen_4.bin",
+      "ref_file": "specimen_4.ref.bin",
+      "bin_sha256": "c58a365c4da595247a99b46acbe38003fc6381904217c179f61db384ebfe43d4",
+      "ref_sha256": "9e52e9e884c67928695f54946265856d2c75762eb0e83b920da0ee4a88e192c1"
+    },
+    {
+      "id": "specimen_5",
+      "N": 4096,
+      "Dp": 8,
+      "C": 16,
+      "Q": 4,
+      "tol": 0.001,
+      "file": "specimen_5.bin",
+      "ref_file": "specimen_5.ref.bin",
+      "bin_sha256": "528a1b0c48a3ab031888208a300bef4108ee4ee6afd36b44ef05b24b6e1ecf2c",
+      "ref_sha256": "496a8e8be250831947a60fca81f62e8dc876344d4789dba51d1beea1ea1430b8"
+    },
+    {
+      "id": "specimen_6",
+      "N": 4096,
+      "Dp": 8,
+      "C": 16,
+      "Q": 4,
+      "tol": 0.001,
+      "file": "specimen_6.bin",
+      "ref_file": "specimen_6.ref.bin",
+      "bin_sha256": "23135d141703600ebe7fc29d9ba0a81769d8fd9de2af0747f8aa9474a4d8794b",
+      "ref_sha256": "e1695ab89daa43c9b99de501adc8c9466cd22d356f4d765707ffb3cb552a4868"
+    },
+    {
+      "id": "specimen_7",
+      "N": 4096,
+      "Dp": 12,
+      "C": 48,
+      "Q": 4,
+      "tol": 0.001,
+      "file": "specimen_7.bin",
+      "ref_file": "specimen_7.ref.bin",
+      "bin_sha256": "27bfe9d284bca55f8d9f3e49aa455f25c229182581ff8136af3e6e33c25de65d",
+      "ref_sha256": "1879bb433e53499384a8743ded8c1cfc0385b565a4142d62ea8492bf061a22bb"
+    },
+    {
+      "id": "specimen_8",
+      "N": 4096,
+      "Dp": 8,
+      "C": 16,
+      "Q": 5,
+      "tol": 0.001,
+      "file": "specimen_8.bin",
+      "ref_file": "specimen_8.ref.bin",
+      "bin_sha256": "62000feb712501de446d03a467aa0b688162e652e4ed61e10af015029d4fc279",
+      "ref_sha256": "c28c785d5b01b600cd7840bf500e743a643cc71c32f05105e36727a41e108782"
+    }
+  ]
+}

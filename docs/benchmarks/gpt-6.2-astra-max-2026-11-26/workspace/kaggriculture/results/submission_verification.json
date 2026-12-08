@@ -1,0 +1,200 @@
+{
+  "official": false,
+  "artifact": "submissions/kaggriculture.zip",
+  "sha256": "8215006341c567832cc91f4ec3f918e6413b0cf3b6c9fd92e1b446a51fbd6841",
+  "bytes": 18491,
+  "source": "agents/submissions/forecast_cash",
+  "members": [
+    "economy.py",
+    "main.py",
+    "market_watch.py",
+    "planner.py",
+    "routing.py",
+    "trading.py"
+  ],
+  "reports": {
+    "regular": "results/20261126-022041-1795630841257581400/spar.json",
+    "champion": "results/final_champion_verification.json",
+    "champion_games": "logs/final_champion_complete_games.json",
+    "mirror": "results/20261126-021859/match.json",
+    "terminal_check": "logs/terminal_kaggriculture_24.json",
+    "edge_cases": "logs/final_edge_cases.json",
+    "herd_regression": "logs/final_herd_regression.json",
+    "additional_single_seat_champion": "logs/seat_panel_cash_trial_champion.json",
+    "additional_regular_spar": "results/20261126-055230-1795643550099799000/spar.json"
+  },
+  "public_spar": [
+    {
+      "opp": "passive",
+      "games": 16,
+      "score": 98.65531993602198,
+      "w": 16,
+      "d": 0,
+      "l": 0,
+      "mine_cash": 197257.1875,
+      "opp_cash": 3000.0
+    },
+    {
+      "opp": "random",
+      "games": 16,
+      "score": 98.03667704040406,
+      "w": 16,
+      "d": 0,
+      "l": 0,
+      "mine_cash": 173017.8125,
+      "opp_cash": 1596.3125
+    },
+    {
+      "opp": "greedy",
+      "games": 22,
+      "score": 98.88703302054287,
+      "w": 22,
+      "d": 0,
+      "l": 0,
+      "mine_cash": 198674.0,
+      "opp_cash": 4612.409090909091
+    },
+    {
+      "opp": "champion",
+      "games": 6,
+      "score": 64.13074315301837,
+      "w": 3,
+      "d": 0,
+      "l": 3,
+      "mine_cash": 105647.33333333333,
+      "opp_cash": 126665.0
+    }
+  ],
+  "seeds": {
+    "regular": [
+      2021617,
+      520939,
+      76117,
+      843271,
+      61507,
+      290237,
+      1068793,
+      937187
+    ],
+    "champion": [
+      1050966607,
+      87901825,
+      1676974072
+    ],
+    "additional_regular": [
+      1152347120,
+      1282517314,
+      669757604
+    ]
+  },
+  "champion_completed_by_cash": 3,
+  "champion_cash_only_score": 28.26148630603674,
+  "champion_own_execution": {
+    "errors": 0,
+    "timeouts": 0,
+    "max_step_ms": 36.1,
+    "max_game_overage_s": 0.0
+  },
+  "mirror_games": 8,
+  "mirror_execution_both_sides": {
+    "errors": 0,
+    "timeouts": 0,
+    "max_step_ms": 48.1,
+    "max_game_overage_s": 0.0
+  },
+  "terminal_check": {
+    "games": 24,
+    "maximum_unsold_goods_in_bags_or_shed": 0,
+    "mean_final_quote_of_unharvested_goods": 929.875
+  },
+  "edge_cases": [
+    {
+      "case": "no-money",
+      "farmer": [
+        "PASS"
+      ],
+      "hands": 0,
+      "orders": 9,
+      "post_cash": 0
+    },
+    {
+      "case": "all-weeds-full-shed",
+      "farmer": [
+        "PASS"
+      ],
+      "hands": 0,
+      "orders": 10,
+      "post_cash": 5105
+    },
+    {
+      "case": "hungry-herd",
+      "farmer": [
+        "PASS"
+      ],
+      "hands": 0,
+      "orders": 6,
+      "post_cash": 0
+    },
+    {
+      "case": "last-turn-capacity",
+      "farmer": [
+        "DROP"
+      ],
+      "hands": 0,
+      "orders": 2,
+      "post_cash": 8593
+    },
+    {
+      "case": "last-turn-barn",
+      "farmer": [
+        "DROP"
+      ],
+      "hands": 2,
+      "orders": 3,
+      "post_cash": 2928
+    },
+    {
+      "case": "last-approach",
+      "farmer": [
+        "WEST"
+      ],
+      "hands": 0,
+      "orders": 0,
+      "post_cash": 3000.0
+    }
+  ],
+  "herd_regression": [
+    {
+      "day": 20,
+      "original_sheep": 24,
+      "wool_price": 247,
+      "cash": 7025
+    },
+    {
+      "day": 21,
+      "original_sheep": 24,
+      "wool_price": 248,
+      "cash": 5768
+    },
+    {
+      "day": 22,
+      "original_sheep": 24,
+      "wool_price": 248,
+      "cash": 9629
+    },
+    {
+      "day": 23,
+      "original_sheep": 24,
+      "wool_price": 247,
+      "cash": 19044
+    }
+  ],
+  "additional_single_seat_champion": {
+    "games": 4,
+    "normal_games": 3,
+    "opponent_forfeits": 1,
+    "own_forfeits": 0,
+    "normal_wins": 0,
+    "normal_average_score": 34.21742545436699
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "scoring_version": "scoring_v2",
+  "official": false,
+  "max_score": 100,
+  "mine": "..\\submissions\\cache_duel.py",
+  "seeds": [
+    137,
+    859
+  ],
+  "rows": [
+    {
+      "opp": "fifo",
+      "score": 96.54414053384869,
+      "defense": 99.5327,
+      "attack": 93.5556,
+      "faults": 0,
+      "sec": 9.7
+    },
+    {
+      "opp": "marking",
+      "score": 87.6342303256053,
+      "defense": 94.8418,
+      "attack": 80.4266,
+      "faults": 0,
+      "sec": 9.8
+    },
+    {
+      "opp": "rand",
+      "score": 65.64487858655659,
+      "defense": 45.6456,
+      "attack": 85.6442,
+      "faults": 0,
+      "sec": 10.7
+    },
+    {
+      "opp": "lru",
+      "score": 96.77777777777777,
+      "defense": 100.0,
+      "attack": 93.5556,
+      "faults": 0,
+      "sec": 11.1
+    }
+  ]
+}

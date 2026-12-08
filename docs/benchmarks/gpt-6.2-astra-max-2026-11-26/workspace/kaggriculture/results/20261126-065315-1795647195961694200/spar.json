@@ -1,0 +1,48 @@
+{
+  "scoring_version": "scoring_v2",
+  "official": false,
+  "max_score": 100,
+  "mine": "mixed_nursery",
+  "seed_count": 4,
+  "seeds": [
+    261013586,
+    463680333,
+    135998567,
+    1346124865
+  ],
+  "rows": [
+    {
+      "opp": "passive",
+      "score": 98.56903574775208,
+      "w": 8,
+      "d": 0,
+      "l": 0,
+      "mine_cash": 185861.5,
+      "opp_cash": 3000.0,
+      "sec": 21.6,
+      "games": 8
+    },
+    {
+      "opp": "random",
+      "score": 98.26563271729665,
+      "w": 8,
+      "d": 0,
+      "l": 0,
+      "mine_cash": 173131.0,
+      "opp_cash": 1378.875,
+      "sec": 20.7,
+      "games": 8
+    },
+    {
+      "opp": "greedy",
+      "score": 99.05458874755868,
+      "w": 8,
+      "d": 0,
+      "l": 0,
+      "mine_cash": 196847.5,
+      "opp_cash": 5375.125,
+      "sec": 25.0,
+      "games": 8
+    }
+  ]
+}

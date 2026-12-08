@@ -1,0 +1,25 @@
+{
+  "scoring_version": "scoring_v2",
+  "official": false,
+  "max_score": 100,
+  "mine": "capital_income",
+  "seed_count": 3,
+  "seeds": [
+    1050966607,
+    287113,
+    534787
+  ],
+  "rows": [
+    {
+      "opp": "champion",
+      "score": 52.43523907215826,
+      "w": 4,
+      "d": 0,
+      "l": 2,
+      "mine_cash": 130780.0,
+      "opp_cash": 126476.33333333333,
+      "sec": 427.3,
+      "games": 6
+    }
+  ]
+}

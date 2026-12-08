@@ -1,0 +1,84 @@
+{
+ "sha256": "0d26f026a76d8e6ba8c8e8574b40eec6f299552a0afdd4b0fef915017fe1da4f",
+ "bytes": 19564,
+ "members": [
+  "economy.py",
+  "main.py",
+  "market_watch.py",
+  "planner.py",
+  "routing.py",
+  "trading.py"
+ ],
+ "mirror": [
+  {
+   "seed": 103593,
+   "cash": [
+    136471.0,
+    136471.0
+   ],
+   "stats": [
+    {
+     "errors": 0,
+     "step_ms_max": 37.8,
+     "total_s": 1.47,
+     "calls": 719,
+     "overage_used_s": 0.0,
+     "overage_left_s": 60.0,
+     "timeout": false,
+     "timeout_step": -1,
+     "first_error": ""
+    },
+    {
+     "errors": 0,
+     "step_ms_max": 32.5,
+     "total_s": 1.47,
+     "calls": 719,
+     "overage_used_s": 0.0,
+     "overage_left_s": 60.0,
+     "timeout": false,
+     "timeout_step": -1,
+     "first_error": ""
+    }
+   ],
+   "peak_working_set_bytes": [
+    23097344,
+    22970368
+   ]
+  },
+  {
+   "seed": 660239,
+   "cash": [
+    142794.0,
+    142794.0
+   ],
+   "stats": [
+    {
+     "errors": 0,
+     "step_ms_max": 47.5,
+     "total_s": 1.52,
+     "calls": 719,
+     "overage_used_s": 0.0,
+     "overage_left_s": 60.0,
+     "timeout": false,
+     "timeout_step": -1,
+     "first_error": ""
+    },
+    {
+     "errors": 0,
+     "step_ms_max": 34.4,
+     "total_s": 1.5,
+     "calls": 719,
+     "overage_used_s": 0.0,
+     "overage_left_s": 60.0,
+     "timeout": false,
+     "timeout_step": -1,
+     "first_error": ""
+    }
+   ],
+   "peak_working_set_bytes": [
+    22818816,
+    23138304
+   ]
+  }
+ ]
+}

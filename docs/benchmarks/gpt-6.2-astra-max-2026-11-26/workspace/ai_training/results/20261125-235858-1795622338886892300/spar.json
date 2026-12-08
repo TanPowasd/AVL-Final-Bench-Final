@@ -1,0 +1,107 @@
+{
+  "scoring_version": "scoring_v2",
+  "official": false,
+  "max_score": 100,
+  "mine": "..\\submissions\\ai_training.zip",
+  "mine_label": "ai_training",
+  "seeds": [
+    76092001,
+    618276670,
+    41021,
+    70973,
+    973596357,
+    1056623030
+  ],
+  "rows": [
+    {
+      "mode": "solo",
+      "seed": 76092001,
+      "C": 0.91712,
+      "score": 91.712,
+      "value": 10777.63,
+      "faults": {
+        "timeouts": 0,
+        "bad_json": 0,
+        "dead": 0,
+        "illegal": 0,
+        "max_step_s": 0.081
+      },
+      "sec": 11.3
+    },
+    {
+      "mode": "solo",
+      "seed": 618276670,
+      "C": 0.94884,
+      "score": 94.884,
+      "value": 14985.78,
+      "faults": {
+        "timeouts": 0,
+        "bad_json": 0,
+        "dead": 0,
+        "illegal": 0,
+        "max_step_s": 0.103
+      },
+      "sec": 11.9
+    },
+    {
+      "mode": "solo",
+      "seed": 41021,
+      "C": 0.95514,
+      "score": 95.514,
+      "value": 11562.21,
+      "faults": {
+        "timeouts": 0,
+        "bad_json": 0,
+        "dead": 0,
+        "illegal": 0,
+        "max_step_s": 0.093
+      },
+      "sec": 11.2
+    },
+    {
+      "mode": "solo",
+      "seed": 70973,
+      "C": 0.93279,
+      "score": 93.279,
+      "value": 10539.05,
+      "faults": {
+        "timeouts": 0,
+        "bad_json": 0,
+        "dead": 0,
+        "illegal": 0,
+        "max_step_s": 0.076
+      },
+      "sec": 9.6
+    },
+    {
+      "mode": "solo",
+      "seed": 973596357,
+      "C": 0.93488,
+      "score": 93.488,
+      "value": 31988.53,
+      "faults": {
+        "timeouts": 0,
+        "bad_json": 0,
+        "dead": 0,
+        "illegal": 0,
+        "max_step_s": 0.09
+      },
+      "sec": 11.0
+    },
+    {
+      "mode": "solo",
+      "seed": 1056623030,
+      "C": 0.94995,
+      "score": 94.99499999999999,
+      "value": 17824.18,
+      "faults": {
+        "timeouts": 0,
+        "bad_json": 0,
+        "dead": 0,
+        "illegal": 0,
+        "max_step_s": 0.095
+      },
+      "sec": 12.5
+    }
+  ]
+}

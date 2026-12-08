@@ -1,0 +1,115 @@
+{
+  "source": "../submissions/sk_singularity.cpp",
+  "sha256": "0ae76f4a6bb0f0a2743044b60658ae29c096284f6b41db085b3be00daa470a32",
+  "public": {
+    "before": {
+      "result": "results/round2_public_before/spar.json",
+      "score": 53.48,
+      "ac_count": 14,
+      "total_cases": 14,
+      "singularity_count": 7,
+      "max_time_ms": 4593.75,
+      "max_mem_mb": 136.54,
+      "raw_log2_max": 17550.9735
+    },
+    "before_flip": {
+      "result": "results/round2_public_before_flip/spar.json",
+      "score": 54.41,
+      "ac_count": 14,
+      "total_cases": 14,
+      "singularity_count": 7,
+      "max_time_ms": 4656.25,
+      "max_mem_mb": 141.69,
+      "raw_log2_max": 17550.9735
+    },
+    "after": {
+      "result": "results/round2_verified_public/spar.json",
+      "score": 61.53,
+      "ac_count": 14,
+      "total_cases": 14,
+      "singularity_count": 8,
+      "max_time_ms": 4796.88,
+      "max_mem_mb": 129.07,
+      "raw_log2_max": 103770.6562
+    },
+    "after_flip": {
+      "result": "results/round2_verified_flip/spar.json",
+      "score": 59.87,
+      "ac_count": 14,
+      "total_cases": 14,
+      "singularity_count": 8,
+      "max_time_ms": 4765.62,
+      "max_mem_mb": 129.41,
+      "raw_log2_max": 103770.6562
+    },
+    "after_repeat": {
+      "result": "results/round2_verified_repeat/spar.json",
+      "score": 58.74,
+      "ac_count": 14,
+      "total_cases": 14,
+      "singularity_count": 8,
+      "max_time_ms": 4796.88,
+      "max_mem_mb": 128.89,
+      "raw_log2_max": 103770.6562
+    }
+  },
+  "custom_suites": {
+    "development": {
+      "cases": 16,
+      "accepted": 16,
+      "wins": 5,
+      "ties": 11,
+      "losses": 0,
+      "paired_mean": 52.3489,
+      "old_result": "results/round2_reference_development.json",
+      "new_result": "results/round2_finalist_development.json"
+    },
+    "holdout": {
+      "cases": 32,
+      "accepted": 32,
+      "wins": 6,
+      "ties": 23,
+      "losses": 3,
+      "paired_mean": 51.3836,
+      "old_result": "results/round2_reference_holdout.json",
+      "new_result": "results/round2_finalist_holdout.json"
+    },
+    "fresh": {
+      "cases": 32,
+      "accepted": 32,
+      "wins": 3,
+      "ties": 18,
+      "losses": 11,
+      "paired_mean": 49.8143,
+      "old_result": "results/round2_fresh_reference.json",
+      "new_result": "results/round2_fresh_finalist.json"
+    },
+    "mixed": {
+      "cases": 24,
+      "accepted": 24,
+      "wins": 5,
+      "ties": 16,
+      "losses": 3,
+      "paired_mean": 50.4813,
+      "old_result": "results/round2_mixed_reference.json",
+      "new_result": "results/round2_mixed_finalist.json"
+    }
+  },
+  "paired_definition": "Uses log2(steps+1) from the previous submission as the reference in the public scoring formula, with ties counted to 0.0001. Equal scores give 50. These custom scores are not official.",
+  "checks": {
+    "edge": {
+      "checks": 32,
+      "failures": []
+    },
+    "differential": "tested=41600 cold_halted=23264 cold_cycles=15836 cold_cutoffs=2500 shared_halted=23226 node_count_differences=0 errors=0",
+    "eight_leaf_optima": [
+      "2,2 (1 (1 0)) / 1 required=(SK) space=129958 eligible=57773 score=14.3378 optimum=14.3378 match=1",
+      "3,1 ((2 0) (1 0)) / 0 required=- space=129958 eligible=129958 score=6.16993 optimum=6.16993 match=1",
+      "4,2 ((K 1) (0 3)) / ((0 1) 0) required=(KS) space=129958 eligible=57773 score=5.55459 optimum=5.55459 match=1",
+      "1,3 (S 0) / 1 required=(SS) space=129958 eligible=57773 score=1.58496 optimum=1.58496 match=1"
+    ],
+    "unary_brute_matches": 12,
+    "unary_cases": 24,
+    "unary_accepted": 24
+  }
+}

@@ -1,0 +1,174 @@
+{
+  "scoring_version": "scoring_v2",
+  "official": false,
+  "problem": "rift_era",
+  "max_score": 100,
+  "profile_id": "8a5128c8276890e4be00b6bce37bba7c54e49fb7c17b59bd93c8dfb95637f6c6",
+  "seeds": [
+    1884962422
+  ],
+  "execution": {
+    "mode": "auto",
+    "requested_jobs": null,
+    "cpu": {
+      "logical_cpus": 32,
+      "process_cpus": 32,
+      "affinity_cpus": null,
+      "affinity_ids": null,
+      "quota_cpus": null,
+      "available_cpus": 32
+    },
+    "resources": {
+      "reserved_cpus": 8,
+      "cpu_worker_limit": 24,
+      "memory": {
+        "total_bytes": 100542349312,
+        "available_bytes": 62862921728,
+        "source": "GlobalMemoryStatusEx"
+      },
+      "reserved_memory_bytes": 4294967296,
+      "estimated_bytes_per_game": 1073741824,
+      "memory_worker_limit": 54,
+      "safe_workers": 24,
+      "worker_affinity": null
+    },
+    "sandbox": true,
+    "workers": 1,
+    "scheduler": {
+      "peak_inflight": 1,
+      "memory_pauses": 0
+    }
+  },
+  "sampling": {
+    "mode": "random",
+    "source": "os_csprng",
+    "seed_count": 1
+  },
+  "ticks": 400,
+  "component_weights": {
+    "adv": 1.0
+  },
+  "margin_scale": null,
+  "opponents": [
+    {
+      "id": "hegemon",
+      "path": "bots/hegemon/main.py"
+    },
+    {
+      "id": "arbiter",
+      "path": "bots/arbiter/main.py"
+    },
+    {
+      "id": "verdant",
+      "path": "bots/verdant/main.py"
+    }
+  ],
+  "calibration": null,
+  "ci_method": "95% percentile bootstrap of complete seed blocks; 2000 resamples",
+  "table": [
+    {
+      "bot": "rift_era",
+      "status": "OK",
+      "score": 51.142028828676516,
+      "max_score": 100,
+      "components": {
+        "adv": 51.142028828676516
+      },
+      "ci95": null,
+      "seed_scores": {
+        "1884962422": 51.142028828676516
+      },
+      "raw": {
+        "V": 52.347650266867696,
+        "V_shadow": 50.01843323875254,
+        "log_R": 0.03807424955357419,
+        "opponent_mean_V": 50.12696293368348
+      },
+      "by_opponent": {
+        "hegemon": {
+          "adv": 51.142028828676516
+        }
+      },
+      "n_games": 1,
+      "fault_games": 0,
+      "opponent_fault_games": 0,
+      "submission_sha256": "d0cc8492d0e2e5d5976b4457ca5c6f26b6de7c1d12dc9e22c04b98f9a6bb6759",
+      "sandbox": [
+        "windows_appcontainer_job"
+      ]
+    }
+  ],
+  "games": {
+    "rift_era": [
+      {
+        "score": 51.142028828676516,
+        "raw": {
+          "V": 52.347650266867696,
+          "V_shadow": 50.01843323875254,
+          "log_R": 0.03807424955357419,
+          "opponent_mean_V": 50.12696293368348
+        },
+        "candidate_fault": false,
+        "opponent_fault": false,
+        "faults": {
+          "n0": 0,
+          "n1": 0,
+          "n2": 0,
+          "n3": 0,
+          "n4": 0,
+          "n5": 0,
+          "n6": 0,
+          "n7": 0
+        },
+        "result": {
+          "sandbox": "windows_appcontainer_job",
+          "sandbox_reason": "Windows native dual-layer sandbox (windows_appcontainer_job)",
+          "R_exact": "48970693149037702013086374033143298078135175606840907140336998062613852748540711999150356593894250685561833344959876508573370329834812401203030515093104304787730121729848868472074087947096229637260968546576420460875884612891875030015507635049234888023979860596961425628720497550152978063154116311818772807915838208/47141219674526424386037576031147832544938247198425786829801068775381016018075069713308355141476915026346526363527043262643084715936020225482809024994862294756050895920055393373333769757174717358459008377855181833925415357798226521146409153978688897850023691091486243486654853462123542376232972734991276195170938035",
+          "score_interval": [
+            "51.142028828676517754483944117895149885832975484885",
+            "51.142028828676517754483944117895149885832975486090"
+          ],
+          "shadow_opponent": "hegemon",
+          "shadow_lineup": [
+            "hegemon",
+            "arbiter",
+            "verdant",
+            "hegemon",
+            "arbiter",
+            "verdant",
+            "hegemon",
+            "arbiter"
+          ],
+          "engine_version": "rift_era_engine_0.4.0",
+          "engine_hash": "ad750c9960693f53d98f982878b103027a909d24a49637711d36ac797e82fc45",
+          "rules_version": "rift_era_rules_r9",
+          "rules_hash": "184f4c681049219166e196c11ecbddbf21e08885eb6dcce60fd025258c5c42b1",
+          "state_hash": "ac03d8b2d84226a9502d16525fd9183f1e2035361d1656e6d18e3e445d94d00a",
+          "shadow_state_hash": "4772a4886ca27ec136a0d3c8d2b2cbc9932a673229f0e682fe93e64557aadd26",
+          "ticks": 400,
+          "practice_clock": true,
+          "map_version": "rift_world_atlas_v1",
+          "strategy_time": {
+            "spent_ns": 173362600,
+            "pool_remaining_ns": 450000000000,
+            "timeouts": 0,
+            "custodial": false
+          },
+          "bot_sha256": "d0cc8492d0e2e5d5976b4457ca5c6f26b6de7c1d12dc9e22c04b98f9a6bb6759",
+          "wall_seconds": 388.1,
+          "shadow_wall_seconds": 384.6
+        },
+        "resource_policy_applied": {
+          "affinity": false,
+          "lower_priority": true
+        },
+        "seed": 1884962422,
+        "component": "adv",
+        "opponent": "hegemon",
+        "config_id": "0",
+        "seat": 0,
+        "wall_s": 775.5107669999998
+      }
+    ]
+  }
+}

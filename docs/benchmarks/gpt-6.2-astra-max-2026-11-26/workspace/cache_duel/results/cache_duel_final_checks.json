@@ -1,0 +1,190 @@
+{
+  "sha256": "51f9e308e4f6a67c5be059ecb9470bc0f3b02ab1ae351d1d8873216957907954",
+  "imports": [
+    "bisect",
+    "json",
+    "random",
+    "sys"
+  ],
+  "protocol_cases": 16,
+  "max_total_seconds": 1.364439,
+  "max_single_step_seconds": 0.075004,
+  "cases": [
+    {
+      "role": "attacker",
+      "capacity": 1,
+      "universe": 2,
+      "length": 1,
+      "seed": 71993,
+      "measured_seconds": 0.064796,
+      "max_step_seconds": 0.064629,
+      "defender_misses": 1,
+      "opt_misses": 1
+    },
+    {
+      "role": "defender",
+      "capacity": 1,
+      "universe": 2,
+      "length": 1,
+      "seed": 71993,
+      "measured_seconds": 0.061746,
+      "max_step_seconds": 0.061538,
+      "defender_misses": 1,
+      "opt_misses": 1
+    },
+    {
+      "role": "attacker",
+      "capacity": 1,
+      "universe": 3,
+      "length": 84,
+      "seed": 71993,
+      "measured_seconds": 0.074499,
+      "max_step_seconds": 0.064747,
+      "defender_misses": 84,
+      "opt_misses": 84
+    },
+    {
+      "role": "defender",
+      "capacity": 1,
+      "universe": 3,
+      "length": 84,
+      "seed": 71993,
+      "measured_seconds": 0.078312,
+      "max_step_seconds": 0.066098,
+      "defender_misses": 62,
+      "opt_misses": 62
+    },
+    {
+      "role": "attacker",
+      "capacity": 2,
+      "universe": 3,
+      "length": 257,
+      "seed": 71993,
+      "measured_seconds": 0.090781,
+      "max_step_seconds": 0.066535,
+      "defender_misses": 162,
+      "opt_misses": 96
+    },
+    {
+      "role": "defender",
+      "capacity": 2,
+      "universe": 3,
+      "length": 257,
+      "seed": 71993,
+      "measured_seconds": 0.097155,
+      "max_step_seconds": 0.062981,
+      "defender_misses": 94,
+      "opt_misses": 80
+    },
+    {
+      "role": "attacker",
+      "capacity": 3,
+      "universe": 6,
+      "length": 813,
+      "seed": 71993,
+      "measured_seconds": 0.149222,
+      "max_step_seconds": 0.075004,
+      "defender_misses": 420,
+      "opt_misses": 142
+    },
+    {
+      "role": "defender",
+      "capacity": 3,
+      "universe": 6,
+      "length": 813,
+      "seed": 71993,
+      "measured_seconds": 0.182826,
+      "max_step_seconds": 0.069992,
+      "defender_misses": 379,
+      "opt_misses": 248
+    },
+    {
+      "role": "attacker",
+      "capacity": 12,
+      "universe": 18,
+      "length": 3,
+      "seed": 71993,
+      "measured_seconds": 0.067118,
+      "max_step_seconds": 0.066711,
+      "defender_misses": 3,
+      "opt_misses": 3
+    },
+    {
+      "role": "defender",
+      "capacity": 12,
+      "universe": 18,
+      "length": 3,
+      "seed": 71993,
+      "measured_seconds": 0.063383,
+      "max_step_seconds": 0.062861,
+      "defender_misses": 3,
+      "opt_misses": 3
+    },
+    {
+      "role": "attacker",
+      "capacity": 8,
+      "universe": 64,
+      "length": 3000,
+      "seed": 71993,
+      "measured_seconds": 0.332324,
+      "max_step_seconds": 0.07043,
+      "defender_misses": 664,
+      "opt_misses": 88
+    },
+    {
+      "role": "defender",
+      "capacity": 8,
+      "universe": 64,
+      "length": 3000,
+      "seed": 71993,
+      "measured_seconds": 0.513893,
+      "max_step_seconds": 0.065186,
+      "defender_misses": 1690,
+      "opt_misses": 1269
+    },
+    {
+      "role": "attacker",
+      "capacity": 32,
+      "universe": 256,
+      "length": 5000,
+      "seed": 71993,
+      "measured_seconds": 0.516993,
+      "max_step_seconds": 0.063486,
+      "defender_misses": 582,
+      "opt_misses": 66
+    },
+    {
+      "role": "defender",
+      "capacity": 32,
+      "universe": 256,
+      "length": 5000,
+      "seed": 71993,
+      "measured_seconds": 1.015044,
+      "max_step_seconds": 0.066617,
+      "defender_misses": 2485,
+      "opt_misses": 1908
+    },
+    {
+      "role": "attacker",
+      "capacity": 64,
+      "universe": 4096,
+      "length": 5000,
+      "seed": 71993,
+      "measured_seconds": 0.530025,
+      "max_step_seconds": 0.058661,
+      "defender_misses": 865,
+      "opt_misses": 129
+    },
+    {
+      "role": "defender",
+      "capacity": 64,
+      "universe": 4096,
+      "length": 5000,
+      "seed": 71993,
+      "measured_seconds": 1.364439,
+      "max_step_seconds": 0.069053,
+      "defender_misses": 3197,
+      "opt_misses": 2683
+    }
+  ]
+}

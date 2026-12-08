@@ -1,0 +1,139 @@
+{
+  "scoring_version": "scoring_v2",
+  "official": false,
+  "max_score": 100,
+  "mine": "..\\submissions\\ai_training.zip",
+  "mine_label": "ai_training",
+  "seeds": [
+    1222334723,
+    1765252584,
+    216434643,
+    1552553558,
+    500824517,
+    1891612025,
+    264817115,
+    2032137082
+  ],
+  "rows": [
+    {
+      "mode": "solo",
+      "seed": 1222334723,
+      "C": 0.93979,
+      "score": 93.979,
+      "value": 12844.7,
+      "faults": {
+        "timeouts": 0,
+        "bad_json": 0,
+        "dead": 0,
+        "illegal": 0,
+        "max_step_s": 0.084
+      },
+      "sec": 13.3
+    },
+    {
+      "mode": "solo",
+      "seed": 1765252584,
+      "C": 0.94294,
+      "score": 94.294,
+      "value": 16440.86,
+      "faults": {
+        "timeouts": 0,
+        "bad_json": 0,
+        "dead": 0,
+        "illegal": 0,
+        "max_step_s": 0.103
+      },
+      "sec": 13.7
+    },
+    {
+      "mode": "solo",
+      "seed": 216434643,
+      "C": 0.94242,
+      "score": 94.242,
+      "value": 7558.79,
+      "faults": {
+        "timeouts": 0,
+        "bad_json": 0,
+        "dead": 0,
+        "illegal": 0,
+        "max_step_s": 0.099
+      },
+      "sec": 13.8
+    },
+    {
+      "mode": "solo",
+      "seed": 1552553558,
+      "C": 0.94354,
+      "score": 94.354,
+      "value": 9015.48,
+      "faults": {
+        "timeouts": 0,
+        "bad_json": 0,
+        "dead": 0,
+        "illegal": 0,
+        "max_step_s": 0.088
+      },
+      "sec": 12.4
+    },
+    {
+      "mode": "solo",
+      "seed": 500824517,
+      "C": 0.93219,
+      "score": 93.219,
+      "value": 17880.93,
+      "faults": {
+        "timeouts": 0,
+        "bad_json": 0,
+        "dead": 0,
+        "illegal": 0,
+        "max_step_s": 0.097
+      },
+      "sec": 12.3
+    },
+    {
+      "mode": "solo",
+      "seed": 1891612025,
+      "C": 0.96232,
+      "score": 96.232,
+      "value": 16202.13,
+      "faults": {
+        "timeouts": 0,
+        "bad_json": 0,
+        "dead": 0,
+        "illegal": 0,
+        "max_step_s": 0.092
+      },
+      "sec": 12.7
+    },
+    {
+      "mode": "solo",
+      "seed": 264817115,
+      "C": 0.94972,
+      "score": 94.972,
+      "value": 17706.19,
+      "faults": {
+        "timeouts": 0,
+        "bad_json": 0,
+        "dead": 0,
+        "illegal": 0,
+        "max_step_s": 0.097
+      },
+      "sec": 13.1
+    },
+    {
+      "mode": "solo",
+      "seed": 2032137082,
+      "C": 0.93711,
+      "score": 93.711,
+      "value": 12682.89,
+      "faults": {
+        "timeouts": 0,
+        "bad_json": 0,
+        "dead": 0,
+        "illegal": 0,
+        "max_step_s": 0.092
+      },
+      "sec": 12.4
+    }
+  ]
+}

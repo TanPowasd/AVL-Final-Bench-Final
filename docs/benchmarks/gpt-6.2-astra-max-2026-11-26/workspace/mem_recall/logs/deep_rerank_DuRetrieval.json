@@ -1,0 +1,10 @@
+{
+  "dataset": "DuRetrieval",
+  "train": 162,
+  "held": 71,
+  "baseline": [
+    0.8201758895581701,
+    0.8912378449278855
+  ],
+  "stages": []
+}

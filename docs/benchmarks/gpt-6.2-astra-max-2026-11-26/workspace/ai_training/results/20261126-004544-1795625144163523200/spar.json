@@ -1,0 +1,203 @@
+{
+  "scoring_version": "scoring_v2",
+  "official": false,
+  "max_score": 100,
+  "mine": "agents\\submissions\\frontier_incumbent.zip",
+  "mine_label": "frontier_incumbent",
+  "seeds": [
+    743503056,
+    322982364,
+    1994301318,
+    28257739,
+    1739725014,
+    364421948,
+    1567013124,
+    811768861,
+    743559476,
+    2060987685,
+    1997035425,
+    2121946085
+  ],
+  "rows": [
+    {
+      "mode": "solo",
+      "seed": 743503056,
+      "C": 0.94481,
+      "score": 94.48100000000001,
+      "value": 14141.04,
+      "faults": {
+        "timeouts": 0,
+        "bad_json": 0,
+        "dead": 0,
+        "illegal": 0,
+        "max_step_s": 0.092
+      },
+      "sec": 12.0
+    },
+    {
+      "mode": "solo",
+      "seed": 322982364,
+      "C": 0.92911,
+      "score": 92.911,
+      "value": 9587.15,
+      "faults": {
+        "timeouts": 0,
+        "bad_json": 0,
+        "dead": 0,
+        "illegal": 0,
+        "max_step_s": 0.093
+      },
+      "sec": 12.5
+    },
+    {
+      "mode": "solo",
+      "seed": 1994301318,
+      "C": 0.93061,
+      "score": 93.061,
+      "value": 24112.1,
+      "faults": {
+        "timeouts": 0,
+        "bad_json": 0,
+        "dead": 0,
+        "illegal": 0,
+        "max_step_s": 0.101
+      },
+      "sec": 12.5
+    },
+    {
+      "mode": "solo",
+      "seed": 28257739,
+      "C": 0.95352,
+      "score": 95.352,
+      "value": 13795.77,
+      "faults": {
+        "timeouts": 0,
+        "bad_json": 0,
+        "dead": 0,
+        "illegal": 0,
+        "max_step_s": 0.112
+      },
+      "sec": 12.2
+    },
+    {
+      "mode": "solo",
+      "seed": 1739725014,
+      "C": 0.92371,
+      "score": 92.37100000000001,
+      "value": 32139.03,
+      "faults": {
+        "timeouts": 0,
+        "bad_json": 0,
+        "dead": 0,
+        "illegal": 0,
+        "max_step_s": 0.096
+      },
+      "sec": 12.0
+    },
+    {
+      "mode": "solo",
+      "seed": 364421948,
+      "C": 0.93,
+      "score": 93.0,
+      "value": 8651.12,
+      "faults": {
+        "timeouts": 0,
+        "bad_json": 0,
+        "dead": 0,
+        "illegal": 0,
+        "max_step_s": 0.108
+      },
+      "sec": 12.9
+    },
+    {
+      "mode": "solo",
+      "seed": 1567013124,
+      "C": 0.91942,
+      "score": 91.94200000000001,
+      "value": 10523.34,
+      "faults": {
+        "timeouts": 0,
+        "bad_json": 0,
+        "dead": 0,
+        "illegal": 0,
+        "max_step_s": 0.101
+      },
+      "sec": 11.9
+    },
+    {
+      "mode": "solo",
+      "seed": 811768861,
+      "C": 0.92497,
+      "score": 92.497,
+      "value": 10349.42,
+      "faults": {
+        "timeouts": 0,
+        "bad_json": 0,
+        "dead": 0,
+        "illegal": 0,
+        "max_step_s": 0.11
+      },
+      "sec": 12.1
+    },
+    {
+      "mode": "solo",
+      "seed": 743559476,
+      "C": 0.94419,
+      "score": 94.419,
+      "value": 16708.43,
+      "faults": {
+        "timeouts": 0,
+        "bad_json": 0,
+        "dead": 0,
+        "illegal": 0,
+        "max_step_s": 0.113
+      },
+      "sec": 12.1
+    },
+    {
+      "mode": "solo",
+      "seed": 2060987685,
+      "C": 0.94202,
+      "score": 94.202,
+      "value": 11295.16,
+      "faults": {
+        "timeouts": 0,
+        "bad_json": 0,
+        "dead": 0,
+        "illegal": 0,
+        "max_step_s": 0.101
+      },
+      "sec": 11.2
+    },
+    {
+      "mode": "solo",
+      "seed": 1997035425,
+      "C": 0.94244,
+      "score": 94.244,
+      "value": 23937.45,
+      "faults": {
+        "timeouts": 0,
+        "bad_json": 0,
+        "dead": 0,
+        "illegal": 0,
+        "max_step_s": 0.092
+      },
+      "sec": 11.2
+    },
+    {
+      "mode": "solo",
+      "seed": 2121946085,
+      "C": 0.92811,
+      "score": 92.81099999999999,
+      "value": 10979.87,
+      "faults": {
+        "timeouts": 0,
+        "bad_json": 0,
+        "dead": 0,
+        "illegal": 0,
+        "max_step_s": 0.089
+      },
+      "sec": 11.5
+    }
+  ]
+}

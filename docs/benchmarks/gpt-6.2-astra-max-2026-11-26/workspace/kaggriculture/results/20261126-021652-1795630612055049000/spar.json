@@ -1,0 +1,46 @@
+{
+  "scoring_version": "scoring_v2",
+  "official": false,
+  "max_score": 100,
+  "mine": "cash_trial",
+  "seed_count": 2,
+  "seeds": [
+    2021617,
+    520939
+  ],
+  "rows": [
+    {
+      "opp": "passive",
+      "score": 99.44529303234154,
+      "w": 4,
+      "d": 0,
+      "l": 0,
+      "mine_cash": 222858.5,
+      "opp_cash": 3000.0,
+      "sec": 10.7,
+      "games": 4
+    },
+    {
+      "opp": "random",
+      "score": 98.12440478618598,
+      "w": 4,
+      "d": 0,
+      "l": 0,
+      "mine_cash": 175809.5,
+      "opp_cash": 1805.0,
+      "sec": 10.1,
+      "games": 4
+    },
+    {
+      "opp": "greedy",
+      "score": 99.28504232478682,
+      "w": 4,
+      "d": 0,
+      "l": 0,
+      "mine_cash": 208857.0,
+      "opp_cash": 4707.5,
+      "sec": 10.1,
+      "games": 4
+    }
+  ]
+}

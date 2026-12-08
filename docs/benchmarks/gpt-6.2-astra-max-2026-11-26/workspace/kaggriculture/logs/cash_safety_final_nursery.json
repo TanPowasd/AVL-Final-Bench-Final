@@ -1,0 +1,154 @@
+{
+ "sha256": "0d26f026a76d8e6ba8c8e8574b40eec6f299552a0afdd4b0fef915017fe1da4f",
+ "bytes": 19564,
+ "members": [
+  "economy.py",
+  "main.py",
+  "market_watch.py",
+  "planner.py",
+  "routing.py",
+  "trading.py"
+ ],
+ "mirror": [
+  {
+   "seed": 1123903,
+   "cash": [
+    132526.0,
+    132526.0
+   ],
+   "stats": [
+    {
+     "errors": 0,
+     "step_ms_max": 32.1,
+     "total_s": 1.56,
+     "calls": 719,
+     "overage_used_s": 0.0,
+     "overage_left_s": 60.0,
+     "timeout": false,
+     "timeout_step": -1,
+     "first_error": ""
+    },
+    {
+     "errors": 0,
+     "step_ms_max": 113.0,
+     "total_s": 2.48,
+     "calls": 719,
+     "overage_used_s": 0.0,
+     "overage_left_s": 60.0,
+     "timeout": false,
+     "timeout_step": -1,
+     "first_error": ""
+    }
+   ],
+   "peak_working_set_bytes": [
+    22949888,
+    22736896
+   ]
+  },
+  {
+   "seed": 7309517,
+   "cash": [
+    101055.0,
+    101055.0
+   ],
+   "stats": [
+    {
+     "errors": 0,
+     "step_ms_max": 31.1,
+     "total_s": 1.53,
+     "calls": 719,
+     "overage_used_s": 0.0,
+     "overage_left_s": 60.0,
+     "timeout": false,
+     "timeout_step": -1,
+     "first_error": ""
+    },
+    {
+     "errors": 0,
+     "step_ms_max": 32.2,
+     "total_s": 1.53,
+     "calls": 719,
+     "overage_used_s": 0.0,
+     "overage_left_s": 60.0,
+     "timeout": false,
+     "timeout_step": -1,
+     "first_error": ""
+    }
+   ],
+   "peak_working_set_bytes": [
+    23191552,
+    23240704
+   ]
+  },
+  {
+   "seed": 3313837,
+   "cash": [
+    81173.0,
+    81173.0
+   ],
+   "stats": [
+    {
+     "errors": 0,
+     "step_ms_max": 33.5,
+     "total_s": 1.51,
+     "calls": 719,
+     "overage_used_s": 0.0,
+     "overage_left_s": 60.0,
+     "timeout": false,
+     "timeout_step": -1,
+     "first_error": ""
+    },
+    {
+     "errors": 0,
+     "step_ms_max": 30.4,
+     "total_s": 1.48,
+     "calls": 719,
+     "overage_used_s": 0.0,
+     "overage_left_s": 60.0,
+     "timeout": false,
+     "timeout_step": -1,
+     "first_error": ""
+    }
+   ],
+   "peak_working_set_bytes": [
+    22929408,
+    22994944
+   ]
+  },
+  {
+   "seed": 5243,
+   "cash": [
+    128158.0,
+    122978.0
+   ],
+   "stats": [
+    {
+     "errors": 0,
+     "step_ms_max": 38.0,
+     "total_s": 1.67,
+     "calls": 719,
+     "overage_used_s": 0.0,
+     "overage_left_s": 60.0,
+     "timeout": false,
+     "timeout_step": -1,
+     "first_error": ""
+    },
+    {
+     "errors": 0,
+     "step_ms_max": 37.7,
+     "total_s": 1.71,
+     "calls": 719,
+     "overage_used_s": 0.0,
+     "overage_left_s": 60.0,
+     "timeout": false,
+     "timeout_step": -1,
+     "first_error": ""
+    }
+   ],
+   "peak_working_set_bytes": [
+    23089152,
+    22765568
+   ]
+  }
+ ]
+}

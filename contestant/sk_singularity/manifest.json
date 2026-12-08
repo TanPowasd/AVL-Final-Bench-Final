@@ -1,0 +1,33 @@
+{
+  "format": "afb-contestant-kit/2",
+  "submission": "agents/submissions/my_solution.cpp",
+  "unified_submission": "../submissions/sk_singularity.cpp",
+  "files": {
+    "agents/baselines/beam_evo.cpp": "966aa9c957ee088ac49503d185f30221479a04b7009b299dabc0360a28ec29b3",
+    "agents/starter.cpp": "5a09a054acce15c61c7663a16005862cf52b16daf3ba1f40fe4d64058de5306e",
+    "agents/submissions/.gitkeep": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "AGENTS.md": "1c6bae954c344044ce9d9af42321068322919491e6280cb87a3972b87bc8a7e0",
+    "AI_README.md": "24f6cb6cfac8d20230e33ab1ecef3d867ff285717cb93baf705973c9f658bbd7",
+    "config/format.json": "065bdb84c807d1af41d73b1707072fb071d32dba94236101096c4870f50eedf0",
+    "config/practice_suite.json": "e103f018aa14ff2d1e4aee259672955c47515c29fdeaeead46430394364af56e",
+    "config/workspace.json": "9cf4ab89de1894470affdf88a76c64adc0bb0f95a07d131fe986f271c8b47963",
+    "engine/common.py": "54fa0b6e076f843632956249bdf7bb96ae78a8b27b52073646dcc2d468c1b56e",
+    "engine/judge_cli.cpp": "4bb28c57b2cde02290c260058dc786a9e427212a452094806ffd144e6f732386",
+    "engine/policy.py": "275015ee63ab44e91902378b64deaaa84a251913e733d37e203a13ee0094d208",
+    "engine/replay.py": "0ba39c24a04225f5b04b5d8ea6dc2a99f653b94635b65821a1b2c25f983ad2fe",
+    "engine/runner.py": "79a392363d85f732aaa912ce36a27a02204dfb00bf66d6fbbf4098ff3cc7fd16",
+    "engine/sk_core.hpp": "a7bc24f77c41377dca6ec2974893d11a1416dedf51c86d0ec0f68ff827b684e3",
+    "FORMAT.md": "d9133af56750cb00a9fd4285653e0716869e0a4c3ee289d67458d74444310557",
+    "handbook/combinator-guide.md": "ef71b3586fb77b7c8be91648a35acb678ca38bf85bec963e4050aa2f86039a95",
+    "handbook/contest-rules.md": "5e4fbdfe30df6bd0213b349dec5b6c1492aeaaf677f93b33d48d98be77d64f2e",
+    "logs/.gitkeep": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "prompts/task.txt": "3d6779fb4e6a9d4b7ba088d0af58351bae15fb11722413d26777364d5511e205",
+    "README.md": "077563a86e2adab31b621b487c1221d740e1adbe1d82945c8df9d8796010f144",
+    "replays/.gitkeep": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "replays/replay_demo.json": "634c456bfd40bd3e751efbcdb9c2af47bd9dd6db9b60d46ee32145d5ea16c101",
+    "results/.gitkeep": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "scripts/record_replay.py": "0136d081e3d881132a1e901e2edf9804d2de04310232af83379de9676e364be3",
+    "scripts/spar.py": "e8bbd3e81eabe9fee8d84201e199926146e274390b1cccd1fd56d6a43a9cbdb3",
+    "viz/player.html": "f6a0f4f95992f22336af5e37d2caf1cb601a19d3e7714570531633935c0567ed"
+  }
+}

@@ -1,0 +1,528 @@
+#include <algorithm>
+#include <array>
+#include <cmath>
+#include <cstdint>
+#include <iostream>
+#include <limits>
+#include <memory>
+#include <utility>
+#include <vector>
+
+using std::array;
+using std::vector;
+
+namespace rabbit {
+
+// A cell stores two cube coordinates and the bipartition bit. A one-step
+// move changes exactly one cube coordinate. Even a 5000-turn run cannot
+// change either stored coordinate by more than 5000.
+constexpr int side = 16384, origin = side / 2;
+constexpr int dx = 2 * side, dy = 2;
+constexpr array<int, 6> two{dx, -dx, dy, -dy, dx - dy, dy - dx};
+constexpr int impossible = 10;
+
+int cellId(int x, int y, int sideBit) {
+    return (x + origin) * dx + (y + origin) * dy + sideBit;
+}
+int cx(int p) { return p / dx - origin; }
+int cy(int p) { return (p / 2) % side - origin; }
+int cz(int p) { return 1 + (p & 1) - cx(p) - cy(p); }
+int distance(int p, int q) {
+    return std::abs(cx(p)-cx(q)) + std::abs(cy(p)-cy(q)) + std::abs(cz(p)-cz(q));
+}
+void outputCell(int p) {
+    std::cout << ' ' << cx(p) - cz(p) << ' ' << cy(p) - cz(p);
+}
+array<int, 3> adjacent(int p) {
+    int s = (p & 1) ? -1 : 1;
+    return {p + s, p + s * (dx + 1), p + s * (dy + 1)};
+}
+
+struct Cell {
+    unsigned char occupied = 0, forbidden = 0, blockedOne = 0, blockedTwo = 0;
+    unsigned char primality = 0;
+    int stamp = 0, index = 0, lastSeen = -1000;
+    float visits = 0;
+};
+
+class Board {
+    static constexpr int tile = 32, across = side / tile;
+    using Tile = array<Cell, 2 * tile * tile>;
+    vector<std::unique_ptr<Tile>> tiles;
+    vector<int> primes;
+
+    bool primeInteger(int n) const {
+        if (n < 2) return false;
+        for (int f : primes) {
+            if (f * f > n) break;
+            if (n % f == 0) return false;
+        }
+        return true;
+    }
+
+public:
+    Board() : tiles(across * across) {
+        for (int n = 2; n <= 24000; ++n)
+            if (primeInteger(n)) primes.push_back(n);
+    }
+    Cell& operator[](int p) {
+        int x = p / dx, y = (p / 2) % side;
+        auto& t = tiles[(x / tile) * across + y / tile];
+        if (!t) t = std::make_unique<Tile>();
+        return (*t)[((x % tile) * tile + y % tile) * 2 + (p & 1)];
+    }
+    bool prime(int p) {
+        Cell& c = (*this)[p];
+        if (!c.primality) {
+            int a = cx(p) - cz(p), b = cy(p) - cz(p);
+            bool pr;
+            if (!a || !b || a == b) {
+                int r = std::max(std::abs(a), std::abs(b));
+                pr = r % 3 == 2 && primeInteger(r);
+            } else {
+                pr = primeInteger(a*a - a*b + b*b);
+            }
+            c.primality = pr ? 2 : 1;
+        }
+        return c.primality == 2;
+    }
+    bool legal(int p) {
+        Cell& c = (*this)[p];
+        return !c.occupied && !c.forbidden;
+    }
+    int degree(int p) {
+        Cell& c = (*this)[p];
+        return 3 - c.blockedOne + (prime(p) ? 6 - c.blockedTwo : 0);
+    }
+    template<class Fn>
+    void moves(int p, Fn fn) {
+        for (int q : adjacent(p)) if (!(*this)[q].occupied) fn(q);
+        if (prime(p)) for (int d : two) if (!(*this)[p+d].occupied) fn(p+d);
+    }
+    // Every new pair of occupied cells bans its possible third points.
+    // Counts let the planner undo speculative placements exactly.
+    void mark(int p, int delta) {
+        (*this)[p].occupied += delta;
+        for (int q : adjacent(p)) (*this)[q].blockedOne += delta;
+        for (int d : two) {
+            Cell& q = (*this)[p+d];
+            q.blockedTwo += delta;
+            if (q.occupied) {
+                (*this)[p-d].forbidden += delta;
+                (*this)[p+2*d].forbidden += delta;
+            }
+            if ((*this)[p+2*d].occupied) q.forbidden += delta;
+        }
+    }
+    bool compatible(int p, int q) {
+        if (!legal(p) || !legal(q) || p == q) return false;
+        for (int d : two) {
+            if (q == p+d && ((*this)[p-d].occupied || (*this)[q+d].occupied)) return false;
+            if (q == p+2*d && (*this)[p+d].occupied) return false;
+        }
+        return true;
+    }
+    int finish(int p, array<int, 2>* result = nullptr) {
+        int n = degree(p);
+        if (n > 2) return impossible;
+        array<int, 2> out{};
+        int k = 0;
+        moves(p, [&](int q) { out[k++] = q; });
+        if ((n >= 1 && !legal(out[0])) || (n == 2 && !compatible(out[0], out[1])))
+            return impossible;
+        if (result) *result = out;
+        return n;
+    }
+    array<bool, 12> unbannedAround(int p) {
+        array<bool, 12> available{};
+        int k = 0;
+        for (int d : two) for (int step : {1, 2}) available[k++] = legal(p + d * step);
+        return available;
+    }
+    // An adjacent pair of permanently unplaceable cells can let the rabbit
+    // alternate indefinitely. Reject setup moves that grant it such a pair.
+    double geometryCost(int p, const array<bool, 12>& before) {
+        double cost = 0;
+        int k = 0;
+        for (int d : two) for (int step : {1, 2}) {
+            int q = p + d * step;
+            if (!before[k++] || !(*this)[q].forbidden) continue;
+            cost += prime(q) ? 0.009 : 0.003;
+            for (int v : adjacent(q))
+                if (!(*this)[v].occupied && (*this)[v].forbidden) return 3;
+            if (prime(q)) for (int e : two) {
+                int v = q + e;
+                if (!(*this)[v].occupied && (*this)[v].forbidden && prime(v)) return 3;
+            }
+        }
+        return cost;
+    }
+};
+
+struct Hypothesis { int p; double weight; };
+using Belief = vector<Hypothesis>;
+struct Action {
+    int k = 0;
+    array<int, 2> p{};
+    bool contains(int v) const { return (k >= 1 && p[0] == v) || (k == 2 && p[1] == v); }
+};
+
+struct Node {
+    int p, depth, degree = 0;
+    bool prime = false;
+    array<int, 9> next{};
+    array<float, 9> weights{};
+    double traffic = 0, proposal = 0;
+};
+
+class Hunter {
+    Board board;
+    Belief belief{{cellId(1, 0, 0), 1.0}};
+    int turn = 0, bank = 0, stamp = 0;
+    int lastPlacement = 0, siege = -1, lastContact = 0;
+    double lastX = 1, lastY = 0, velX = 0, velY = 0;
+    static constexpr int horizon = 5;
+    vector<Node> nodes;
+    vector<int> roots;
+    array<int, horizon+1> ends{};
+
+    double heat(int p) {
+        auto& c = board[p];
+        return c.visits * 36.0 / (36.0 + turn - c.lastSeen);
+    }
+
+    bool safeShot(Action a) {
+        bool safe = true;
+        for (int j = 0; j < a.k; ++j) {
+            auto before = board.unbannedAround(a.p[j]);
+            board.mark(a.p[j], 1);
+            if (board.geometryCost(a.p[j], before) >= 1) safe = false;
+        }
+        for (int j = a.k-1; j >= 0; --j) board.mark(a.p[j], -1);
+        return safe;
+    }
+
+    // Some cells cannot be occupied after two aligned placements. A second
+    // way of eliminating a repeatedly visited cell is to reserve its entire
+    // set of exits. Check the whole reservation before committing to it.
+    bool ring(int p, vector<int>& open) {
+        open.clear();
+        board.moves(p,[&](int q){ open.push_back(q); });
+        int n = 0;
+        for (int q : open) {
+            if (!board.legal(q)) break;
+            board.mark(q, 1);
+            ++n;
+        }
+        for (int i = n-1; i >= 0; --i) board.mark(open[i], -1);
+        return n == int(open.size());
+    }
+
+    double moveWeight(int p, int q) {
+        int deg = board.degree(q);
+        double progress = velX * (cx(q)-cx(p)) + velY * (cy(q)-cy(p))
+                        - (velX+velY) * (cz(q)-cz(p));
+        double w = std::clamp(1.0 + 0.85 * progress, 0.22, 2.5);
+        w *= board.prime(q) ? 5.2 : 1.0;
+        if (deg < 3) w *= deg == 2 ? 0.72 : 0.14;
+        if (turn - board[q].lastSeen < 4) w *= 0.75;
+        return w;
+    }
+
+    int registerNode(int p, int depth) {
+        Cell& c = board[p];
+        if (c.stamp == stamp) return c.index;
+        c.stamp = stamp;
+        c.index = int(nodes.size());
+        nodes.push_back({p, depth, 0, board.prime(p)});
+        return c.index;
+    }
+    void buildGraph() {
+        ++stamp;
+        nodes.clear();
+        roots.clear();
+        for (auto h : belief) roots.push_back(registerNode(h.p, 0));
+        size_t it = 0;
+        for (int depth = 0; depth <= horizon; ++depth) {
+            ends[depth] = int(nodes.size());
+            if (depth == horizon) break;
+            for (; it < size_t(ends[depth]); ++it) {
+                int p = nodes[it].p;
+                board.moves(p, [&](int q) {
+                    int id = registerNode(q, depth + 1);
+                    auto& n = nodes[it];
+                    n.next[n.degree] = id;
+                    n.weights[n.degree++] = float(moveWeight(p, q));
+                });
+            }
+        }
+        // Predict visits using only observations and legal transitions. A
+        // preparatory trap may intercept a prime, or cover a future exit.
+        vector<double> mass(nodes.size()), next(nodes.size());
+        for (size_t i = 0; i < roots.size(); ++i) mass[roots[i]] = belief[i].weight;
+        for (int h = 1; h <= horizon; ++h) {
+            std::fill(next.begin(), next.end(), 0);
+            for (int i = 0; i < ends[h-1]; ++i) {
+                const auto& n = nodes[i];
+                if (mass[i] < 1e-9 || !n.degree) continue;
+                double sum = 0;
+                for (int j = 0; j < n.degree; ++j) sum += n.weights[j];
+                for (int j = 0; j < n.degree; ++j)
+                    next[n.next[j]] += mass[i] * (0.8 * n.weights[j] / sum + 0.2 / n.degree);
+            }
+            for (int i = 0; i < ends[h]; ++i) if (next[i] > 0) {
+                auto& n = nodes[i];
+                n.traffic += next[i];
+                n.proposal += next[i] * (n.prime ? 2.9 : 0.25) / std::sqrt(double(h));
+                if (!n.prime && board.degree(n.p) == 3) {
+                    for (int q : adjacent(n.p)) if (board[q].stamp == stamp)
+                        nodes[board[q].index].proposal += next[i] * (h == 1 ? 0.45 : 1.7) / h;
+                }
+            }
+            mass.swap(next);
+        }
+    }
+
+    // Until the bucket refills, consider every legal escape and the earliest
+    // turn on which all exits can be bought together. Mix a worst-response
+    // estimate with transition weights to value both forks and forced lines.
+    double evaluate(int spent) {
+        int count = int(nodes.size());
+        vector<float> now(count), later(count);
+        vector<unsigned char> cost(count);
+        for (int i = 0; i < count; ++i) {
+            auto& n = nodes[i];
+            cost[i] = static_cast<unsigned char>(board.finish(n.p));
+            later[i] = cost[i] <= std::min(4, bank-2*spent+horizon)/2 ? 1.f : (n.prime ? 0.011f : 0.065f);
+        }
+        for (int h = horizon-1; h >= 0; --h) {
+            int credits = std::min(4, bank-2*spent+h)/2;
+            for (int i = 0; i < ends[h]; ++i) {
+                const auto& n = nodes[i];
+                if (h && cost[i] <= credits) { now[i] = 1; continue; }
+                double weighted = 0, sum = 0, least = 1;
+                int exits = 0;
+                for (int j = 0; j < n.degree; ++j) {
+                    int v = n.next[j];
+                    if (board[nodes[v].p].occupied) continue;
+                    double w = n.weights[j];
+                    weighted += w * later[v];
+                    sum += w;
+                    least = std::min<double>(least, later[v]);
+                    ++exits;
+                }
+                if (!exits) { now[i] = 1; continue; }
+                double value = 0.64 * weighted/sum + 0.36 * least;
+                double pressure = (n.prime ? 0.0022 : 0.009) + 0.008 / exits;
+                now[i] = float(value + (1-value) * pressure);
+            }
+            later.swap(now);
+        }
+        double sum = 0, least = 1;
+        for (size_t i = 0; i < roots.size(); ++i) {
+            double v = later[roots[i]];
+            sum += belief[i].weight * v;
+            least = std::min(least, v);
+        }
+        return 0.85 * sum + 0.15 * least;
+    }
+
+    Action choose() {
+        Action bestShot;
+        double bestMass = 0;
+        for (auto h : belief) {
+            array<int, 2> out{};
+            int k = board.finish(h.p, &out);
+            if (k > bank/2) continue;
+            double mass = h.weight / (1 + 0.08*k);
+            if (mass > bestMass && (belief.size() == 1 || safeShot({k,out}))) {
+                bestMass = mass; bestShot = {k, out};
+            }
+        }
+        if (bestMass > 0) return bestShot;
+        if (bank != 4) return {};
+        buildGraph();
+        bool stale = turn-lastPlacement >= 7;
+        int rootOnly = belief.size() == 1 ? belief[0].p : -1;
+        if (siege >= 0 && board[siege].stamp == stamp && nodes[board[siege].index].depth <= 2)
+            lastContact = turn;
+        if (turn-lastContact > 8) siege = -1;
+        vector<int> exits;
+        if (siege < 0) {
+            double hottest = 2.7;
+            for (const auto& n : nodes) {
+                if (n.depth > 2) break;
+                double v = heat(n.p);
+                if (v > hottest && !board[n.p].occupied && ring(n.p,exits) && exits.size() > 2) {
+                    hottest = v;
+                    siege = n.p;
+                    lastContact = turn;
+                }
+            }
+        }
+        if (siege >= 0 && (!ring(siege,exits) || exits.size() <= 2)) siege = -1;
+        vector<int> options;
+        for (int i = 0; i < int(nodes.size()); ++i) {
+            auto& n = nodes[i];
+            if (n.p == rootOnly || !board.legal(n.p)) continue;
+            n.proposal += std::min(10.0,heat(n.p)) * 0.9;
+            if (siege == n.p) n.proposal += 15;
+            if (siege >= 0 && std::find(exits.begin(),exits.end(),n.p) != exits.end()) n.proposal += 5;
+            if (n.proposal > 0) options.push_back(i);
+        }
+        int limit = std::min<int>(stale ? 65 : 24, options.size());
+        std::partial_sort(options.begin(), options.begin()+limit, options.end(),
+            [&](int i, int j) { return nodes[i].proposal > nodes[j].proposal; });
+        double bestValue = stale ? -2.0 : evaluate(0);
+        Action best;
+        for (int k = 0; k < limit; ++k) {
+            const auto& n = nodes[options[k]];
+            auto before = board.unbannedAround(n.p);
+            board.mark(n.p, 1);
+            double penalty = board.geometryCost(n.p, before);
+            if (penalty < 1) {
+                double progress = std::min(15.0, n.proposal) * 0.072 + 0.015;
+                if (n.depth == 0) progress *= 0.80;
+                double score = evaluate(1) + progress - penalty;
+                if (score > bestValue) { bestValue = score; best = {1, {n.p, 0}}; }
+            }
+            board.mark(n.p, -1);
+        }
+        return best;
+    }
+
+    struct Event {
+        int p, channel;
+        double weight;
+        bool kill;
+    };
+    vector<Event> outcomes(Action a) {
+        vector<Event> events;
+        for (int j = 0; j < a.k; ++j) board.mark(a.p[j], 1);
+        for (auto h : belief) {
+            int bounce = 0;
+            for (int j = 0; j < a.k; ++j) if (a.p[j] == h.p) bounce = j+1;
+            if (bounce) board.mark(h.p, -1);
+            int channel = 2*bounce + int(board.prime(h.p));
+            array<int, 9> out;
+            array<double, 9> weights;
+            int k = 0;
+            double sum = 0;
+            board.moves(h.p, [&](int p) {
+                out[k] = p;
+                weights[k] = moveWeight(h.p, p);
+                sum += weights[k++];
+            });
+            for (int j = 0; j < k; ++j) {
+                bool kill = board.finish(out[j]) <= std::min(4, bank-2*a.k+1)/2;
+                events.push_back({out[j], channel, h.weight*(0.75*weights[j]/sum + 0.25/k), kill});
+            }
+            if (bounce) board.mark(h.p, 1);
+        }
+        for (int j = a.k-1; j >= 0; --j) board.mark(a.p[j], -1);
+        std::sort(events.begin(), events.end(), [](auto& x, auto& y) {
+            return x.channel != y.channel ? x.channel < y.channel : x.p < y.p;
+        });
+        size_t used = 0;
+        for (auto e : events) {
+            if (used && events[used-1].p == e.p && events[used-1].channel == e.channel)
+                events[used-1].weight += e.weight;
+            else events[used++] = e;
+        }
+        events.resize(used);
+        return events;
+    }
+
+    int chooseProbe(const vector<Event>& events) {
+        if (events.empty()) return belief[0].p;
+        int first = events.front().p;
+        int xmin = cx(first), xmax = xmin, ymin = cy(first), ymax = ymin;
+        int diameter = 0;
+        for (auto e : events) {
+            xmin = std::min(xmin, cx(e.p)); xmax = std::max(xmax, cx(e.p));
+            ymin = std::min(ymin, cy(e.p)); ymax = std::max(ymax, cy(e.p));
+            diameter = std::max(diameter, distance(first, e.p));
+        }
+        int range = 2*diameter+1;
+        struct Group { int count = 0; double sum = 0, kill = 0, bestKill = 0; };
+        vector<Group> bins(6*range);
+        vector<int> used;
+        int answer = first;
+        double best = std::numeric_limits<double>::infinity();
+        auto tryProbe = [&](int s) {
+            int base = distance(s, first) - diameter;
+            for (auto e : events) {
+                int idx = e.channel*range + distance(s,e.p)-base;
+                Group& b = bins[idx];
+                if (!b.count++) used.push_back(idx);
+                b.sum += e.weight;
+                if (e.kill) { b.kill += e.weight; b.bestKill = std::max(b.bestKill,e.weight); }
+            }
+            double v = 0;
+            int biggest = 0;
+            for (int idx : used) {
+                Group& b = bins[idx];
+                biggest = std::max(biggest,b.count);
+                v += b.sum*(b.count-1) + 0.025*b.count*(b.count-1);
+                if (b.count > 1) v += 6.0*b.kill + 2.0*(b.kill-b.bestKill);
+                b = {};
+            }
+            v += 0.32 * biggest;
+            if (v < best) { best = v; answer = s; }
+            used.clear();
+        };
+        int step = std::max(1, std::max(xmax-xmin, ymax-ymin)/12);
+        for (int x = xmin-1; x <= xmax+1; x += step)
+            for (int y = ymin-1; y <= ymax+1; y += step)
+                for (int bit = 0; bit < 2; ++bit) tryProbe(cellId(x,y,bit));
+        for (auto e : events) if (e.kill) tryProbe(e.p);
+        return answer;
+    }
+
+public:
+    void play() {
+        std::cout << "1 2\n" << std::flush;
+        for (turn = 1; turn <= 5000; ++turn) {
+            bank = std::min(4, bank+1);
+            Action action = choose();
+            vector<Event> events = outcomes(action);
+            int probe = chooseProbe(events);
+            std::cout << action.k;
+            for (int j = 0; j < action.k; ++j) outputCell(action.p[j]);
+            outputCell(probe);
+            std::cout << '\n' << std::flush;
+            int status, dist, flash, bounce;
+            if (!(std::cin >> status >> dist >> flash >> bounce) || status) return;
+            bank -= 2*action.k;
+            for (int j = 0; j < action.k; ++j) if (j+1 != bounce) {
+                board.mark(action.p[j], 1);
+                lastPlacement = turn;
+                if (action.p[j] == siege) siege = -1;
+            }
+            belief.clear();
+            double sum = 0, x = 0, y = 0;
+            for (auto e : events) if (e.channel == 2*bounce+flash && distance(e.p,probe) == dist) {
+                belief.push_back({e.p, e.weight});
+                sum += e.weight;
+            }
+            if (belief.empty()) return;
+            for (auto& h : belief) {
+                h.weight = 0.8*h.weight/sum + 0.2/belief.size();
+                x += h.weight * cx(h.p); y += h.weight * cy(h.p);
+                board[h.p].visits = float(heat(h.p)+h.weight);
+                board[h.p].lastSeen = turn;
+            }
+            velX = 0.70*velX + 0.30*(x-lastX);
+            velY = 0.70*velY + 0.30*(y-lastY);
+            lastX = x; lastY = y;
+        }
+    }
+};
+}
+
+int main() {
+    std::ios::sync_with_stdio(false);
+    std::cin.tie(nullptr);
+    rabbit::Hunter hunter;
+    hunter.play();
+}

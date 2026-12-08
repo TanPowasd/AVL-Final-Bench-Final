@@ -1,0 +1,10 @@
+{
+  "dataset": "VideoRetrieval",
+  "train": 176,
+  "held": 84,
+  "baseline": [
+    0.7009862986177264,
+    0.7405463895791997
+  ],
+  "stages": []
+}

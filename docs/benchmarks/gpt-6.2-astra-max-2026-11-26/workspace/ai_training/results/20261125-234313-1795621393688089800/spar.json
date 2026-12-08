@@ -1,0 +1,43 @@
+{
+  "scoring_version": "scoring_v2",
+  "official": false,
+  "max_score": 100,
+  "mine": "..\\submissions\\ai_training.zip",
+  "mine_label": "ai_training",
+  "seeds": [
+    41021,
+    70973
+  ],
+  "rows": [
+    {
+      "mode": "solo",
+      "seed": 41021,
+      "C": 0.95791,
+      "score": 95.791,
+      "value": 9576.39,
+      "faults": {
+        "timeouts": 0,
+        "bad_json": 0,
+        "dead": 0,
+        "illegal": 0,
+        "max_step_s": 0.086
+      },
+      "sec": 9.8
+    },
+    {
+      "mode": "solo",
+      "seed": 70973,
+      "C": 0.93115,
+      "score": 93.11500000000001,
+      "value": 10364.87,
+      "faults": {
+        "timeouts": 0,
+        "bad_json": 0,
+        "dead": 0,
+        "illegal": 0,
+        "max_step_s": 0.079
+      },
+      "sec": 9.9
+    }
+  ]
+}

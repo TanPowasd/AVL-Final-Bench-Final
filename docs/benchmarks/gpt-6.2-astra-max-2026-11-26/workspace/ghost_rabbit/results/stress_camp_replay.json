@@ -1,0 +1,28 @@
+[
+  {
+    "name": "shelter_901",
+    "family": "shelter",
+    "strategy": "shelter",
+    "seed": 901,
+    "verdict": "WA",
+    "msg": "Rabbit escaped after 5000 turns",
+    "P": 1,
+    "Q": 2,
+    "P_red": 1,
+    "Q_red": 2,
+    "q": 0.5,
+    "captured": false,
+    "singularity": false,
+    "raw_score": 0.0,
+    "norm_score": 0.0,
+    "turns": 5000,
+    "traps_placed": 53,
+    "bounces": 3,
+    "prime_flashes": 4982,
+    "cpu_ms": 375.0,
+    "active_ms": 449.07,
+    "interactor_ms": 441.7,
+    "wall_ms": 990.21,
+    "mem_mb": 7.89
+  }
+]

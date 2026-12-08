@@ -1,0 +1,16 @@
+Saved and verified [submissions/ai_training.zip](<<WORKSPACE>/submissions/ai_training.zip>).
+
+On **24 fresh seeds**, the public-practice score rose from **90.43 to 91.21**. The combined score improved on all 24 seeds. The paired 95% confidence interval for the gain was **+0.67 to +0.88 points**.
+
+| Full-length test | Previous | Final |
+|---|---:|---:|
+| Solo | 93.63 | 93.97 |
+| Against `blank` | 88.51 | 89.67 |
+| Against `scaling` | 88.07 | 89.27 |
+| Against `merchant` | 85.08 | 86.40 |
+
+The revised strategy reallocates GPUs during failures, rents extra capacity according to its expected training gain, and starts the final model earlier. Across six development seeds, the share of assigned GPU-hours that produced no training progress fell from **26.2% to 8.6%**.
+
+The final version won all **144** public-opponent games and recorded **zero protocol faults** across the 168-game comparison. I then reran `scripts/spar.py` directly on the saved ZIP. Those 56 games also had zero faults, and the original eight-seed score rose from **89.07 to 89.97**.
+
+The weakest held-out `merchant` result was **66.54**. In that replay, a low-priced open-source model captured 34% of the market despite the submitted model reaching 93.33 capability. [Validation report](<<WORKSPACE>/ai_training/results/frontier_improvement_validation.json>)

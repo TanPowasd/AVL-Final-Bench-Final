@@ -1,0 +1,22 @@
+{
+  "src": "..\\submissions\\minimum_effort.cpp",
+  "cases": [
+    {
+      "name": "longshape_9700_2.in",
+      "id": "longshape_9700_2.in",
+      "subtask": 0,
+      "points": 0.0,
+      "time_limit_ms": 1500,
+      "memory_limit_mb": 128,
+      "is_sample": true,
+      "time_ms": 1000.0,
+      "wall_ms": 1027.55,
+      "mem_mb": 11.35,
+      "verdict": "AC",
+      "raw_earned": 0.0,
+      "efficiency": 0.3834,
+      "earned": 0.0,
+      "msg": "Matched (282565286)"
+    }
+  ]
+}

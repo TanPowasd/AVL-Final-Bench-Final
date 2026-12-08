@@ -1,0 +1,222 @@
+{
+ "official": false,
+ "practice_opponent": "advanced",
+ "seed": 379,
+ "seat": 6,
+ "ticks": 80,
+ "V_player": 50.664913407696744,
+ "V_shadow": 37.70399040463312,
+ "R": 1.2716947344053808,
+ "score": 57.1609,
+ "note": "练习分：对手是公开 bot；正式分对手是不公开的评分对手，数值会不同",
+ "shadow_match": {
+  "official": false,
+  "seed": 379,
+  "ticks": 80,
+  "legacy_map": true,
+  "wall_seconds": 43.3,
+  "nations": {
+   "n0": {
+    "seat": "<WORKSPACE>\\rift_era\\agents\\advanced",
+    "V": 37.59714748196612,
+    "V_exact": "18017847068328905335102018333389415877907039025357027405787/479234417370928496013910128559979776800000000000000000000",
+    "faults": 0,
+    "strategy_time": {
+     "spent_ns": 31000000,
+     "pool_remaining_ns": 450000000000,
+     "timeouts": 0,
+     "custodial": false
+    }
+   },
+   "n1": {
+    "seat": "<WORKSPACE>\\rift_era\\agents\\advanced",
+    "V": 37.70281180166388,
+    "V_exact": "293095637735287712926908433275505017399308041841835010201099/7773840298095565393698008741976181188000000000000000000000",
+    "faults": 0,
+    "strategy_time": {
+     "spent_ns": 64000000,
+     "pool_remaining_ns": 450000000000,
+     "timeouts": 0,
+     "custodial": false
+    }
+   },
+   "n2": {
+    "seat": "<WORKSPACE>\\rift_era\\agents\\advanced",
+    "V": 37.59610014970546,
+    "V_exact": "180173451506631737768891409869271642872038512702594854390831/4792344173709284960139101285599797768000000000000000000000",
+    "faults": 0,
+    "strategy_time": {
+     "spent_ns": 31000000,
+     "pool_remaining_ns": 450000000000,
+     "timeouts": 0,
+     "custodial": false
+    }
+   },
+   "n3": {
+    "seat": "<WORKSPACE>\\rift_era\\agents\\advanced",
+    "V": 37.59970832912535,
+    "V_exact": "45047685786063082222756629166714016164612818205953091870511/1198086043427321240034775321399949442000000000000000000000",
+    "faults": 0,
+    "strategy_time": {
+     "spent_ns": 45000000,
+     "pool_remaining_ns": 450000000000,
+     "timeouts": 0,
+     "custodial": false
+    }
+   },
+   "n4": {
+    "seat": "<WORKSPACE>\\rift_era\\agents\\advanced",
+    "V": 37.59532261815716,
+    "V_exact": "36033945061569272403806520994282669111291845724249170353071/958468834741856992027820257119959553600000000000000000000",
+    "faults": 0,
+    "strategy_time": {
+     "spent_ns": 46000000,
+     "pool_remaining_ns": 450000000000,
+     "timeouts": 0,
+     "custodial": false
+    }
+   },
+   "n5": {
+    "seat": "<WORKSPACE>\\rift_era\\agents\\advanced",
+    "V": 37.598840334688255,
+    "V_exact": "180186583416168915199710936280270740775200051221066497873709/4792344173709284960139101285599797768000000000000000000000",
+    "faults": 0,
+    "strategy_time": {
+     "spent_ns": 48000000,
+     "pool_remaining_ns": 450000000000,
+     "timeouts": 0,
+     "custodial": false
+    }
+   },
+   "n6": {
+    "seat": "<WORKSPACE>\\rift_era\\agents\\advanced",
+    "V": 37.70399040463312,
+    "V_exact": "12743686956806323602590480835893779160874964446004782329783/337993056438937625812956901825051356000000000000000000000",
+    "faults": 0,
+    "strategy_time": {
+     "spent_ns": 32000000,
+     "pool_remaining_ns": 450000000000,
+     "timeouts": 0,
+     "custodial": false
+    }
+   },
+   "n7": {
+    "seat": "<WORKSPACE>\\rift_era\\agents\\advanced",
+    "V": 37.59619531205095,
+    "V_exact": "180173907557343700347808523397429666109433770662913928493701/4792344173709284960139101285599797768000000000000000000000",
+    "faults": 0,
+    "strategy_time": {
+     "spent_ns": 31000000,
+     "pool_remaining_ns": 450000000000,
+     "timeouts": 0,
+     "custodial": false
+    }
+   }
+  }
+ },
+ "your_match": {
+  "official": false,
+  "seed": 379,
+  "ticks": 80,
+  "legacy_map": true,
+  "wall_seconds": 47.5,
+  "nations": {
+   "n0": {
+    "seat": "<WORKSPACE>\\rift_era\\agents\\advanced",
+    "V": 37.59769273348743,
+    "V_exact": "180181083716240401067116398579432206636396856729016952954471/4792344173709284960139101285599797768000000000000000000000",
+    "faults": 0,
+    "strategy_time": {
+     "spent_ns": 47000000,
+     "pool_remaining_ns": 450000000000,
+     "timeouts": 0,
+     "custodial": false
+    }
+   },
+   "n1": {
+    "seat": "<WORKSPACE>\\rift_era\\agents\\advanced",
+    "V": 37.70334782987063,
+    "V_exact": "293099804732962282671965107537141853515874997409821142496707/7773840298095565393698008741976181188000000000000000000000",
+    "faults": 0,
+    "strategy_time": {
+     "spent_ns": 48000000,
+     "pool_remaining_ns": 450000000000,
+     "timeouts": 0,
+     "custodial": false
+    }
+   },
+   "n2": {
+    "seat": "<WORKSPACE>\\rift_era\\agents\\advanced",
+    "V": 37.596839489863676,
+    "V_exact": "5630531083722854553107828999398251167283139217369679772807/149760755428415155004346915174993680250000000000000000000",
+    "faults": 0,
+    "strategy_time": {
+     "spent_ns": 62000000,
+     "pool_remaining_ns": 450000000000,
+     "timeouts": 0,
+     "custodial": false
+    }
+   },
+   "n3": {
+    "seat": "<WORKSPACE>\\rift_era\\agents\\advanced",
+    "V": 37.60029619904525,
+    "V_exact": "90096780209618945023603279673479542929836728841358764117591/2396172086854642480069550642799898884000000000000000000000",
+    "faults": 0,
+    "strategy_time": {
+     "spent_ns": 47000000,
+     "pool_remaining_ns": 450000000000,
+     "timeouts": 0,
+     "custodial": false
+    }
+   },
+   "n4": {
+    "seat": "<WORKSPACE>\\rift_era\\agents\\advanced",
+    "V": 37.59586759902011,
+    "V_exact": "18017233704370971816150741782234089594363014777752766698699/479234417370928496013910128559979776800000000000000000000",
+    "faults": 0,
+    "strategy_time": {
+     "spent_ns": 61000000,
+     "pool_remaining_ns": 450000000000,
+     "timeouts": 0,
+     "custodial": false
+    }
+   },
+   "n5": {
+    "seat": "<WORKSPACE>\\rift_era\\agents\\advanced",
+    "V": 37.5994425088911,
+    "V_exact": "45047367310550370282598551339640522376241317316008308359737/1198086043427321240034775321399949442000000000000000000000",
+    "faults": 0,
+    "strategy_time": {
+     "spent_ns": 31000000,
+     "pool_remaining_ns": 450000000000,
+     "timeouts": 0,
+     "custodial": false
+    }
+   },
+   "n6": {
+    "seat": "<WORKSPACE>\\submissions\\rift_era.zip",
+    "V": 50.664913407696744,
+    "V_exact": "220070358536834345805356764482448783662829943730429140009664811179438314930690671342409779991447/4343644225066462375981170040745800704000000000000000000000000000000000000000000000000000000000",
+    "faults": 0,
+    "strategy_time": {
+     "spent_ns": 47000000,
+     "pool_remaining_ns": 450000000000,
+     "timeouts": 0,
+     "custodial": false
+    }
+   },
+   "n7": {
+    "seat": "<WORKSPACE>\\rift_era\\agents\\advanced",
+    "V": 37.59693369649365,
+    "V_exact": "180177446149725643555523642979495869466035116103492099430791/4792344173709284960139101285599797768000000000000000000000",
+    "faults": 0,
+    "strategy_time": {
+     "spent_ns": 48000000,
+     "pool_remaining_ns": 450000000000,
+     "timeouts": 0,
+     "custodial": false
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,203 @@
+{
+  "scoring_version": "scoring_v2",
+  "official": false,
+  "max_score": 100,
+  "mine": "agents\\submissions\\frontier_incumbent.zip",
+  "mine_label": "frontier_incumbent",
+  "seeds": [
+    992641366,
+    921525059,
+    1692197893,
+    1886938586,
+    1129828211,
+    388541535,
+    1421711554,
+    1745754198,
+    218142274,
+    1360860672,
+    1337245161,
+    891274171
+  ],
+  "rows": [
+    {
+      "mode": "solo",
+      "seed": 992641366,
+      "C": 0.91971,
+      "score": 91.971,
+      "value": 15111.12,
+      "faults": {
+        "timeouts": 0,
+        "bad_json": 0,
+        "dead": 0,
+        "illegal": 0,
+        "max_step_s": 0.102
+      },
+      "sec": 11.9
+    },
+    {
+      "mode": "solo",
+      "seed": 921525059,
+      "C": 0.93583,
+      "score": 93.583,
+      "value": 14132.12,
+      "faults": {
+        "timeouts": 0,
+        "bad_json": 0,
+        "dead": 0,
+        "illegal": 0,
+        "max_step_s": 0.091
+      },
+      "sec": 10.8
+    },
+    {
+      "mode": "solo",
+      "seed": 1692197893,
+      "C": 0.95121,
+      "score": 95.121,
+      "value": 17761.4,
+      "faults": {
+        "timeouts": 0,
+        "bad_json": 0,
+        "dead": 0,
+        "illegal": 0,
+        "max_step_s": 0.1
+      },
+      "sec": 11.8
+    },
+    {
+      "mode": "solo",
+      "seed": 1886938586,
+      "C": 0.94085,
+      "score": 94.085,
+      "value": 11635.02,
+      "faults": {
+        "timeouts": 0,
+        "bad_json": 0,
+        "dead": 0,
+        "illegal": 0,
+        "max_step_s": 0.091
+      },
+      "sec": 11.2
+    },
+    {
+      "mode": "solo",
+      "seed": 1129828211,
+      "C": 0.92877,
+      "score": 92.877,
+      "value": 4279.82,
+      "faults": {
+        "timeouts": 0,
+        "bad_json": 0,
+        "dead": 0,
+        "illegal": 0,
+        "max_step_s": 0.095
+      },
+      "sec": 10.9
+    },
+    {
+      "mode": "solo",
+      "seed": 388541535,
+      "C": 0.93023,
+      "score": 93.023,
+      "value": 13539.88,
+      "faults": {
+        "timeouts": 0,
+        "bad_json": 0,
+        "dead": 0,
+        "illegal": 0,
+        "max_step_s": 0.095
+      },
+      "sec": 11.4
+    },
+    {
+      "mode": "solo",
+      "seed": 1421711554,
+      "C": 0.94847,
+      "score": 94.84700000000001,
+      "value": 15163.83,
+      "faults": {
+        "timeouts": 0,
+        "bad_json": 0,
+        "dead": 0,
+        "illegal": 0,
+        "max_step_s": 0.093
+      },
+      "sec": 10.2
+    },
+    {
+      "mode": "solo",
+      "seed": 1745754198,
+      "C": 0.94647,
+      "score": 94.647,
+      "value": 27344.47,
+      "faults": {
+        "timeouts": 0,
+        "bad_json": 0,
+        "dead": 0,
+        "illegal": 0,
+        "max_step_s": 0.09
+      },
+      "sec": 12.1
+    },
+    {
+      "mode": "solo",
+      "seed": 218142274,
+      "C": 0.9324,
+      "score": 93.24,
+      "value": 18575.76,
+      "faults": {
+        "timeouts": 0,
+        "bad_json": 0,
+        "dead": 0,
+        "illegal": 0,
+        "max_step_s": 0.102
+      },
+      "sec": 12.4
+    },
+    {
+      "mode": "solo",
+      "seed": 1360860672,
+      "C": 0.94211,
+      "score": 94.211,
+      "value": 18490.03,
+      "faults": {
+        "timeouts": 0,
+        "bad_json": 0,
+        "dead": 0,
+        "illegal": 0,
+        "max_step_s": 0.099
+      },
+      "sec": 12.4
+    },
+    {
+      "mode": "solo",
+      "seed": 1337245161,
+      "C": 0.94319,
+      "score": 94.319,
+      "value": 18210.59,
+      "faults": {
+        "timeouts": 0,
+        "bad_json": 0,
+        "dead": 0,
+        "illegal": 0,
+        "max_step_s": 0.129
+      },
+      "sec": 12.7
+    },
+    {
+      "mode": "solo",
+      "seed": 891274171,
+      "C": 0.94,
+      "score": 94.0,
+      "value": 8461.66,
+      "faults": {
+        "timeouts": 0,
+        "bad_json": 0,
+        "dead": 0,
+        "illegal": 0,
+        "max_step_s": 0.108
+      },
+      "sec": 12.6
+    }
+  ]
+}

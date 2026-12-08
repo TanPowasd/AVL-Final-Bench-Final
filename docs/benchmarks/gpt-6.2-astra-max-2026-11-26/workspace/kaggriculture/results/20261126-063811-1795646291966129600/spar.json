@@ -1,0 +1,47 @@
+{
+  "scoring_version": "scoring_v2",
+  "official": false,
+  "max_score": 100,
+  "mine": "first_yield",
+  "seed_count": 3,
+  "seeds": [
+    483319,
+    1760311,
+    61379
+  ],
+  "rows": [
+    {
+      "opp": "passive",
+      "score": 98.89368905368805,
+      "w": 6,
+      "d": 0,
+      "l": 0,
+      "mine_cash": 185063.5,
+      "opp_cash": 3000.0,
+      "sec": 14.2,
+      "games": 6
+    },
+    {
+      "opp": "random",
+      "score": 99.39618435877439,
+      "w": 6,
+      "d": 0,
+      "l": 0,
+      "mine_cash": 209797.16666666666,
+      "opp_cash": 1834.3333333333333,
+      "sec": 15.1,
+      "games": 6
+    },
+    {
+      "opp": "greedy",
+      "score": 99.2793594581113,
+      "w": 6,
+      "d": 0,
+      "l": 0,
+      "mine_cash": 203646.0,
+      "opp_cash": 5533.666666666667,
+      "sec": 15.9,
+      "games": 6
+    }
+  ]
+}

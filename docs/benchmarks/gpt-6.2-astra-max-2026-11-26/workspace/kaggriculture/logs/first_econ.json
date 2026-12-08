@@ -1,0 +1,2080 @@
+{
+ "games": [
+  {
+   "seed": 67431,
+   "cash": [
+    182312.0,
+    3000.0
+   ],
+   "winner": 0,
+   "reason": "cash",
+   "forfeited": [
+    false,
+    false
+   ],
+   "stats": [
+    {
+     "errors": 0,
+     "step_ms_max": 4.7,
+     "total_s": 0.54,
+     "calls": 719,
+     "overage_used_s": 0.0,
+     "overage_left_s": 60.0,
+     "timeout": false,
+     "timeout_step": -1,
+     "first_error": ""
+    },
+    {
+     "errors": 0,
+     "step_ms_max": 1.4,
+     "total_s": 0.43,
+     "calls": 719,
+     "overage_used_s": 0.0,
+     "overage_left_s": 60.0,
+     "timeout": false,
+     "timeout_step": -1,
+     "first_error": ""
+    }
+   ],
+   "final_day": 29
+  }
+ ],
+ "days": [
+  {
+   "day": 0,
+   "cash": [
+    223.0,
+    3000.0
+   ],
+   "plots": {
+    "CARROT": 6,
+    "WHEAT": 5,
+    "MELON": 10,
+    "COW": 2,
+    "SHEEP": 2
+   },
+   "opposing_plots": {},
+   "prices": {
+    "WHEAT": 26,
+    "CARROT": 35,
+    "TOMATO": 60,
+    "STRAWBERRY": 128,
+    "MELON": 256,
+    "EGG": 50,
+    "MILK": 169,
+    "WOOL": 206,
+    "FERTILIZER": 100
+   },
+   "shed": {
+    "WHEAT": 0,
+    "CARROT": 0,
+    "TOMATO": 0,
+    "STRAWBERRY": 0,
+    "MELON": 0,
+    "EGG": 0,
+    "MILK": 0,
+    "WOOL": 0,
+    "FERTILIZER": 0,
+    "GOOSE": 0,
+    "COW": 0,
+    "SHEEP": 0
+   },
+   "inventory": [
+    {}
+   ],
+   "acts": {
+    "PASS": 21,
+    "PICKUP": 2,
+    "WEST": 19,
+    "NORTH": 16,
+    "BUILD_PASTURE": 4,
+    "PLACE": 4,
+    "PLANT": 21,
+    "WATER": 21,
+    "SOUTH": 4,
+    "EAST": 4
+   },
+   "shops": []
+  },
+  {
+   "day": 1,
+   "cash": [
+    515.0,
+    3000.0
+   ],
+   "plots": {
+    "CARROT": 6,
+    "WHEAT": 5,
+    "MELON": 10,
+    "COW": 2,
+    "SHEEP": 2
+   },
+   "opposing_plots": {},
+   "prices": {
+    "WHEAT": 27,
+    "CARROT": 35,
+    "TOMATO": 60,
+    "STRAWBERRY": 132,
+    "MELON": 260,
+    "EGG": 50,
+    "MILK": 172,
+    "WOOL": 209,
+    "FERTILIZER": 99
+   },
+   "shed": {
+    "WHEAT": 0,
+    "CARROT": 0,
+    "TOMATO": 0,
+    "STRAWBERRY": 0,
+    "MELON": 0,
+    "EGG": 0,
+    "MILK": 0,
+    "WOOL": 0,
+    "FERTILIZER": 0,
+    "GOOSE": 0,
+    "COW": 0,
+    "SHEEP": 0
+   },
+   "inventory": [
+    {}
+   ],
+   "acts": {
+    "PASS": 4,
+    "PICKUP": 1,
+    "COLLECT_FERTILIZER": 4,
+    "FEED": 4,
+    "CARE": 4,
+    "WEST": 1,
+    "EAST": 1,
+    "NORTH": 2,
+    "SOUTH": 2,
+    "DROP": 1
+   },
+   "shops": []
+  },
+  {
+   "day": 2,
+   "cash": [
+    462.0,
+    3000.0
+   ],
+   "plots": {
+    "MELON": 14,
+    "WHEAT": 6,
+    "COW": 2,
+    "SHEEP": 2
+   },
+   "opposing_plots": {},
+   "prices": {
+    "WHEAT": 28,
+    "CARROT": 35,
+    "TOMATO": 60,
+    "STRAWBERRY": 135,
+    "MELON": 262,
+    "EGG": 50,
+    "MILK": 175,
+    "WOOL": 212,
+    "FERTILIZER": 98
+   },
+   "shed": {
+    "WHEAT": 0,
+    "CARROT": 12,
+    "TOMATO": 0,
+    "STRAWBERRY": 0,
+    "MELON": 0,
+    "EGG": 0,
+    "MILK": 0,
+    "WOOL": 0,
+    "FERTILIZER": 0,
+    "GOOSE": 0,
+    "COW": 0,
+    "SHEEP": 0
+   },
+   "inventory": [
+    {}
+   ],
+   "acts": {
+    "WEST": 18,
+    "PICKUP": 1,
+    "WATER": 26,
+    "COLLECT_FERTILIZER": 4,
+    "FEED": 4,
+    "NORTH": 19,
+    "CARE": 4,
+    "EAST": 11,
+    "HARVEST": 6,
+    "PLANT": 5,
+    "SOUTH": 3,
+    "PASS": 14,
+    "DROP": 1
+   },
+   "shops": [
+    "FARMERS_MARKET"
+   ]
+  },
+  {
+   "day": 3,
+   "cash": [
+    347.0,
+    3000.0
+   ],
+   "plots": {
+    "COW": 3,
+    "MELON": 14,
+    "WHEAT": 6,
+    "SHEEP": 2
+   },
+   "opposing_plots": {
+    "WEED": 1
+   },
+   "prices": {
+    "WHEAT": 30,
+    "CARROT": 33,
+    "TOMATO": 61,
+    "STRAWBERRY": 147,
+    "MELON": 264,
+    "EGG": 50,
+    "MILK": 177,
+    "WOOL": 214,
+    "FERTILIZER": 98
+   },
+   "shed": {
+    "WHEAT": 0,
+    "CARROT": 0,
+    "TOMATO": 0,
+    "STRAWBERRY": 0,
+    "MELON": 0,
+    "EGG": 0,
+    "MILK": 0,
+    "WOOL": 0,
+    "FERTILIZER": 4,
+    "GOOSE": 0,
+    "COW": 0,
+    "SHEEP": 0
+   },
+   "inventory": [
+    {}
+   ],
+   "acts": {
+    "PASS": 1,
+    "PICKUP": 3,
+    "WEST": 10,
+    "NORTH": 6,
+    "COLLECT_FERTILIZER": 4,
+    "FEED": 4,
+    "CARE": 4,
+    "WATER": 5,
+    "EAST": 6,
+    "BUILD_PASTURE": 1,
+    "PLACE": 1,
+    "SOUTH": 2
+   },
+   "shops": [
+    "FARMERS_MARKET"
+   ]
+  },
+  {
+   "day": 4,
+   "cash": [
+    182.0,
+    3000.0
+   ],
+   "plots": {
+    "COW": 4,
+    "MELON": 14,
+    "WHEAT": 1,
+    "SHEEP": 2
+   },
+   "opposing_plots": {
+    "WEED": 1
+   },
+   "prices": {
+    "WHEAT": 31,
+    "CARROT": 35,
+    "TOMATO": 62,
+    "STRAWBERRY": 155,
+    "MELON": 266,
+    "EGG": 50,
+    "MILK": 179,
+    "WOOL": 215,
+    "FERTILIZER": 98
+   },
+   "shed": {
+    "WHEAT": 20,
+    "CARROT": 0,
+    "TOMATO": 0,
+    "STRAWBERRY": 0,
+    "MELON": 0,
+    "EGG": 0,
+    "MILK": 0,
+    "WOOL": 0,
+    "FERTILIZER": 5,
+    "GOOSE": 0,
+    "COW": 0,
+    "SHEEP": 0
+   },
+   "inventory": [
+    {}
+   ],
+   "acts": {
+    "PASS": 16,
+    "PICKUP": 3,
+    "WEST": 22,
+    "NORTH": 19,
+    "WATER": 20,
+    "COLLECT_FERTILIZER": 5,
+    "EAST": 13,
+    "FEED": 5,
+    "CARE": 5,
+    "HARVEST": 5,
+    "BUILD_PASTURE": 1,
+    "PLACE": 1,
+    "SOUTH": 1
+   },
+   "shops": [
+    "FARMERS_MARKET"
+   ]
+  },
+  {
+   "day": 5,
+   "cash": [
+    735.0,
+    3000.0
+   ],
+   "plots": {
+    "COW": 4,
+    "MELON": 17,
+    "SHEEP": 3,
+    "WHEAT": 1
+   },
+   "opposing_plots": {
+    "WEED": 1
+   },
+   "prices": {
+    "WHEAT": 30,
+    "CARROT": 36,
+    "TOMATO": 63,
+    "STRAWBERRY": 161,
+    "MELON": 267,
+    "EGG": 50,
+    "MILK": 181,
+    "WOOL": 217,
+    "FERTILIZER": 96
+   },
+   "shed": {
+    "WHEAT": 0,
+    "CARROT": 0,
+    "TOMATO": 0,
+    "STRAWBERRY": 0,
+    "MELON": 0,
+    "EGG": 0,
+    "MILK": 0,
+    "WOOL": 0,
+    "FERTILIZER": 2,
+    "GOOSE": 0,
+    "COW": 0,
+    "SHEEP": 0
+   },
+   "inventory": [
+    {}
+   ],
+   "acts": {
+    "PICKUP": 3,
+    "WEST": 10,
+    "COLLECT_FERTILIZER": 6,
+    "FEED": 6,
+    "CARE": 6,
+    "NORTH": 10,
+    "PLANT": 3,
+    "WATER": 4,
+    "EAST": 7,
+    "PASS": 9,
+    "SOUTH": 3,
+    "BUILD_PASTURE": 1,
+    "PLACE": 1,
+    "DROP": 1
+   },
+   "shops": [
+    "FARMERS_MARKET",
+    "ICE_CREAM_SHOP"
+   ]
+  },
+  {
+   "day": 6,
+   "cash": [
+    1667.0,
+    3000.0
+   ],
+   "plots": {
+    "COW": 4,
+    "MELON": 17,
+    "SHEEP": 3,
+    "PASTURE": 1
+   },
+   "opposing_plots": {
+    "WEED": 1
+   },
+   "prices": {
+    "WHEAT": 32,
+    "CARROT": 36,
+    "TOMATO": 64,
+    "STRAWBERRY": 171,
+    "MELON": 268,
+    "EGG": 50,
+    "MILK": 191,
+    "WOOL": 209,
+    "FERTILIZER": 95
+   },
+   "shed": {
+    "WHEAT": 4,
+    "CARROT": 0,
+    "TOMATO": 0,
+    "STRAWBERRY": 0,
+    "MELON": 0,
+    "EGG": 0,
+    "MILK": 0,
+    "WOOL": 5,
+    "FERTILIZER": 4,
+    "GOOSE": 0,
+    "COW": 1,
+    "SHEEP": 0
+   },
+   "inventory": [
+    {}
+   ],
+   "acts": {
+    "PASS": 13,
+    "PICKUP": 5,
+    "WEST": 22,
+    "NORTH": 16,
+    "HARVEST": 3,
+    "COLLECT_FERTILIZER": 7,
+    "PLACE": 1,
+    "WATER": 15,
+    "FEED": 7,
+    "CARE": 5,
+    "EAST": 12,
+    "SOUTH": 7,
+    "DROP": 2,
+    "BUILD_PASTURE": 1
+   },
+   "shops": [
+    "FARMERS_MARKET",
+    "ICE_CREAM_SHOP"
+   ]
+  },
+  {
+   "day": 7,
+   "cash": [
+    726.0,
+    3000.0
+   ],
+   "plots": {
+    "COW": 8,
+    "MELON": 18,
+    "SHEEP": 3,
+    "PASTURE": 1,
+    "CARROT": 2
+   },
+   "opposing_plots": {
+    "WEED": 1
+   },
+   "prices": {
+    "WHEAT": 33,
+    "CARROT": 37,
+    "TOMATO": 65,
+    "STRAWBERRY": 179,
+    "MELON": 269,
+    "EGG": 50,
+    "MILK": 199,
+    "WOOL": 200,
+    "FERTILIZER": 94
+   },
+   "shed": {
+    "WHEAT": 0,
+    "CARROT": 0,
+    "TOMATO": 0,
+    "STRAWBERRY": 0,
+    "MELON": 0,
+    "EGG": 0,
+    "MILK": 0,
+    "WOOL": 0,
+    "FERTILIZER": 6,
+    "GOOSE": 0,
+    "COW": 0,
+    "SHEEP": 0
+   },
+   "inventory": [
+    {}
+   ],
+   "acts": {
+    "WEST": 20,
+    "NORTH": 20,
+    "PICKUP": 6,
+    "EAST": 18,
+    "WATER": 16,
+    "BUILD_PASTURE": 4,
+    "COLLECT_FERTILIZER": 7,
+    "PLACE": 4,
+    "FEED": 7,
+    "SOUTH": 3,
+    "CARE": 7,
+    "DROP": 1,
+    "PLANT": 3,
+    "PASS": 23
+   },
+   "shops": [
+    "FARMERS_MARKET",
+    "ICE_CREAM_SHOP"
+   ]
+  },
+  {
+   "day": 8,
+   "cash": [
+    650.0,
+    3000.0
+   ],
+   "plots": {
+    "COW": 8,
+    "MELON": 18,
+    "SHEEP": 4,
+    "STRAWBERRY": 2,
+    "PASTURE": 1,
+    "CARROT": 2,
+    "WHEAT": 2
+   },
+   "opposing_plots": {
+    "WEED": 1
+   },
+   "prices": {
+    "WHEAT": 34,
+    "CARROT": 38,
+    "TOMATO": 65,
+    "STRAWBERRY": 187,
+    "MELON": 270,
+    "EGG": 51,
+    "MILK": 205,
+    "WOOL": 200,
+    "FERTILIZER": 92
+   },
+   "shed": {
+    "WHEAT": 0,
+    "CARROT": 0,
+    "TOMATO": 0,
+    "STRAWBERRY": 0,
+    "MELON": 0,
+    "EGG": 0,
+    "MILK": 12,
+    "WOOL": 0,
+    "FERTILIZER": 6,
+    "GOOSE": 0,
+    "COW": 0,
+    "SHEEP": 0
+   },
+   "inventory": [
+    {}
+   ],
+   "acts": {
+    "PASS": 7,
+    "PICKUP": 6,
+    "WEST": 22,
+    "NORTH": 19,
+    "COLLECT_FERTILIZER": 11,
+    "HARVEST": 2,
+    "EAST": 17,
+    "FEED": 11,
+    "WATER": 18,
+    "CARE": 11,
+    "PLANT": 4,
+    "BUILD_PASTURE": 1,
+    "PLACE": 1,
+    "SOUTH": 7,
+    "DROP": 2
+   },
+   "shops": [
+    "FARMERS_MARKET",
+    "ICE_CREAM_SHOP",
+    "BRUNCH_SPOT"
+   ]
+  },
+  {
+   "day": 9,
+   "cash": [
+    1044.0,
+    3000.0
+   ],
+   "plots": {
+    "COW": 13,
+    "MELON": 18,
+    "SHEEP": 5,
+    "STRAWBERRY": 5,
+    "WHEAT": 7,
+    "CARROT": 2
+   },
+   "opposing_plots": {
+    "WEED": 1
+   },
+   "prices": {
+    "WHEAT": 36,
+    "CARROT": 38,
+    "TOMATO": 66,
+    "STRAWBERRY": 196,
+    "MELON": 271,
+    "EGG": 51,
+    "MILK": 201,
+    "WOOL": 199,
+    "FERTILIZER": 90
+   },
+   "shed": {
+    "WHEAT": 0,
+    "CARROT": 0,
+    "TOMATO": 0,
+    "STRAWBERRY": 0,
+    "MELON": 0,
+    "EGG": 0,
+    "MILK": 0,
+    "WOOL": 4,
+    "FERTILIZER": 12,
+    "GOOSE": 0,
+    "COW": 0,
+    "SHEEP": 0
+   },
+   "inventory": [
+    {}
+   ],
+   "acts": {
+    "PASS": 26,
+    "PICKUP": 8,
+    "WEST": 32,
+    "HARVEST": 2,
+    "EAST": 31,
+    "COLLECT_FERTILIZER": 12,
+    "PLACE": 7,
+    "NORTH": 37,
+    "FEED": 12,
+    "WATER": 27,
+    "CARE": 11,
+    "PLANT": 8,
+    "BUILD_PASTURE": 6,
+    "DIG": 1,
+    "SOUTH": 7
+   },
+   "shops": [
+    "FARMERS_MARKET",
+    "ICE_CREAM_SHOP",
+    "BRUNCH_SPOT"
+   ]
+  },
+  {
+   "day": 10,
+   "cash": [
+    682.0,
+    3000.0
+   ],
+   "plots": {
+    "COW": 13,
+    "MELON": 8,
+    "SHEEP": 6,
+    "STRAWBERRY": 16,
+    "WHEAT": 7
+   },
+   "opposing_plots": {
+    "WEED": 1
+   },
+   "prices": {
+    "WHEAT": 37,
+    "CARROT": 38,
+    "TOMATO": 67,
+    "STRAWBERRY": 204,
+    "MELON": 272,
+    "EGG": 51,
+    "MILK": 207,
+    "WOOL": 197,
+    "FERTILIZER": 88
+   },
+   "shed": {
+    "WHEAT": 0,
+    "CARROT": 3,
+    "TOMATO": 0,
+    "STRAWBERRY": 0,
+    "MELON": 60,
+    "EGG": 0,
+    "MILK": 6,
+    "WOOL": 0,
+    "FERTILIZER": 18,
+    "GOOSE": 0,
+    "COW": 0,
+    "SHEEP": 0
+   },
+   "inventory": [
+    {}
+   ],
+   "acts": {
+    "PASS": 15,
+    "PICKUP": 7,
+    "WEST": 28,
+    "EAST": 26,
+    "NORTH": 34,
+    "COLLECT_FERTILIZER": 18,
+    "WATER": 31,
+    "FEED": 18,
+    "HARVEST": 14,
+    "CARE": 17,
+    "BUILD_PASTURE": 1,
+    "PLANT": 11,
+    "PLACE": 2,
+    "SOUTH": 5
+   },
+   "shops": [
+    "FARMERS_MARKET",
+    "ICE_CREAM_SHOP",
+    "BRUNCH_SPOT"
+   ]
+  },
+  {
+   "day": 11,
+   "cash": [
+    13310.0,
+    3000.0
+   ],
+   "plots": {
+    "COW": 13,
+    "MELON": 8,
+    "SHEEP": 6,
+    "STRAWBERRY": 38,
+    "WHEAT": 7
+   },
+   "opposing_plots": {
+    "WEED": 1
+   },
+   "prices": {
+    "WHEAT": 39,
+    "CARROT": 39,
+    "TOMATO": 68,
+    "STRAWBERRY": 212,
+    "MELON": 227,
+    "EGG": 52,
+    "MILK": 208,
+    "WOOL": 198,
+    "FERTILIZER": 84
+   },
+   "shed": {
+    "WHEAT": 0,
+    "CARROT": 0,
+    "TOMATO": 0,
+    "STRAWBERRY": 0,
+    "MELON": 0,
+    "EGG": 0,
+    "MILK": 6,
+    "WOOL": 5,
+    "FERTILIZER": 19,
+    "GOOSE": 0,
+    "COW": 0,
+    "SHEEP": 0
+   },
+   "inventory": [
+    {}
+   ],
+   "acts": {
+    "PASS": 12,
+    "PICKUP": 6,
+    "PLANT": 22,
+    "WEST": 34,
+    "EAST": 26,
+    "COLLECT_FERTILIZER": 19,
+    "WATER": 40,
+    "NORTH": 26,
+    "FEED": 19,
+    "CARE": 18,
+    "SOUTH": 25,
+    "HARVEST": 2
+   },
+   "shops": [
+    "FARMERS_MARKET",
+    "ICE_CREAM_SHOP",
+    "BRUNCH_SPOT",
+    "SMOOTHIE_SHOP"
+   ]
+  },
+  {
+   "day": 12,
+   "cash": [
+    10535.0,
+    3000.0
+   ],
+   "plots": {
+    "COW": 16,
+    "STRAWBERRY": 44,
+    "SHEEP": 6,
+    "WHEAT": 5,
+    "MELON": 8,
+    "PASTURE": 1
+   },
+   "opposing_plots": {
+    "WEED": 1
+   },
+   "prices": {
+    "WHEAT": 40,
+    "CARROT": 39,
+    "TOMATO": 69,
+    "STRAWBERRY": 221,
+    "MELON": 228,
+    "EGG": 52,
+    "MILK": 213,
+    "WOOL": 189,
+    "FERTILIZER": 81
+   },
+   "shed": {
+    "WHEAT": 8,
+    "CARROT": 0,
+    "TOMATO": 0,
+    "STRAWBERRY": 0,
+    "MELON": 18,
+    "EGG": 0,
+    "MILK": 12,
+    "WOOL": 4,
+    "FERTILIZER": 19,
+    "GOOSE": 0,
+    "COW": 1,
+    "SHEEP": 0
+   },
+   "inventory": [
+    {}
+   ],
+   "acts": {
+    "WEST": 39,
+    "PICKUP": 9,
+    "PASS": 4,
+    "NORTH": 37,
+    "HARVEST": 10,
+    "EAST": 30,
+    "COLLECT_FERTILIZER": 19,
+    "SOUTH": 10,
+    "PLACE": 4,
+    "WATER": 36,
+    "FEED": 19,
+    "BUILD_PASTURE": 4,
+    "CARE": 19,
+    "PLANT": 9
+   },
+   "shops": [
+    "FARMERS_MARKET",
+    "ICE_CREAM_SHOP",
+    "BRUNCH_SPOT",
+    "SMOOTHIE_SHOP"
+   ]
+  },
+  {
+   "day": 13,
+   "cash": [
+    17687.0,
+    3000.0
+   ],
+   "plots": {
+    "COW": 17,
+    "STRAWBERRY": 53,
+    "SHEEP": 6,
+    "MELON": 7
+   },
+   "opposing_plots": {
+    "WEED": 1
+   },
+   "prices": {
+    "WHEAT": 41,
+    "CARROT": 40,
+    "TOMATO": 70,
+    "STRAWBERRY": 230,
+    "MELON": 209,
+    "EGG": 53,
+    "MILK": 214,
+    "WOOL": 183,
+    "FERTILIZER": 76
+   },
+   "shed": {
+    "WHEAT": 20,
+    "CARROT": 0,
+    "TOMATO": 0,
+    "STRAWBERRY": 0,
+    "MELON": 6,
+    "EGG": 0,
+    "MILK": 2,
+    "WOOL": 0,
+    "FERTILIZER": 18,
+    "GOOSE": 0,
+    "COW": 0,
+    "SHEEP": 0
+   },
+   "inventory": [
+    {}
+   ],
+   "acts": {
+    "PICKUP": 11,
+    "WEST": 49,
+    "EAST": 43,
+    "SOUTH": 24,
+    "COLLECT_FERTILIZER": 22,
+    "NORTH": 36,
+    "FEED": 22,
+    "WATER": 44,
+    "PLACE": 1,
+    "CARE": 18,
+    "HARVEST": 7,
+    "PLANT": 9,
+    "PASS": 6,
+    "DROP": 1
+   },
+   "shops": [
+    "FARMERS_MARKET",
+    "ICE_CREAM_SHOP",
+    "BRUNCH_SPOT",
+    "SMOOTHIE_SHOP"
+   ]
+  },
+  {
+   "day": 14,
+   "cash": [
+    20076.0,
+    3000.0
+   ],
+   "plots": {
+    "COW": 17,
+    "STRAWBERRY": 57,
+    "SHEEP": 6,
+    "MELON": 8,
+    "WEED": 2
+   },
+   "opposing_plots": {
+    "WEED": 2
+   },
+   "prices": {
+    "WHEAT": 42,
+    "CARROT": 40,
+    "TOMATO": 70,
+    "STRAWBERRY": 237,
+    "MELON": 202,
+    "EGG": 53,
+    "MILK": 221,
+    "WOOL": 185,
+    "FERTILIZER": 72
+   },
+   "shed": {
+    "WHEAT": 0,
+    "CARROT": 0,
+    "TOMATO": 0,
+    "STRAWBERRY": 0,
+    "MELON": 0,
+    "EGG": 0,
+    "MILK": 9,
+    "WOOL": 9,
+    "FERTILIZER": 20,
+    "GOOSE": 0,
+    "COW": 0,
+    "SHEEP": 0
+   },
+   "inventory": [
+    {}
+   ],
+   "acts": {
+    "PICKUP": 9,
+    "NORTH": 37,
+    "EAST": 32,
+    "HARVEST": 5,
+    "WEST": 34,
+    "SOUTH": 20,
+    "COLLECT_FERTILIZER": 23,
+    "FEED": 23,
+    "WATER": 31,
+    "CARE": 23,
+    "PLANT": 6,
+    "DROP": 1,
+    "PASS": 5
+   },
+   "shops": [
+    "FARMERS_MARKET",
+    "ICE_CREAM_SHOP",
+    "BRUNCH_SPOT",
+    "SMOOTHIE_SHOP",
+    "PET_CAFE"
+   ]
+  },
+  {
+   "day": 15,
+   "cash": [
+    25415.0,
+    3000.0
+   ],
+   "plots": {
+    "COW": 17,
+    "STRAWBERRY": 61,
+    "SHEEP": 6,
+    "MELON": 6,
+    "WEED": 2
+   },
+   "opposing_plots": {
+    "WEED": 2
+   },
+   "prices": {
+    "WHEAT": 43,
+    "CARROT": 42,
+    "TOMATO": 71,
+    "STRAWBERRY": 245,
+    "MELON": 204,
+    "EGG": 53,
+    "MILK": 220,
+    "WOOL": 141,
+    "FERTILIZER": 68
+   },
+   "shed": {
+    "WHEAT": 0,
+    "CARROT": 0,
+    "TOMATO": 0,
+    "STRAWBERRY": 0,
+    "MELON": 18,
+    "EGG": 0,
+    "MILK": 21,
+    "WOOL": 5,
+    "FERTILIZER": 23,
+    "GOOSE": 0,
+    "COW": 0,
+    "SHEEP": 0
+   },
+   "inventory": [
+    {}
+   ],
+   "acts": {
+    "WEST": 48,
+    "PICKUP": 9,
+    "EAST": 50,
+    "HARVEST": 11,
+    "NORTH": 41,
+    "SOUTH": 38,
+    "COLLECT_FERTILIZER": 23,
+    "WATER": 43,
+    "FEED": 23,
+    "PLACE": 3,
+    "CARE": 16,
+    "PLANT": 6,
+    "DIG": 1,
+    "PASS": 3
+   },
+   "shops": [
+    "FARMERS_MARKET",
+    "ICE_CREAM_SHOP",
+    "BRUNCH_SPOT",
+    "SMOOTHIE_SHOP",
+    "PET_CAFE"
+   ]
+  },
+  {
+   "day": 16,
+   "cash": [
+    33937.0,
+    3000.0
+   ],
+   "plots": {
+    "COW": 17,
+    "STRAWBERRY": 62,
+    "SHEEP": 6,
+    "MELON": 10,
+    "WEED": 1
+   },
+   "opposing_plots": {
+    "WEED": 2
+   },
+   "prices": {
+    "WHEAT": 44,
+    "CARROT": 43,
+    "TOMATO": 72,
+    "STRAWBERRY": 251,
+    "MELON": 178,
+    "EGG": 54,
+    "MILK": 214,
+    "WOOL": 125,
+    "FERTILIZER": 63
+   },
+   "shed": {
+    "WHEAT": 0,
+    "CARROT": 0,
+    "TOMATO": 0,
+    "STRAWBERRY": 0,
+    "MELON": 0,
+    "EGG": 0,
+    "MILK": 9,
+    "WOOL": 5,
+    "FERTILIZER": 23,
+    "GOOSE": 0,
+    "COW": 0,
+    "SHEEP": 0
+   },
+   "inventory": [
+    {}
+   ],
+   "acts": {
+    "PASS": 5,
+    "PICKUP": 8,
+    "EAST": 39,
+    "NORTH": 35,
+    "WEST": 28,
+    "SOUTH": 23,
+    "WATER": 33,
+    "HARVEST": 4,
+    "COLLECT_FERTILIZER": 23,
+    "FEED": 23,
+    "PLANT": 5,
+    "CARE": 22,
+    "DIG": 1
+   },
+   "shops": [
+    "FARMERS_MARKET",
+    "ICE_CREAM_SHOP",
+    "BRUNCH_SPOT",
+    "SMOOTHIE_SHOP",
+    "PET_CAFE"
+   ]
+  },
+  {
+   "day": 17,
+   "cash": [
+    37804.0,
+    3000.0
+   ],
+   "plots": {
+    "COW": 17,
+    "STRAWBERRY": 62,
+    "SHEEP": 6,
+    "WHEAT": 1,
+    "MELON": 9,
+    "WEED": 1
+   },
+   "opposing_plots": {
+    "WEED": 3
+   },
+   "prices": {
+    "WHEAT": 45,
+    "CARROT": 45,
+    "TOMATO": 73,
+    "STRAWBERRY": 258,
+    "MELON": 179,
+    "EGG": 54,
+    "MILK": 213,
+    "WOOL": 107,
+    "FERTILIZER": 58
+   },
+   "shed": {
+    "WHEAT": 0,
+    "CARROT": 0,
+    "TOMATO": 0,
+    "STRAWBERRY": 0,
+    "MELON": 6,
+    "EGG": 0,
+    "MILK": 39,
+    "WOOL": 8,
+    "FERTILIZER": 19,
+    "GOOSE": 0,
+    "COW": 0,
+    "SHEEP": 0
+   },
+   "inventory": [
+    {}
+   ],
+   "acts": {
+    "PASS": 6,
+    "PICKUP": 10,
+    "EAST": 41,
+    "NORTH": 34,
+    "WEST": 42,
+    "COLLECT_FERTILIZER": 23,
+    "SOUTH": 30,
+    "WATER": 43,
+    "FEED": 23,
+    "HARVEST": 13,
+    "CARE": 22,
+    "PLANT": 1,
+    "FERTILIZE": 2,
+    "PLACE": 2,
+    "DROP": 1
+   },
+   "shops": [
+    "FARMERS_MARKET",
+    "ICE_CREAM_SHOP",
+    "BRUNCH_SPOT",
+    "SMOOTHIE_SHOP",
+    "PET_CAFE",
+    "YARN_STORE"
+   ]
+  },
+  {
+   "day": 18,
+   "cash": [
+    44517.0,
+    3000.0
+   ],
+   "plots": {
+    "COW": 17,
+    "STRAWBERRY": 62,
+    "SHEEP": 11,
+    "WHEAT": 1,
+    "MELON": 9
+   },
+   "opposing_plots": {
+    "WEED": 3
+   },
+   "prices": {
+    "WHEAT": 46,
+    "CARROT": 46,
+    "TOMATO": 74,
+    "STRAWBERRY": 264,
+    "MELON": 171,
+    "EGG": 55,
+    "MILK": 189,
+    "WOOL": 112,
+    "FERTILIZER": 55
+   },
+   "shed": {
+    "WHEAT": 0,
+    "CARROT": 0,
+    "TOMATO": 0,
+    "STRAWBERRY": 0,
+    "MELON": 0,
+    "EGG": 0,
+    "MILK": 9,
+    "WOOL": 7,
+    "FERTILIZER": 22,
+    "GOOSE": 0,
+    "COW": 0,
+    "SHEEP": 0
+   },
+   "inventory": [
+    {}
+   ],
+   "acts": {
+    "PASS": 19,
+    "PICKUP": 13,
+    "SOUTH": 30,
+    "EAST": 38,
+    "WEST": 28,
+    "NORTH": 43,
+    "WATER": 33,
+    "HARVEST": 6,
+    "COLLECT_FERTILIZER": 23,
+    "FEED": 23,
+    "PLACE": 6,
+    "CARE": 21,
+    "BUILD_PASTURE": 5,
+    "DROP": 1,
+    "FERTILIZE": 3,
+    "DIG": 1
+   },
+   "shops": [
+    "FARMERS_MARKET",
+    "ICE_CREAM_SHOP",
+    "BRUNCH_SPOT",
+    "SMOOTHIE_SHOP",
+    "PET_CAFE",
+    "YARN_STORE"
+   ]
+  },
+  {
+   "day": 19,
+   "cash": [
+    46670.0,
+    3000.0
+   ],
+   "plots": {
+    "COW": 17,
+    "STRAWBERRY": 61,
+    "SHEEP": 8,
+    "WEED": 2,
+    "MELON": 9,
+    "PASTURE": 3
+   },
+   "opposing_plots": {
+    "WEED": 4
+   },
+   "prices": {
+    "WHEAT": 47,
+    "CARROT": 48,
+    "TOMATO": 75,
+    "STRAWBERRY": 270,
+    "MELON": 173,
+    "EGG": 55,
+    "MILK": 190,
+    "WOOL": 137,
+    "FERTILIZER": 53
+   },
+   "shed": {
+    "WHEAT": 0,
+    "CARROT": 0,
+    "TOMATO": 0,
+    "STRAWBERRY": 0,
+    "MELON": 0,
+    "EGG": 0,
+    "MILK": 25,
+    "WOOL": 4,
+    "FERTILIZER": 15,
+    "GOOSE": 0,
+    "COW": 0,
+    "SHEEP": 0
+   },
+   "inventory": [
+    {}
+   ],
+   "acts": {
+    "PASS": 9,
+    "PICKUP": 10,
+    "WEST": 49,
+    "EAST": 36,
+    "NORTH": 49,
+    "SOUTH": 46,
+    "HARVEST": 11,
+    "WATER": 50,
+    "COLLECT_FERTILIZER": 15,
+    "PLACE": 1,
+    "FEED": 15,
+    "CARE": 14,
+    "FERTILIZE": 11
+   },
+   "shops": [
+    "FARMERS_MARKET",
+    "ICE_CREAM_SHOP",
+    "BRUNCH_SPOT",
+    "SMOOTHIE_SHOP",
+    "PET_CAFE",
+    "YARN_STORE"
+   ]
+  },
+  {
+   "day": 20,
+   "cash": [
+    47784.0,
+    3000.0
+   ],
+   "plots": {
+    "COW": 17,
+    "STRAWBERRY": 61,
+    "SHEEP": 9,
+    "PASTURE": 3,
+    "WEED": 1,
+    "MELON": 9
+   },
+   "opposing_plots": {
+    "WEED": 4
+   },
+   "prices": {
+    "WHEAT": 48,
+    "CARROT": 49,
+    "TOMATO": 75,
+    "STRAWBERRY": 276,
+    "MELON": 174,
+    "EGG": 56,
+    "MILK": 160,
+    "WOOL": 167,
+    "FERTILIZER": 54
+   },
+   "shed": {
+    "WHEAT": 0,
+    "CARROT": 0,
+    "TOMATO": 0,
+    "STRAWBERRY": 8,
+    "MELON": 0,
+    "EGG": 0,
+    "MILK": 8,
+    "WOOL": 2,
+    "FERTILIZER": 11,
+    "GOOSE": 0,
+    "COW": 0,
+    "SHEEP": 0
+   },
+   "inventory": [
+    {}
+   ],
+   "acts": {
+    "PASS": 10,
+    "PICKUP": 15,
+    "WEST": 50,
+    "NORTH": 35,
+    "HARVEST": 10,
+    "EAST": 44,
+    "SOUTH": 46,
+    "COLLECT_FERTILIZER": 11,
+    "FEED": 11,
+    "FERTILIZE": 22,
+    "CARE": 11,
+    "WATER": 44,
+    "DIG": 1,
+    "BUILD_PASTURE": 1,
+    "PLACE": 4
+   },
+   "shops": [
+    "FARMERS_MARKET",
+    "ICE_CREAM_SHOP",
+    "BRUNCH_SPOT",
+    "SMOOTHIE_SHOP",
+    "PET_CAFE",
+    "YARN_STORE",
+    "PIZZA_SHOP"
+   ]
+  },
+  {
+   "day": 21,
+   "cash": [
+    49940.0,
+    3000.0
+   ],
+   "plots": {
+    "COW": 17,
+    "STRAWBERRY": 61,
+    "SHEEP": 9,
+    "PASTURE": 3,
+    "WEED": 1,
+    "MELON": 9
+   },
+   "opposing_plots": {
+    "WEED": 4
+   },
+   "prices": {
+    "WHEAT": 49,
+    "CARROT": 51,
+    "TOMATO": 77,
+    "STRAWBERRY": 280,
+    "MELON": 176,
+    "EGG": 56,
+    "MILK": 189,
+    "WOOL": 190,
+    "FERTILIZER": 53
+   },
+   "shed": {
+    "WHEAT": 0,
+    "CARROT": 0,
+    "TOMATO": 0,
+    "STRAWBERRY": 12,
+    "MELON": 0,
+    "EGG": 0,
+    "MILK": 15,
+    "WOOL": 0,
+    "FERTILIZER": 24,
+    "GOOSE": 0,
+    "COW": 0,
+    "SHEEP": 0
+   },
+   "inventory": [
+    {}
+   ],
+   "acts": {
+    "PASS": 7,
+    "PICKUP": 15,
+    "EAST": 44,
+    "WEST": 33,
+    "NORTH": 50,
+    "WATER": 36,
+    "SOUTH": 36,
+    "HARVEST": 14,
+    "COLLECT_FERTILIZER": 24,
+    "FEED": 24,
+    "FERTILIZE": 8,
+    "CARE": 24
+   },
+   "shops": [
+    "FARMERS_MARKET",
+    "ICE_CREAM_SHOP",
+    "BRUNCH_SPOT",
+    "SMOOTHIE_SHOP",
+    "PET_CAFE",
+    "YARN_STORE",
+    "PIZZA_SHOP"
+   ]
+  },
+  {
+   "day": 22,
+   "cash": [
+    58910.0,
+    3000.0
+   ],
+   "plots": {
+    "COW": 17,
+    "STRAWBERRY": 60,
+    "SHEEP": 9,
+    "PASTURE": 3,
+    "WEED": 2,
+    "WHEAT": 2,
+    "MELON": 7
+   },
+   "opposing_plots": {
+    "WEED": 4
+   },
+   "prices": {
+    "WHEAT": 50,
+    "CARROT": 52,
+    "TOMATO": 79,
+    "STRAWBERRY": 282,
+    "MELON": 156,
+    "EGG": 56,
+    "MILK": 190,
+    "WOOL": 200,
+    "FERTILIZER": 51
+   },
+   "shed": {
+    "WHEAT": 0,
+    "CARROT": 0,
+    "TOMATO": 0,
+    "STRAWBERRY": 36,
+    "MELON": 0,
+    "EGG": 0,
+    "MILK": 8,
+    "WOOL": 3,
+    "FERTILIZER": 16,
+    "GOOSE": 0,
+    "COW": 0,
+    "SHEEP": 0
+   },
+   "inventory": [
+    {}
+   ],
+   "acts": {
+    "WEST": 42,
+    "EAST": 45,
+    "PICKUP": 11,
+    "SOUTH": 34,
+    "HARVEST": 19,
+    "NORTH": 45,
+    "WATER": 47,
+    "COLLECT_FERTILIZER": 16,
+    "PLANT": 2,
+    "FEED": 16,
+    "CARE": 16,
+    "FERTILIZE": 10,
+    "PLACE": 3,
+    "PASS": 9
+   },
+   "shops": [
+    "FARMERS_MARKET",
+    "ICE_CREAM_SHOP",
+    "BRUNCH_SPOT",
+    "SMOOTHIE_SHOP",
+    "PET_CAFE",
+    "YARN_STORE",
+    "PIZZA_SHOP"
+   ]
+  },
+  {
+   "day": 23,
+   "cash": [
+    68888.0,
+    3000.0
+   ],
+   "plots": {
+    "COW": 17,
+    "STRAWBERRY": 58,
+    "SHEEP": 9,
+    "WEED": 3,
+    "WHEAT": 2,
+    "MELON": 7,
+    "PASTURE": 4
+   },
+   "opposing_plots": {
+    "WEED": 4
+   },
+   "prices": {
+    "WHEAT": 50,
+    "CARROT": 54,
+    "TOMATO": 80,
+    "STRAWBERRY": 278,
+    "MELON": 158,
+    "EGG": 57,
+    "MILK": 202,
+    "WOOL": 221,
+    "FERTILIZER": 50
+   },
+   "shed": {
+    "WHEAT": 0,
+    "CARROT": 0,
+    "TOMATO": 0,
+    "STRAWBERRY": 84,
+    "MELON": 0,
+    "EGG": 0,
+    "MILK": 7,
+    "WOOL": 6,
+    "FERTILIZER": 3,
+    "GOOSE": 0,
+    "COW": 0,
+    "SHEEP": 0
+   },
+   "inventory": [
+    {}
+   ],
+   "acts": {
+    "WEST": 39,
+    "SOUTH": 43,
+    "PICKUP": 14,
+    "EAST": 40,
+    "NORTH": 46,
+    "HARVEST": 35,
+    "COLLECT_FERTILIZER": 13,
+    "PLACE": 5,
+    "FEED": 13,
+    "CARE": 13,
+    "WATER": 32,
+    "FERTILIZE": 15,
+    "DIG": 1,
+    "BUILD_PASTURE": 1,
+    "PASS": 5
+   },
+   "shops": [
+    "FARMERS_MARKET",
+    "ICE_CREAM_SHOP",
+    "BRUNCH_SPOT",
+    "SMOOTHIE_SHOP",
+    "PET_CAFE",
+    "YARN_STORE",
+    "PIZZA_SHOP",
+    "YARN_STORE"
+   ]
+  },
+  {
+   "day": 24,
+   "cash": [
+    92246.0,
+    3000.0
+   ],
+   "plots": {
+    "COW": 17,
+    "STRAWBERRY": 56,
+    "SHEEP": 3,
+    "WEED": 5,
+    "WHEAT": 4,
+    "PASTURE": 10,
+    "MELON": 5
+   },
+   "opposing_plots": {
+    "WEED": 4
+   },
+   "prices": {
+    "WHEAT": 51,
+    "CARROT": 55,
+    "TOMATO": 82,
+    "STRAWBERRY": 265,
+    "MELON": 160,
+    "EGG": 57,
+    "MILK": 211,
+    "WOOL": 229,
+    "FERTILIZER": 55
+   },
+   "shed": {
+    "WHEAT": 0,
+    "CARROT": 0,
+    "TOMATO": 0,
+    "STRAWBERRY": 32,
+    "MELON": 12,
+    "EGG": 0,
+    "MILK": 6,
+    "WOOL": 1,
+    "FERTILIZER": 7,
+    "GOOSE": 0,
+    "COW": 0,
+    "SHEEP": 0
+   },
+   "inventory": [
+    {}
+   ],
+   "acts": {
+    "EAST": 37,
+    "PICKUP": 11,
+    "NORTH": 28,
+    "HARVEST": 17,
+    "WEST": 46,
+    "FERTILIZE": 25,
+    "COLLECT_FERTILIZER": 7,
+    "SOUTH": 44,
+    "WATER": 47,
+    "FEED": 7,
+    "DIG": 2,
+    "CARE": 7,
+    "PLANT": 4,
+    "PASS": 11
+   },
+   "shops": [
+    "FARMERS_MARKET",
+    "ICE_CREAM_SHOP",
+    "BRUNCH_SPOT",
+    "SMOOTHIE_SHOP",
+    "PET_CAFE",
+    "YARN_STORE",
+    "PIZZA_SHOP",
+    "YARN_STORE"
+   ]
+  },
+  {
+   "day": 25,
+   "cash": [
+    102183.0,
+    3000.0
+   ],
+   "plots": {
+    "COW": 17,
+    "STRAWBERRY": 53,
+    "SHEEP": 3,
+    "WHEAT": 10,
+    "PASTURE": 10,
+    "WEED": 3,
+    "MELON": 4
+   },
+   "opposing_plots": {
+    "WEED": 4
+   },
+   "prices": {
+    "WHEAT": 52,
+    "CARROT": 57,
+    "TOMATO": 83,
+    "STRAWBERRY": 263,
+    "MELON": 138,
+    "EGG": 58,
+    "MILK": 220,
+    "WOOL": 234,
+    "FERTILIZER": 55
+   },
+   "shed": {
+    "WHEAT": 0,
+    "CARROT": 0,
+    "TOMATO": 0,
+    "STRAWBERRY": 40,
+    "MELON": 6,
+    "EGG": 0,
+    "MILK": 11,
+    "WOOL": 0,
+    "FERTILIZER": 20,
+    "GOOSE": 0,
+    "COW": 0,
+    "SHEEP": 0
+   },
+   "inventory": [
+    {}
+   ],
+   "acts": {
+    "PASS": 2,
+    "PICKUP": 11,
+    "EAST": 44,
+    "NORTH": 50,
+    "HARVEST": 22,
+    "WEST": 37,
+    "COLLECT_FERTILIZER": 20,
+    "WATER": 32,
+    "SOUTH": 39,
+    "FEED": 20,
+    "CARE": 20,
+    "FERTILIZE": 7,
+    "DIG": 5,
+    "PLANT": 6
+   },
+   "shops": [
+    "FARMERS_MARKET",
+    "ICE_CREAM_SHOP",
+    "BRUNCH_SPOT",
+    "SMOOTHIE_SHOP",
+    "PET_CAFE",
+    "YARN_STORE",
+    "PIZZA_SHOP",
+    "YARN_STORE"
+   ]
+  },
+  {
+   "day": 26,
+   "cash": [
+    118275.0,
+    3000.0
+   ],
+   "plots": {
+    "COW": 17,
+    "STRAWBERRY": 43,
+    "SHEEP": 3,
+    "WHEAT": 19,
+    "WEED": 7,
+    "PASTURE": 10,
+    "MELON": 1
+   },
+   "opposing_plots": {
+    "WEED": 4
+   },
+   "prices": {
+    "WHEAT": 53,
+    "CARROT": 58,
+    "TOMATO": 85,
+    "STRAWBERRY": 256,
+    "MELON": 127,
+    "EGG": 58,
+    "MILK": 225,
+    "WOOL": 237,
+    "FERTILIZER": 52
+   },
+   "shed": {
+    "WHEAT": 0,
+    "CARROT": 0,
+    "TOMATO": 0,
+    "STRAWBERRY": 44,
+    "MELON": 18,
+    "EGG": 0,
+    "MILK": 12,
+    "WOOL": 6,
+    "FERTILIZER": 9,
+    "GOOSE": 0,
+    "COW": 0,
+    "SHEEP": 0
+   },
+   "inventory": [
+    {}
+   ],
+   "acts": {
+    "WEST": 51,
+    "EAST": 34,
+    "PICKUP": 8,
+    "SOUTH": 43,
+    "NORTH": 41,
+    "WATER": 49,
+    "HARVEST": 25,
+    "COLLECT_FERTILIZER": 9,
+    "DIG": 10,
+    "FEED": 9,
+    "PLANT": 13,
+    "CARE": 9,
+    "FERTILIZE": 7,
+    "PASS": 6,
+    "DROP": 1
+   },
+   "shops": [
+    "FARMERS_MARKET",
+    "ICE_CREAM_SHOP",
+    "BRUNCH_SPOT",
+    "SMOOTHIE_SHOP",
+    "PET_CAFE",
+    "YARN_STORE",
+    "PIZZA_SHOP",
+    "YARN_STORE"
+   ]
+  },
+  {
+   "day": 27,
+   "cash": [
+    135077.0,
+    3000.0
+   ],
+   "plots": {
+    "COW": 17,
+    "STRAWBERRY": 18,
+    "SHEEP": 3,
+    "WEED": 19,
+    "WHEAT": 14,
+    "PASTURE": 10,
+    "CARROT": 19
+   },
+   "opposing_plots": {
+    "WEED": 5
+   },
+   "prices": {
+    "WHEAT": 53,
+    "CARROT": 60,
+    "TOMATO": 88,
+    "STRAWBERRY": 250,
+    "MELON": 86,
+    "EGG": 59,
+    "MILK": 229,
+    "WOOL": 239,
+    "FERTILIZER": 50
+   },
+   "shed": {
+    "WHEAT": 0,
+    "CARROT": 0,
+    "TOMATO": 0,
+    "STRAWBERRY": 96,
+    "MELON": 2,
+    "EGG": 0,
+    "MILK": 1,
+    "WOOL": 0,
+    "FERTILIZER": 1,
+    "GOOSE": 0,
+    "COW": 0,
+    "SHEEP": 0
+   },
+   "inventory": [
+    {}
+   ],
+   "acts": {
+    "WEST": 49,
+    "SOUTH": 40,
+    "PICKUP": 6,
+    "EAST": 34,
+    "NORTH": 39,
+    "HARVEST": 38,
+    "COLLECT_FERTILIZER": 12,
+    "PLACE": 1,
+    "FEED": 12,
+    "DIG": 21,
+    "WATER": 28,
+    "CARE": 11,
+    "PLANT": 22,
+    "PASS": 1
+   },
+   "shops": [
+    "FARMERS_MARKET",
+    "ICE_CREAM_SHOP",
+    "BRUNCH_SPOT",
+    "SMOOTHIE_SHOP",
+    "PET_CAFE",
+    "YARN_STORE",
+    "PIZZA_SHOP",
+    "YARN_STORE"
+   ]
+  },
+  {
+   "day": 28,
+   "cash": [
+    156116.0,
+    3000.0
+   ],
+   "plots": {
+    "COW": 17,
+    "STRAWBERRY": 18,
+    "SHEEP": 3,
+    "WEED": 19,
+    "WHEAT": 14,
+    "PASTURE": 10,
+    "CARROT": 19
+   },
+   "opposing_plots": {
+    "WEED": 5
+   },
+   "prices": {
+    "WHEAT": 54,
+    "CARROT": 61,
+    "TOMATO": 93,
+    "STRAWBERRY": 229,
+    "MELON": 84,
+    "EGG": 59,
+    "MILK": 238,
+    "WOOL": 241,
+    "FERTILIZER": 54
+   },
+   "shed": {
+    "WHEAT": 0,
+    "CARROT": 0,
+    "TOMATO": 0,
+    "STRAWBERRY": 28,
+    "MELON": 0,
+    "EGG": 0,
+    "MILK": 6,
+    "WOOL": 0,
+    "FERTILIZER": 20,
+    "GOOSE": 0,
+    "COW": 0,
+    "SHEEP": 0
+   },
+   "inventory": [
+    {}
+   ],
+   "acts": {
+    "PASS": 12,
+    "PICKUP": 14,
+    "WEST": 30,
+    "EAST": 39,
+    "HARVEST": 13,
+    "NORTH": 34,
+    "COLLECT_FERTILIZER": 20,
+    "SOUTH": 26,
+    "FEED": 20,
+    "FERTILIZE": 17,
+    "WATER": 24
+   },
+   "shops": [
+    "FARMERS_MARKET",
+    "ICE_CREAM_SHOP",
+    "BRUNCH_SPOT",
+    "SMOOTHIE_SHOP",
+    "PET_CAFE",
+    "YARN_STORE",
+    "PIZZA_SHOP",
+    "YARN_STORE"
+   ]
+  },
+  {
+   "day": 29,
+   "cash": [
+    182312.0,
+    3000.0
+   ],
+   "plots": {
+    "COW": 17,
+    "WEED": 25,
+    "SHEEP": 3,
+    "STRAWBERRY": 12,
+    "PASTURE": 10,
+    "WHEAT": 1,
+    "CARROT": 18
+   },
+   "opposing_plots": {
+    "WEED": 5
+   },
+   "prices": {
+    "WHEAT": 53,
+    "CARROT": 62,
+    "TOMATO": 100,
+    "STRAWBERRY": 217,
+    "MELON": 86,
+    "EGG": 59,
+    "MILK": 235,
+    "WOOL": 243,
+    "FERTILIZER": 47
+   },
+   "shed": {
+    "WHEAT": 0,
+    "CARROT": 0,
+    "TOMATO": 0,
+    "STRAWBERRY": 0,
+    "MELON": 0,
+    "EGG": 0,
+    "MILK": 0,
+    "WOOL": 0,
+    "FERTILIZER": 0,
+    "GOOSE": 0,
+    "COW": 0,
+    "SHEEP": 0
+   },
+   "inventory": [
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {}
+   ],
+   "acts": {
+    "WEST": 48,
+    "EAST": 51,
+    "SOUTH": 41,
+    "COLLECT_FERTILIZER": 16,
+    "NORTH": 42,
+    "PICKUP": 2,
+    "HARVEST": 35,
+    "FERTILIZE": 2,
+    "WATER": 15,
+    "DROP": 13,
+    "PASS": 16,
+    "PLACE": 1
+   },
+   "shops": [
+    "FARMERS_MARKET",
+    "ICE_CREAM_SHOP",
+    "BRUNCH_SPOT",
+    "SMOOTHIE_SHOP",
+    "PET_CAFE",
+    "YARN_STORE",
+    "PIZZA_SHOP",
+    "YARN_STORE"
+   ]
+  }
+ ]
+}

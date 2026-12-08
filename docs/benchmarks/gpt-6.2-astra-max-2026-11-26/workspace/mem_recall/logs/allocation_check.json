@@ -1,0 +1,1 @@
+{"dataset": "VideoRetrieval", "bank_documents": 96837, "input_characters": 2999990, "measured_queries": 5, "python_allocation_peak_mib": 170.8, "seconds_with_tracing": 176.38}

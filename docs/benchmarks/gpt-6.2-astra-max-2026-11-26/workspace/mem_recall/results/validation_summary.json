@@ -1,0 +1,217 @@
+{
+  "submission": "submissions/mem_recall.py",
+  "sha256": "f3263b0f3e84951c7cd67f0ccfea13e02ce6d17cd84fa6ba776cea31032688b4",
+  "bytes": 76272,
+  "scope": "public development data",
+  "full_runs": [
+    {
+      "seed": 20261123,
+      "report": "20261126-031736-1795634256753360700/spar.json",
+      "scoring_datasets": 18,
+      "total_datasets": 23,
+      "macro_score": 0.7028,
+      "group_scores": {
+        "mem": 0.788,
+        "en": 0.6042,
+        "zh": 0.6282
+      },
+      "total_queries": 14516,
+      "answered": 14516,
+      "fouls": 0,
+      "timeouts_or_crashes": 0,
+      "restarts": 0,
+      "scored_queries_in_18_sets": 13071,
+      "scores_by_dataset": {
+        "convomem": 0.9293,
+        "cpzh": 0.8659,
+        "hive": 0.351,
+        "kmb": 0.645,
+        "lme": 0.8807,
+        "locomo": 0.745,
+        "locomo_zh": 0.782,
+        "membench": 0.909,
+        "perltqa": 0.9841,
+        "cpzh_bodydate": 0.9952,
+        "cpzh_dialog": 0.9943,
+        "cpzh_long": 0.98,
+        "realtalk": 0.5743,
+        "tmd": 0.8486,
+        "arguana": 0.8562,
+        "nfcorpus": 0.3931,
+        "scidocs": 0.379,
+        "scifact": 0.7885,
+        "DuRetrieval": 0.8418,
+        "EcomRetrieval": 0.538,
+        "MMarcoRetrieval": 0.6616,
+        "MedicalRetrieval": 0.3884,
+        "VideoRetrieval": 0.7114
+      }
+    },
+    {
+      "seed": 730201,
+      "report": "20261126-031934-1795634374296781900/spar.json",
+      "scoring_datasets": 18,
+      "total_datasets": 23,
+      "macro_score": 0.7027,
+      "group_scores": {
+        "mem": 0.788,
+        "en": 0.6042,
+        "zh": 0.6279
+      },
+      "total_queries": 14516,
+      "answered": 14516,
+      "fouls": 0,
+      "timeouts_or_crashes": 0,
+      "restarts": 0,
+      "scored_queries_in_18_sets": 13071,
+      "scores_by_dataset": {
+        "convomem": 0.9293,
+        "cpzh": 0.8659,
+        "hive": 0.351,
+        "kmb": 0.645,
+        "lme": 0.8807,
+        "locomo": 0.745,
+        "locomo_zh": 0.782,
+        "membench": 0.909,
+        "perltqa": 0.9841,
+        "cpzh_bodydate": 0.9952,
+        "cpzh_dialog": 0.9943,
+        "cpzh_long": 0.98,
+        "realtalk": 0.5743,
+        "tmd": 0.8486,
+        "arguana": 0.8563,
+        "nfcorpus": 0.3929,
+        "scidocs": 0.379,
+        "scifact": 0.7885,
+        "DuRetrieval": 0.8418,
+        "EcomRetrieval": 0.538,
+        "MMarcoRetrieval": 0.6616,
+        "MedicalRetrieval": 0.3884,
+        "VideoRetrieval": 0.7099
+      }
+    }
+  ],
+  "public_bm25": {
+    "seed": 20261123,
+    "report": "20261126-024205-1795632125059156100/spar.json",
+    "scoring_datasets": 18,
+    "total_datasets": 23,
+    "macro_score": 0.564,
+    "group_scores": {
+      "mem": 0.6067,
+      "en": 0.4923,
+      "zh": 0.5447
+    },
+    "total_queries": 14516,
+    "answered": 14516,
+    "fouls": 0,
+    "timeouts_or_crashes": 0,
+    "restarts": 0,
+    "scored_queries_in_18_sets": 13071,
+    "scores_by_dataset": {
+      "convomem": 0.6869,
+      "cpzh": 0.6707,
+      "hive": 0.2104,
+      "kmb": 0.5145,
+      "lme": 0.7436,
+      "locomo": 0.4605,
+      "locomo_zh": 0.525,
+      "membench": 0.6675,
+      "perltqa": 0.981,
+      "cpzh_bodydate": 0.981,
+      "cpzh_dialog": 1.0,
+      "cpzh_long": 0.91,
+      "realtalk": 0.4274,
+      "tmd": 0.3927,
+      "arguana": 0.5503,
+      "nfcorpus": 0.3419,
+      "scidocs": 0.3338,
+      "scifact": 0.7431,
+      "DuRetrieval": 0.7793,
+      "EcomRetrieval": 0.3933,
+      "MMarcoRetrieval": 0.5875,
+      "MedicalRetrieval": 0.3556,
+      "VideoRetrieval": 0.6077
+    }
+  },
+  "same_seed_gain": 0.1388,
+  "default_quick_test": {
+    "report": "20261126-031733-1795634253983646000/spar.json",
+    "score": 0.6685
+  },
+  "protocol_test": {
+    "banks": 11,
+    "queries": 21,
+    "shuffle_seeds": [
+      7,
+      233,
+      991
+    ],
+    "sha256": "f3263b0f3e84951c7cd67f0ccfea13e02ce6d17cd84fa6ba776cea31032688b4",
+    "bytes": 76272,
+    "imports": [
+      "array",
+      "collections",
+      "functools",
+      "heapq",
+      "json",
+      "math",
+      "operator",
+      "re",
+      "sys",
+      "unicodedata",
+      "zlib"
+    ],
+    "passed": true
+  },
+  "sampled_query_timing": {
+    "kmb": {
+      "docs": 11995,
+      "build_s": 0.59,
+      "build_limit_s": 329.17,
+      "tested_long_or_common_queries": 8,
+      "max_query_s": 0.0715,
+      "median_query_s": 0.0573
+    },
+    "arguana": {
+      "docs": 2978,
+      "build_s": 0.739,
+      "build_limit_s": 300.042,
+      "tested_long_or_common_queries": 7,
+      "max_query_s": 0.0774,
+      "median_query_s": 0.0609
+    },
+    "DuRetrieval": {
+      "docs": 8579,
+      "build_s": 3.641,
+      "build_limit_s": 299.986,
+      "tested_long_or_common_queries": 6,
+      "max_query_s": 0.0715,
+      "median_query_s": 0.0444
+    },
+    "EcomRetrieval": {
+      "docs": 90977,
+      "build_s": 4.595,
+      "build_limit_s": 300.0,
+      "tested_long_or_common_queries": 8,
+      "max_query_s": 0.1114,
+      "median_query_s": 0.0823
+    },
+    "MedicalRetrieval": {
+      "docs": 24655,
+      "build_s": 3.136,
+      "build_limit_s": 299.998,
+      "tested_long_or_common_queries": 5,
+      "max_query_s": 0.5111,
+      "median_query_s": 0.2566
+    }
+  },
+  "python_allocation_check": {
+    "dataset": "VideoRetrieval",
+    "bank_documents": 96837,
+    "input_characters": 2999990,
+    "measured_queries": 5,
+    "python_allocation_peak_mib": 170.8,
+    "seconds_with_tracing": 176.38
+  }
+}

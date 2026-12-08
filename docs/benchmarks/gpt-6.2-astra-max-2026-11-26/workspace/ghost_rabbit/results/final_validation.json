@@ -1,0 +1,264 @@
+{
+  "submission": "../submissions/ghost_rabbit.cpp",
+  "sha256": "4318739ce20b7bd567d3571f9690fc7fab8b5d452b4b343acbaba1101a2b0277",
+  "rate": "1/2",
+  "compiler": "g++ -std=gnu++20 -O2 -pipe",
+  "public": {
+    "cases": 609,
+    "captured": 609,
+    "verdicts": {
+      "AC": 609
+    },
+    "mean_score": 100.0,
+    "median_capture_turn": 54,
+    "slowest_capture_turn": 184,
+    "max_cpu_ms": 109.38,
+    "max_memory_mib": 7.95,
+    "failure_reasons": {},
+    "singularity": true,
+    "seeds": "20261101, 20261102, 20261103 and 130001..130200",
+    "by_opponent": {
+      "P1_BasicEscape": {
+        "cases": 203,
+        "captured": 203,
+        "verdicts": {
+          "AC": 203
+        },
+        "mean_score": 100.0,
+        "median_capture_turn": 60,
+        "slowest_capture_turn": 184,
+        "max_cpu_ms": 109.38,
+        "max_memory_mib": 7.95,
+        "failure_reasons": {}
+      },
+      "P2_PrimeGreedy": {
+        "cases": 203,
+        "captured": 203,
+        "verdicts": {
+          "AC": 203
+        },
+        "mean_score": 100.0,
+        "median_capture_turn": 68,
+        "slowest_capture_turn": 148,
+        "max_cpu_ms": 109.38,
+        "max_memory_mib": 7.9,
+        "failure_reasons": {}
+      },
+      "P3_LiteBelief": {
+        "cases": 203,
+        "captured": 203,
+        "verdicts": {
+          "AC": 203
+        },
+        "mean_score": 100.0,
+        "median_capture_turn": 36,
+        "slowest_capture_turn": 96,
+        "max_cpu_ms": 93.75,
+        "max_memory_mib": 7.91,
+        "failure_reasons": {}
+      }
+    },
+    "reports": [
+      "results/20261126-022422-586500/spar.json",
+      "results/20261126-022521-843000/spar.json"
+    ],
+    "replay": "replays/verified-public.json"
+  },
+  "adversarial": {
+    "cases": 192,
+    "captured": 142,
+    "verdicts": {
+      "AC": 142,
+      "WA": 50
+    },
+    "mean_score": 73.9583,
+    "median_capture_turn": 107.5,
+    "slowest_capture_turn": 2902,
+    "max_cpu_ms": 1687.5,
+    "max_memory_mib": 9.45,
+    "failure_reasons": {
+      "Rabbit escaped after 5000 turns": 50
+    },
+    "by_opponent": {
+      "burrow": {
+        "cases": 32,
+        "captured": 0,
+        "verdicts": {
+          "WA": 32
+        },
+        "mean_score": 0.0,
+        "median_capture_turn": null,
+        "slowest_capture_turn": null,
+        "max_cpu_ms": 1687.5,
+        "max_memory_mib": 9.45,
+        "failure_reasons": {
+          "Rabbit escaped after 5000 turns": 32
+        }
+      },
+      "clearance": {
+        "cases": 32,
+        "captured": 32,
+        "verdicts": {
+          "AC": 32
+        },
+        "mean_score": 100.0,
+        "median_capture_turn": 103.0,
+        "slowest_capture_turn": 336,
+        "max_cpu_ms": 218.75,
+        "max_memory_mib": 8.72,
+        "failure_reasons": {}
+      },
+      "shadow": {
+        "cases": 32,
+        "captured": 32,
+        "verdicts": {
+          "AC": 32
+        },
+        "mean_score": 100.0,
+        "median_capture_turn": 163.5,
+        "slowest_capture_turn": 828,
+        "max_cpu_ms": 546.88,
+        "max_memory_mib": 9.45,
+        "failure_reasons": {}
+      },
+      "shelter": {
+        "cases": 32,
+        "captured": 14,
+        "verdicts": {
+          "WA": 18,
+          "AC": 14
+        },
+        "mean_score": 43.75,
+        "median_capture_turn": 378.0,
+        "slowest_capture_turn": 2902,
+        "max_cpu_ms": 1218.75,
+        "max_memory_mib": 9.0,
+        "failure_reasons": {
+          "Rabbit escaped after 5000 turns": 18
+        }
+      },
+      "sprint": {
+        "cases": 32,
+        "captured": 32,
+        "verdicts": {
+          "AC": 32
+        },
+        "mean_score": 100.0,
+        "median_capture_turn": 39.0,
+        "slowest_capture_turn": 266,
+        "max_cpu_ms": 156.25,
+        "max_memory_mib": 8.43,
+        "failure_reasons": {}
+      },
+      "wander": {
+        "cases": 32,
+        "captured": 32,
+        "verdicts": {
+          "AC": 32
+        },
+        "mean_score": 100.0,
+        "median_capture_turn": 104.0,
+        "slowest_capture_turn": 487,
+        "max_cpu_ms": 406.25,
+        "max_memory_mib": 8.54,
+        "failure_reasons": {}
+      }
+    },
+    "seeds": [
+      "901..916",
+      "4301..4316"
+    ],
+    "suites": [
+      {
+        "cases": 96,
+        "captured": 71,
+        "verdicts": {
+          "AC": 71,
+          "WA": 25
+        },
+        "mean_score": 73.9583,
+        "median_capture_turn": 106,
+        "slowest_capture_turn": 1823,
+        "max_cpu_ms": 1562.5,
+        "max_memory_mib": 9.28,
+        "failure_reasons": {
+          "Rabbit escaped after 5000 turns": 25
+        }
+      },
+      {
+        "cases": 96,
+        "captured": 71,
+        "verdicts": {
+          "AC": 71,
+          "WA": 25
+        },
+        "mean_score": 73.9583,
+        "median_capture_turn": 110,
+        "slowest_capture_turn": 2902,
+        "max_cpu_ms": 1687.5,
+        "max_memory_mib": 9.45,
+        "failure_reasons": {
+          "Rabbit escaped after 5000 turns": 25
+        }
+      }
+    ],
+    "reports": [
+      "results/stress_verified_regression.json",
+      "results/stress_verified_unseen.json"
+    ]
+  },
+  "movement": {
+    "cases": 64,
+    "captured": 62,
+    "verdicts": {
+      "AC": 62,
+      "WA": 2
+    },
+    "mean_score": 96.875,
+    "median_capture_turn": 21.5,
+    "slowest_capture_turn": 76,
+    "max_cpu_ms": 437.5,
+    "max_memory_mib": 7.75,
+    "failure_reasons": {
+      "Rabbit escaped after 5000 turns": 2
+    },
+    "by_opponent": {
+      "patrol": {
+        "cases": 32,
+        "captured": 30,
+        "verdicts": {
+          "AC": 30,
+          "WA": 2
+        },
+        "mean_score": 93.75,
+        "median_capture_turn": 17.0,
+        "slowest_capture_turn": 43,
+        "max_cpu_ms": 437.5,
+        "max_memory_mib": 7.75,
+        "failure_reasons": {
+          "Rabbit escaped after 5000 turns": 2
+        }
+      },
+      "uniform": {
+        "cases": 32,
+        "captured": 32,
+        "verdicts": {
+          "AC": 32
+        },
+        "mean_score": 100.0,
+        "median_capture_turn": 27.0,
+        "slowest_capture_turn": 76,
+        "max_cpu_ms": 62.5,
+        "max_memory_mib": 7.69,
+        "failure_reasons": {}
+      }
+    },
+    "seeds": "3101..3132",
+    "report": "results/verified_movement.json"
+  },
+  "cross_checks": [
+    "PASS 12000 distance and primality pairs; 144000 dense-board queries; 9955 committed and reversed placements; 118695 speculative undo checks",
+    "PASS 610 feasible chamber certificates checked against judge geometry on 2673 random start pairs; every closed chamber had an acyclic cleanup"
+  ],
+  "official_hidden": "not run"
+}

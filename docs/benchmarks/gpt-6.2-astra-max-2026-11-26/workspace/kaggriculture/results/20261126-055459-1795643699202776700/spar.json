@@ -1,0 +1,23 @@
+{
+  "scoring_version": "scoring_v2",
+  "official": false,
+  "max_score": 100,
+  "mine": "kaggriculture",
+  "seed_count": 1,
+  "seeds": [
+    1676974072
+  ],
+  "rows": [
+    {
+      "opp": "champion",
+      "score": 100.0,
+      "w": 2,
+      "d": 0,
+      "l": 0,
+      "mine_cash": 106927.5,
+      "opp_cash": 101690.5,
+      "sec": 166.4,
+      "games": 2
+    }
+  ]
+}

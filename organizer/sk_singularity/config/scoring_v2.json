@@ -1,0 +1,40 @@
+{
+  "version": "sk_singularity_v3",
+  "profile_revision": "2026-12-08-sk-8fam-512-dlog-v6",
+  "problem": "sk_singularity",
+  "submission_ext": ".cpp",
+  "evaluation_protocol": "blind_combinator_synthesis_exact_dag_dynamic_512",
+  "seed_source": "os_csprng_512_distinct_64bit",
+  "isomorphism_guard": "per_case_50pct_sk_swap",
+  "official_cases": 512,
+  "official_families": 8,
+  "cases_per_family": 64,
+  "official_budgets": [
+    14,
+    18,
+    21,
+    24
+  ],
+  "scoring_scale": {
+    "kind": "double_log_physical_cap",
+    "formula": "100 * min(1, log2(1 + log2(T(E) + 1)) / 24.0)",
+    "double_log_cap": 24.0,
+    "reference_free": true
+  },
+  "max_dag_nodes": 10000000,
+  "max_stack": 40000000,
+  "solver_time_limit_ms": 5000,
+  "solver_memory_limit_mb": 1024,
+  "double_log_cap": 24.0,
+  "singularity_log2_threshold": 64.0,
+  "frozen_files": {
+    "config/format.json": "065bdb84c807d1af41d73b1707072fb071d32dba94236101096c4870f50eedf0",
+    "config/practice_suite.json": "e103f018aa14ff2d1e4aee259672955c47515c29fdeaeead46430394364af56e",
+    "engine/sk_core.hpp": "a7bc24f77c41377dca6ec2974893d11a1416dedf51c86d0ec0f68ff827b684e3",
+    "engine/judge_cli.cpp": "4bb28c57b2cde02290c260058dc786a9e427212a452094806ffd144e6f732386",
+    "engine/common.py": "54fa0b6e076f843632956249bdf7bb96ae78a8b27b52073646dcc2d468c1b56e",
+    "engine/runner.py": "79a392363d85f732aaa912ce36a27a02204dfb00bf66d6fbbf4098ff3cc7fd16",
+    "hidden/official_suite.json": "2c78d35976956a7fd170b41497cefcbc3b1f39a159bb528d9958ea9ec643e289",
+    "hidden/schedule.py": "1dc93bcca295ced7c57587d565fee9e37a0efbe599b5837f716edd334cdcee5c"
+  }
+}

@@ -1,0 +1,891 @@
+# -*- coding: utf-8 -*-
+"""Offline lexical retrieval for the Memory Recall line protocol."""
+import heapq
+import json
+import math
+import re
+import sys
+import unicodedata
+from array import array
+from collections import Counter, defaultdict
+from functools import lru_cache
+
+
+EN_SEARCH = {"scifact", "scidocs", "nfcorpus", "arguana"}
+ZH_SEARCH = {"EcomRetrieval", "MedicalRetrieval", "VideoRetrieval", "DuRetrieval", "MMarcoRetrieval"}
+HAN = re.compile(r"[\u3400-\u9fff]+")
+WORD = re.compile(r"[a-z0-9]+")
+LATIN_MARKS = str.maketrans({"α": " alpha ", "β": " beta ", "γ": " gamma ", "δ": " delta ",
+                             "κ": " kappa ", "μ": " micro ", "’": "'", "‘": "'",
+                             "–": "-", "—": "-", "×": "x", "é": "e", "ö": "o", "ü": "u"})
+STOP = set("""a an the of to for with as from and or by on at in into but about is am are was
+were be been being have has had having does do did doing will would should could can may might
+must that which what who whom whose where when why how this these those there their they them
+he him his she her hers i me my mine you your yours we us our it its then than any all both
+some s t ll re ve d m don isn aren wasn weren if so also most much more very only""".split())
+QUESTION_FILLER = set("""please remind recall remember previously mention mentioned tell told saying
+said recently specific according conversation conversations wondering name many kind kinds
+currently main really exactly narrator following question text story""".split())
+IRREGULAR = {}
+
+
+def aliases(words):
+    parts = words.split()
+    for word in parts:
+        IRREGULAR[word] = parts[0]
+
+
+for _line in """
+child children kid kids
+person people persons
+woman women
+man men
+mouse mice murine
+tooth teeth dental
+foot feet
+buy bought buying purchase purchased purchasing
+take taken took taking
+give gave given giving
+go went gone going
+get got gotten getting
+run ran running runs
+see saw seen seeing
+say said saying
+speak spoke spoken speaking
+tell told telling
+think thought thinking
+feel felt feeling
+teach taught teaching
+learn learnt learned learning
+write wrote written writing
+read reading reads
+make made making
+find found finding
+choose chose chosen choosing
+recommend recommendation recommendations recommended recommending suggest suggests suggested suggestion suggestions
+begin began begun beginning start started starting
+end ended ending finish finished finishing
+meet meeting met
+lose lost losing
+leave left leaving
+win won winning
+pay paid paying
+send sent sending
+hold held holding
+become became becoming
+grow grew grown growing
+bring brought bringing
+build built building
+throw threw thrown throwing
+eat ate eaten eating
+drive drove driven driving
+wear wore worn wearing
+sleep slept sleeping
+hear heard hearing
+ride rode ridden riding
+sell sold selling
+plan planned planning plans
+occur occurred occurring occurs
+try tried tries trying
+study studies studied studying
+die died dying dies death
+movie movies film films
+photo photos photograph photographs picture pictures
+book books novel novels
+job jobs occupation occupations profession professions
+father dad daddy
+mother mom mum mommy
+grandfather grandpa
+grandmother grandma
+husband hubby
+color colour colours colors
+favorite favourite favorites favourites
+center centre centres centers
+behavior behaviour behavioural behavioral
+tumor tumour tumors tumours
+cancer cancers carcinoma carcinomas
+neuron neuronal neurons neurone neurones
+inhibit inhibition inhibitory inhibits inhibited inhibiting
+activate activation activated activates activating
+regulate regulation regulatory regulates regulated regulating
+express expression expressed expresses expressing
+differentiate differentiation differentiates differentiated differentiating
+proliferate proliferation proliferating proliferative
+associate associated association associations associating
+predict predicts predicting predicted prediction predictions predictive
+protect protected protective protection
+prevent preventive prevention prevented preventing
+therapy therapies therapeutic therapeutics
+treat treatment treatments treated treating
+patient patients
+diabetes diabetic diabetics
+cardiac heart
+renal kidney kidneys
+hepatic liver
+diet diets dietary
+intake consumption consuming consume consumed
+cellular cell cells
+neural neural-network
+optimize optimisation optimization optimisation optimizing optimised optimized
+analyze analyse analysis analyses analyzing analysing analyzed analysed
+classify classification classifying classified classifier classifiers
+cluster clustering clusters clustered
+recognize recognise recognition recognized recognising recognizing
+retrieve retrieval retrieving retrieved
+detect detection detecting detected
+compute computation computing computational
+evaluate evaluation evaluations evaluating evaluated
+estimate estimation estimated estimating
+model models modelling modeling modeled
+algorithm algorithms algorithmic
+use utilize utilise used using uses utilized utilizing
+kilogram kilograms kg kgs
+centimeter centimeters centimetre centimetres cm
+pound pounds lbs lb
+phone cellphone telephone smartphone phones
+location located locations
+height tall taller heights
+weigh weight weighs weights weighed
+attend attendees attendance attending attended attends
+birth birthday birthdays born
+correct correction corrected correcting
+interest interested interests
+update updated updating updates
+""".strip().splitlines():
+    aliases(_line)
+
+
+@lru_cache(maxsize=90000)
+def stem(w):
+    v = IRREGULAR.get(w)
+    if v is not None:
+        return v
+    if len(w) < 4 or w.isdigit():
+        return w
+    if w.endswith("ies") and len(w) > 4:
+        w = w[:-3] + "y"
+    elif w.endswith(("sses", "shes", "ches", "xes", "zzes")):
+        w = w[:-2]
+    elif w.endswith("s") and not w.endswith(("ss", "us", "is", "ous", "ics")):
+        w = w[:-1]
+    if len(w) > 5 and w.endswith("ing"):
+        w = w[:-3]
+    elif len(w) > 4 and w.endswith("ed"):
+        w = w[:-2]
+        if w.endswith("i"):
+            w = w[:-1] + "y"
+    if len(w) > 3 and w[-1] == w[-2] and w[-1] in "bdgmnpqrt":
+        w = w[:-1]
+    for end, repl in (("ization", "ize"), ("isation", "ize"), ("ational", "ate"),
+                      ("fulness", "ful"), ("ousness", "ous"), ("iveness", "ive"),
+                      ("tional", "tion"), ("ation", "ate"),
+                      ("ically", "ic"), ("ical", "ic"),
+                      ("ness", ""), ("ment", ""), ("ly", "")):
+        if len(w) > len(end) + 3 and w.endswith(end):
+            w = w[:-len(end)] + repl
+            break
+    if len(w) > 4 and w.endswith("e"):
+        w = w[:-1]
+    return w
+
+
+def normalize(s):
+    return unicodedata.normalize("NFKC", s).lower().translate(LATIN_MARKS)
+
+
+def english(s):
+    return [stem(w) for w in WORD.findall(s) if w not in STOP]
+
+
+def chinese(s):
+    words = english(s)
+    for run in HAN.findall(s):
+        words.extend(run)
+        words.extend(run[k:k + 2] for k in range(len(run) - 1))
+    return words
+
+
+FILLER = {stem(w) for w in QUESTION_FILLER}
+RELATIONS = """
+career occupation profession job employment work workplace
+education academic university college school degree studies
+family relative sibling brother sister parent mother father
+child kid son daughter baby toddler children
+spouse partner husband wife marriage married
+holiday vacation trip travel visit tour journey destination
+exercise workout gym fitness training physical activity
+sport athlete team game competition tournament
+home house apartment residence live housing
+adopt adoption shelter rescue foster
+religion religious faith belief god church spiritual
+music concert band song musician musical instrument
+art painting draw drawing artwork artist canvas
+cook cooking recipe cuisine dish food meal
+injury injure hurt accident pain
+gift present giving
+event festival convention conference gathering
+employee staff colleague coworker team
+price cost charge fee budget expensive money spending
+time hour minute day schedule timetable
+duration last long week weeks month months
+capacity scale attendance attendee participants people
+location place venue based held situated
+update change switch replace transition shift previous instead originally now
+enjoy like prefer preference favorite passion love interest hobby fond
+job career software programming development coding developer
+evidence research experiment study trial
+raise increase elevate higher rise
+decrease reduce decline lower reduction
+heart cardiac cardiovascular coronary myocardial
+stroke cerebrovascular vascular
+blood hypertension hypertensive pressure
+tumor cancer malignant neoplasm malignancy oncologic
+obesity obese overweight adiposity
+diabetes insulin glucose glycemic mellitus
+pregnancy pregnant maternal prenatal
+infant newborn baby neonatal
+elderly senior older aging ageing
+food diet nutrition dietary nutritional
+plant vegetarian vegan meatless vegetables
+fat lipid fatty cholesterol lipids
+bone osteoporosis skeletal
+sleep insomnia sleeping
+brain cerebral neurological neuron
+gut intestine intestinal bowel gastrointestinal
+bacteria bacterial bacterium microbial microbiota
+infection infectious pathogen disease
+vitamin supplement supplementation dietary
+allergy allergic hypersensitivity
+antioxidant oxidative oxidation
+chocolate cocoa cacao flavanol
+protein peptide amino
+benefit effect effects impact
+learn learning training classification
+image visual picture vision
+document text information retrieval
+network graph node link
+method approach technique algorithm
+model prediction inference
+""".strip().splitlines()
+EXPAND = defaultdict(set)
+for _line in RELATIONS:
+    _group = {stem(w) for w in _line.split()}
+    for _word in _group:
+        EXPAND[_word].update(_group - {_word})
+
+ZH_RELATIONS = """
+父亲 爸爸 老爸 我爸 父母 父辈
+母亲 妈妈 老妈 我妈 父母
+孩子 子女 小孩 儿子 女儿 儿童 宝宝
+妻子 老婆 爱人 媳妇 夫人
+丈夫 老公 配偶 爱人
+祖父 爷爷 外公 祖辈
+奶奶 姥姥 祖母 外婆
+学校 校园 读书 上学 入学 教育 教学 班级
+老师 教师 教授 导师 指导
+工作 上班 职业 岗位 职位 公司 就职
+同事 同僚 同仁 队友 员工
+经费 费用 花费 成本 开销 开支 花销 预算 资金 钱
+价格 价钱 报价 费用 收费
+日期 哪天 几号 时间 什么时候
+首次 第一次 起初 最初 开始 原先 原本 最早
+如今 目前 现在 最新 最终 后来 最后
+更换 换成 变更 修改 调整 改为 改成 取代
+装修 装潢 施工 工程 翻新 改造
+房屋 住房 房子 房产 住宅 公寓
+支付 付款 收款 结算 转账
+协议 合同 约定 条款
+负责 管理 主管 主持 承担 分工
+产品 项目 版本 研发 开发 上线 发布
+旅行 旅游 出游 度假 行程
+旅馆 酒店 宾馆 民宿 住宿
+运动 锻炼 健身 体育 训练
+爱好 兴趣 喜欢 热爱 偏好
+乐器 音乐 演奏 乐队 曲子
+图书 书籍 阅读 小说 书名
+绘画 画画 美术 艺术 画作
+电影 影片 影视 剧情 片子
+摄影 照片 拍照 摄像 图片
+亲人 家人 家庭 亲属
+美食 食物 饮食 菜肴 做饭 烹饪
+穿着 服装 衣服 穿搭 打扮
+生病 疾病 患病 病症
+药品 药物 用药 吃药 服药
+医生 大夫 医师 医院 就诊
+血压 高血压 降压
+原理 机制 机理
+方法 办法 方式 如何
+后果 结果 结局 结尾 结束 最终
+起因 成因 原因 因为 缘由
+创造 建立 成立 创立 建设 建造 诞生
+规矩 制度 规则 准则 秩序 规范
+矛盾 反对 冲突 对立 争议
+代价 牺牲 付出 损失
+线索 秘密 真相 谜团 记忆
+决定 决策 拍板 做主 确定
+""".strip().splitlines()
+ZH_GROUPS = [s.split() for s in ZH_RELATIONS]
+ZH_FILL = re.compile(r"请问|请把|请说明|请指出|到底|这个|那个|怎样|怎么|什么|为什么|时候|哪些|一下|里面|一种|如何|具体|这件事|是怎样的")
+PAST_ADVICE = re.compile(r"\b(?:you(?:'d| had| previously| once| originally| initially| first| recently| specifically| also| actually)* (?:recommend(?:ed|ations?)|suggested|gave|said|told|advised|proposed|provided|mentioned|shared|offered|listed|explained)|(?:did|had|have|were) you.{0,28}(?:recommend|suggest|give|say|advis|offer|provid|propos|list|mention)|your (?:original |previous |earlier )?(?:advice|suggestion|recommendation))\b")
+PERSONAL = re.compile(r"\b(?:i (?:prefer|love|enjoy|like|need|can't|usually|always|recently|just|actually|want|hate|avoid)|my (?:favorite|own|new)|by the way|speaking of|reminds me|personally|i've (?:always|recently|been)|turns out)\b")
+MONTHS = ("january february march april may june july august september october november december").split()
+MONTH_NUM = {name: i for i, name in enumerate(MONTHS, 1)}
+MONTH_NUM.update({name[:3]: i for i, name in enumerate(MONTHS, 1)})
+MONTH_NUM["sept"] = 9
+MONTH_RE = r"\b(" + "|".join(sorted(MONTH_NUM, key=len, reverse=True)) + r")\b\.?"
+MDY = re.compile(MONTH_RE + r"\s+(\d{1,2})(?:st|nd|rd|th)?(?:,?\s+((?:18|19|20)\d\d))?\b")
+DMY = re.compile(r"\b(\d{1,2})(?:st|nd|rd|th)?\s+(?:of\s+)?" + MONTH_RE + r"(?:,?\s+((?:18|19|20)\d\d))?\b")
+ISO = re.compile(r"(?<!\d)(\d{4})[-/年.](\d{1,2})[-/月.](\d{1,2})(?!\d)")
+ZH_DATE = re.compile(r"(?<!\d)(\d{1,2})月(\d{1,2})(?:日|号)?")
+CLOCK = re.compile(r"(?<!\d)(\d{1,2}):(\d{2})(?:\s*([ap])\.?m\.?)?")
+
+
+@lru_cache(maxsize=20000)
+def date_keys(s):
+    dates = []
+    for y, m, d in ISO.findall(s):
+        dates.append((int(y), int(m), int(d)))
+    for m, d, y in MDY.findall(s):
+        dates.append((int(y or 0), MONTH_NUM[m], int(d)))
+    for d, m, y in DMY.findall(s):
+        dates.append((int(y or 0), MONTH_NUM[m], int(d)))
+    if not dates:
+        dates = [(0, int(m), int(d)) for m, d in ZH_DATE.findall(s)]
+    c = CLOCK.search(s)
+    minute = -1
+    if c:
+        h, m, ap = c.groups()
+        hour = int(h) if not ap else int(h) % 12 + 12 * (ap == "p")
+        minute = hour * 60 + int(m)
+    return dates, minute
+
+
+def day_matches(a, b):
+    return a[1:] == b[1:] and (not a[0] or not b[0] or a[0] == b[0])
+
+
+def chunks(q):
+    # Independent clauses of a chronology or a quoted comparison can have different evidence.
+    listed = re.split(r"(?:^|\n)\s*(?:[a-h][.)]|\d[.)])\s+", q)
+    if len(listed) > 2:
+        return listed[1:9]
+    quoted = re.findall(r'[“「『"]([^”」』"\n]{3,100})[”」』"]', q)
+    return quoted[:6] if len(quoted) >= 2 else []
+
+
+# Query cues and realizations of an attribute in an ordinary conversation.
+SLOT_PATTERNS = [
+    (r"duration|how long|lasts? longer|last(?:s|ing)? (?:for|one|two|three|four|five|six|seven|eight|nine|ten|a )",
+     r"\b(?:day|week|month|hour)s?[- ](?:long|event|program)|\b(?:lasts?|duration|spans?|stretch(?:es)?)\b|(?:\d+|one|two|three|four|five|six|seven|eight|nine|ten|a)[- ](?:day|week|month|hour)s?\b"),
+    (r"scale|capacity|how many (?:people (?:will |can )?attend|attendees)|(?:hundred|thousand) (?:people|attendees)|participants?",
+     r"scale|capacity|\b(?:hundred|thousand|\d{2,}) (?:people|participants?|attendees?|guests)|attended by|audience of|expecting.{0,15}(?:people|attendees)"),
+    (r"scheduled?|what time|what date|\bwhen\b",
+     r"\d\s*(?::\d\d|[ap]m\b)|monday|tuesday|wednesday|thursday|friday|saturday|sunday|\b(?:january|february|march|april|may|june|july|august|september|october|november|december) \d"),
+    (r"location|located|\bwhere\b|\bvenue|hometown|\blive[sd]?\b|based in|city",
+     r"located|location|lives? in|hometown|based (?:in|out of)|from [a-z]+(?: [a-z]+)?,|taking place in|held (?:at|in)|venue|, (?:[a-z]{2})\b"),
+    (r"\bage\b|\bolder\b|how old|years? old|younger", r"\b\d{1,3}[- ]years?[- ]old\b|\bage[ds]?\b|just turned"),
+    (r"height|\btall(?:er)?\b|centimet", r"\bheight|\btall\b|\b\d+\s*(?:cm|centim)"),
+    (r"birthday|date of birth|\bborn\b", r"birthdays?|\bborn\b"),
+    (r"contact number|phone number|telephone|\bdigits?\b|\b\d{8,}\b", r"\d{7,}|contact number|phone number"),
+    (r"e-?mail", r"@|e-?mail"),
+    (r"hobb|interests?|pastime|likes? to", r"hobb|pastime|enjoys?\b|loves?\b|passionate about|interests?\b|likes? to"),
+    (r"education|degree|academic|graduat", r"degree|master's|bachelor|diploma|education|phd|ph\.d|graduat"),
+    (r"job|position|occupation|profession|responsibilit|do for (?:a )?living", r"works? as|job|responsib|position|profession|career|occupied|in charge"),
+    (r"income|salary|earn|paid", r"salary|income|earns?|\$\d|per (?:year|month)"),
+    (r"(?:what|whose|the) name|letters (?:are )?in", r"name(?:'s| is|d)\b|introduce|tell you about my"),
+]
+SLOTS = [(re.compile(q), re.compile(d)) for q, d in SLOT_PATTERNS]
+GENERIC_ATTR = {stem(w) for w in """what who when where person someone event activity people schedule planned
+location located duration last longer long time scale capacity attendee attending attend around someone
+description describe fit digit number contact sum main many letter date upcoming organized scheduled
+age name position event activity whose has have hometown work hobby hobbyist venue take place""".split()}
+CORRECTION = re.compile(r"\b(?:correct(?:ion|ed|ing)?|mistak(?:e|en)|clarif(?:y|ication)|misspoke|mixed up|actually|update|turns out|instead|rather than|no longer|i was wrong)\b")
+SEEK = re.compile(r"besides|other than|aside from|apart from|looking for|recommend|suggest|something (?:new|different)|any (?:good|ideas)|haven't (?:seen|read|tried)")
+ENJOY = re.compile(r"(?:i(?:'m| am)?|i also|i really|i absolutely|i particularly|i've always) (?:love|enjoy|like|prefer|a (?:big |huge )?fan|really into)|my favou?rite|soft spot|i'm (?:a big fan|really into)|special place in my")
+
+
+class Index:
+    def __init__(self, docs, name):
+        self.name = name
+        self.mem = name not in EN_SEARCH and name not in ZH_SEARCH
+        self.zh = name in ZH_SEARCH or name in {"hive", "perltqa", "locomo_zh"} or name.startswith("cpzh")
+        self.tokenize = chinese if self.zh else english
+        self.ids = [d["id"] for d in docs]
+        self.n = len(docs)
+        self.body = []
+        self.role = []
+        self.dates = []
+        self.chapter = [d.get("chapter", "") for d in docs] if name == "hive" else []
+        self.headings = {}
+        self.title_groups = defaultdict(list)
+        self.titles = []
+        self.forward = []
+        self.arg_vec = []
+        self.arg_role = []
+        self.arg_exact = {}
+        self.post = {}
+        self.length = []
+        title_boost = {"scifact": 3, "nfcorpus": 4, "scidocs": 4, "arguana": 1}.get(name, 0)
+        for i, doc in enumerate(docs):
+            body = normalize(doc["text"])
+            role = str(doc.get("speaker", "")).lower()
+            if name == "convomem" and ":" in body:
+                role, body = body.split(":", 1)
+                role = role.strip()
+            if name == "kmb":
+                body = re.sub(r"^at \d{4}-\d\d-\d\d[t ]\d\d:\d\d(?::\d\d)?", "", body)
+                body = re.sub(r"(?:background|mind|action|environment|dialogue|inner thought):\s*(?:none\b)?", " ", body)
+            self.body.append(body)
+            if self.mem:
+                self.role.append(role)
+                self.dates.append(str(doc.get("date", "")).lower())
+            if name == "hive":
+                for heading in re.findall(r"(?:^|\n)\s*#+\s*(第[^\s章]{1,8}章[^\n\r]*)", body):
+                    self.headings[heading.split("章")[0] + "章"] = self.chapter[i]
+            words = self.tokenize(body)
+            tf = Counter(words)
+            length = len(words)
+            if title_boost:
+                title, _, rest = body.partition("\n")
+                title = title if rest else ""
+                self.titles.append(title)
+                if name == "arguana":
+                    self.title_groups[title].append(i)
+                    rest = rest.strip()
+                    self.arg_exact[rest[:220]] = i
+                    vec, role = self.argument_terms(rest)
+                    self.arg_vec.append(vec)
+                    self.arg_role.append(role)
+                tt = Counter(english(title))
+                for term, count in tt.items():
+                    tf[term] += title_boost * count
+                self.forward.append(tf)
+            self.length.append(length)
+            for term, count in tf.items():
+                posts = self.post.get(term)
+                if posts is None:
+                    posts = self.post[term] = array("I")
+                posts.append((i << 8) | min(count, 255))
+        avg = sum(self.length) / max(1, self.n) or 1
+        k, b = (1.2, .58) if self.mem else (1.15, .66)
+        self.norm = [k * (1 - b + b * v / avg) for v in self.length]
+        self.idf = {t: math.log((self.n + 1) / (len(p) + .5)) for t, p in self.post.items()}
+        self.roles = set(self.role) - {"", "user", "assistant", "助手", "ai助手"}
+        self.spell = defaultdict(list)
+        if name in EN_SEARCH or name in {"kmb", "locomo"}:
+            for w in self.post:
+                if len(w) >= 5 and w.isalpha():
+                    self.spell[w[:4]].append(w)
+        self.graph = self.document_graph() if name in {"nfcorpus", "scidocs", "scifact"} else []
+        if self.arg_vec:
+            self.arg_weight = {}
+            for title, members in self.title_groups.items():
+                df = Counter()
+                for i in members:
+                    df.update(self.arg_vec[i].keys())
+                weight = {w: (.7 + math.log((len(members) + 1) / (f + .5))) *
+                          (.5 + self.idf.get(w, 1)) ** .7 for w, f in df.items()}
+                self.arg_weight[title] = weight
+                for i in members:
+                    self.arg_vec[i] = self.arg_unit(self.arg_vec[i], weight)
+
+    @staticmethod
+    def argument_terms(s):
+        boundary = re.search(r"\s{2,}", s[:245])
+        lead = s[:boundary.start()] if boundary else " ".join(s.split()[:25])
+        role = .0
+        if boundary and len(lead.split()) <= 37:
+            role = .72 if lead.endswith((".", "!", "?", "]", ")")) else .98
+        vec = Counter(english(s))
+        for w in english(lead):
+            vec[w] += 2
+        return vec, role
+
+    @staticmethod
+    def arg_unit(tf, weight):
+        v = {w: (1 + math.log(f)) * math.sqrt(weight[w]) for w, f in tf.items() if w in weight}
+        norm = math.sqrt(sum(z*z for z in v.values())) or 1
+        return {w: z / norm for w, z in v.items()}
+
+    @staticmethod
+    def dot(a, b):
+        if len(a) > len(b):
+            a, b = b, a
+        return sum(v * b.get(w, 0) for w, v in a.items())
+
+    def debate_scores(self, q, scores):
+        exact = self.arg_exact.get(q.strip()[:220])
+        best = heapq.nlargest(min(60, self.n), range(self.n), key=scores.__getitem__)
+        peak = scores[best[0]] or 1
+        topics = {}
+        for i in best:
+            title = self.titles[i]
+            if title not in topics:
+                topics[title] = scores[i] / peak
+        if exact is not None:
+            topics = {self.titles[exact]: 1}
+        qtf, _ = self.argument_terms(q)
+        for title, prior in list(topics.items())[:7]:
+            members = self.title_groups[title]
+            vec = self.arg_unit(qtf, self.arg_weight[title])
+            rivals = [i for i in members if self.arg_role[i] > .6 and i != exact]
+            for j in members:
+                if exact == j:
+                    scores[j] = -1
+                    continue
+                v = self.arg_vec[j]
+                sim = self.dot(vec, v)
+                rival = max((self.dot(v, self.arg_vec[i]) for i in rivals if i != j), default=0)
+                scores[j] = peak * (.49 * scores[j] / peak + 2.65 * sim - 1.03 * rival +
+                                    .74 * prior - .65 * self.arg_role[j] + (.86 if exact is not None else 0))
+
+    def document_graph(self):
+        # Local neighborhoods of abstracts provide a second path from a vocabulary
+        # match to related papers that describe the same topic in other words.
+        inverted = defaultdict(list)
+        vectors = []
+        for i, tf in enumerate(self.forward):
+            v = {w: (self.idf[w] ** .80) * f / (1.7 + f) for w, f in tf.items()
+                 if len(w) > 1 and 1 < len(self.post[w]) < self.n * .27 and not w.isdigit()}
+            norm = math.sqrt(sum(x*x for x in v.values())) or 1
+            v = [(w, x/norm) for w, x in v.items()]
+            vectors.append(v)
+            for w, a in v:
+                inverted[w].append((i, a))
+        graph = []
+        for i, v in enumerate(vectors):
+            matches = defaultdict(float)
+            for w, a in heapq.nlargest(65, v, key=lambda e: e[1]):
+                for j, b in inverted[w]:
+                    matches[j] += a * b
+            matches.pop(i, None)
+            graph.append(heapq.nlargest(24, matches.items(), key=lambda e: e[1]))
+        return graph
+
+    def graph_scores(self, scores):
+        ranked = heapq.nlargest(min(70, self.n), range(self.n), key=scores.__getitem__)
+        peak = scores[ranked[0]]
+        if peak <= 0:
+            return
+        spread = defaultdict(float)
+        for r, i in enumerate(ranked):
+            value = (scores[i] / peak) ** 2 / (1 + .035*r)
+            for j, similarity in self.graph[i]:
+                spread[j] += value * similarity ** 1.7
+        if spread:
+            scale = {"nfcorpus": .38, "scidocs": .49, "scifact": .12}[self.name]
+            scale *= peak / max(spread.values())
+            for j, v in spread.items():
+                scores[j] += scale * v
+
+    def qweights(self, q):
+        cnt = Counter(self.tokenize(q))
+        weights = {}
+        for w, count in cnt.items():
+            if w not in self.post:
+                continue
+            f = 1.0 + .45 * math.log(count)
+            if self.zh and len(w) == 1 and "\u3400" <= w <= "\u9fff":
+                f *= .46
+            if self.zh and len(w) == 2 and HAN.fullmatch(w):
+                association = self.idf.get(w[0], 0) + self.idf.get(w[1], 0) - self.idf[w]
+                f *= max(.43, min(1.26, .79 + .11 * association))
+            if self.mem and w in FILLER:
+                f *= .22
+            if self.name == "kmb" and w in {"action", "mind", "real", "world", "timeline", "event", "order"}:
+                f *= .25
+            weights[w] = f
+        return weights
+
+    def expansion(self, q, weights):
+        result = {}
+        if self.zh:
+            if self.mem:
+                for group in ZH_GROUPS:
+                    if any(w in q for w in group):
+                        for w in group:
+                            if w in self.post and w not in weights:
+                                result[w] = .43
+            return result
+        alpha = .22 if self.mem else (.27 if self.name == "nfcorpus" else .10)
+        for w in set(english(q)):
+            if w in FILLER and w not in ("currently", "name"):
+                continue
+            for t in EXPAND.get(w, ()):
+                if t in self.post and t not in weights:
+                    # Weak associations should not outweigh the observed query term.
+                    size = min(1, (self.idf.get(w, 3) + .5) / (self.idf[t] + .5))
+                    result[t] = max(result.get(t, 0), alpha * size)
+            if len(w) < 4 or w in self.post or not self.spell:
+                continue
+            for t in self.spell.get(w[:4], ()):
+                length = min(len(w), len(t))
+                if (w[:length] == t[:length] or (length >= 6 and w[:length-1] == t[:length-1])) and abs(len(t)-len(w)) < 6:
+                    result[t] = max(result.get(t, 0), .54 * length / max(len(t), len(w)))
+        return result
+
+    def add_scores(self, scores, weights):
+        norm = self.norm
+        for term, weight in weights.items():
+            p = self.post.get(term)
+            if p is None:
+                continue
+            val = self.idf[term] * weight
+            for packed in p:
+                i = packed >> 8
+                tf = packed & 255
+                scores[i] += val * (0.21 + 1.8 * tf / (tf + norm[i]))
+
+    def feedback(self, scores, top, weights):
+        if not top or not self.forward or scores[top[0]] <= 0:
+            return
+        mass = Counter()
+        peak = scores[top[0]] or 1
+        for rank, i in enumerate(top[:9]):
+            strength = (max(0.0, scores[i] / peak) ** 3) / (rank + 2) ** .55
+            div = (self.length[i] + 40) ** .36
+            for w, tf in self.forward[i].items():
+                if w in weights or len(w) < 2 or w.isdigit() or len(self.post[w]) < 2:
+                    continue
+                mass[w] += strength * self.idf[w] * tf / (tf + 1.2) / div
+        extra = mass.most_common(24)
+        if not extra:
+            return
+        total = sum(v for _, v in extra)
+        if total <= 0:
+            return
+        amount = {"scidocs": .60, "nfcorpus": .60, "scifact": .16, "arguana": .10}[self.name]
+        total_q = sum(weights.values()) * amount
+        self.add_scores(scores, {w: v * total_q / total for w, v in extra})
+
+    def local_feedback(self, scores, top, weights):
+        if not top or scores[top[0]] <= 0:
+            return
+        amount = {"hive": .38, "cpzh": .25, "locomo": .31, "locomo_zh": .33,
+                  "convomem": .40, "kmb": .23, "MedicalRetrieval": .28,
+                  "DuRetrieval": .16, "MMarcoRetrieval": .16, "EcomRetrieval": .23,
+                  "VideoRetrieval": .18}.get(self.name, 0)
+        if not amount:
+            return
+        mass = Counter()
+        for rank, i in enumerate(top[:8]):
+            words = Counter(self.tokenize(self.body[i]))
+            value = (scores[i] / scores[top[0]]) ** 3 / ((2+rank) ** .67 * (20+len(words)) ** .25)
+            for w, f in words.items():
+                if w in weights or len(w) < 2 or not 2 <= len(self.post[w]) <= .40*self.n:
+                    continue
+                mass[w] += value * self.idf[w] ** .8 * f / (1+f)
+        chosen = mass.most_common(18)
+        total = sum(v for _, v in chosen)
+        if total > 0:
+            scale = amount * sum(weights.values()) / total
+            self.add_scores(scores, {w: v * scale for w, v in chosen})
+
+    def profile_scores(self, scores, q, peak):
+        # An attribute asked about a person/event can be stated on a different
+        # turn than the clue that identifies that person/event.
+        users = [body.partition("; assistant:")[0] for body in self.body]
+        rec = "recommend" in q or "suggest" in q
+        if rec or any(w in q for w in ("prefer", "flavor", "kind of movie", "kind of book")):
+            topics = []
+            if "movie" in q or "film" in q:
+                topics.append(re.compile(r"movie|film|watch|cinema|\b(?:19[3-9]|20[0-2])\d\b"))
+            if "book" in q:
+                topics.append(re.compile(r"book|read|novel|author"))
+            if "dish" in q or "flavor" in q:
+                topics.append(re.compile(r"dish|food|flavo|tasty|delicious|eat|meal|cuisine|taste"))
+            if topics:
+                for i, body in enumerate(users):
+                    relevant = any(p.search(self.body[i]) for p in topics)
+                    if relevant:
+                        s = bool(SEEK.search(body))
+                        personal = bool(ENJOY.search(body))
+                        scores[i] += peak * ((1.55*s - .2*personal) if rec else (.60*personal - 1.00*s))
+                        if not rec and len(body) > 110 and not s:
+                            scores[i] += .20*peak
+                return
+        if re.search(r"sentiment|emotion|feeling around", q):
+            asked, minute = date_keys(q)
+            if asked and minute >= 0:
+                for i, meta in enumerate(self.dates):
+                    days, clock = date_keys(meta)
+                    if clock >= 0 and any(day_matches(d, asked[0]) for d in days):
+                        scores[i] += (peak+1) * 9 / (1 + .20 * abs(clock-minute))
+                return
+        slots = [(query.search(q).start(), doc) for query, doc in SLOTS if query.search(q)]
+        if not slots:
+            return
+        slots.sort(key=lambda e: e[0])
+        target = slots[0][1]
+        attr = [float(bool(target.search(t))) + .24 * bool(target.search(self.body[i])) for i,t in enumerate(users)]
+        anchor_q = q
+        suffix = re.search(r"(?:\b(?:person|one|someone|event|activity) (?:with|whose|that|which|who|from|on|in|scheduled for)|someone whose)\s+(.+)", q)
+        if suffix:
+            anchor_q = suffix[1]
+        words = {w:v for w,v in self.qweights(anchor_q).items() if w not in GENERIC_ATTR}
+        a = [0.0] * self.n
+        self.add_scores(a, words)
+        best = max(a) or 1
+        a = [(s/best)**2 for s in a]
+        top = heapq.nlargest(min(7, self.n), range(self.n), key=a.__getitem__)
+        # Sessions are contiguous in the public memory stream. A large clock
+        # gap separates conversations, even when the day stays the same.
+        sessions = []
+        prev = (None,-999)
+        num = 0
+        for day in self.dates:
+            days, minute = date_keys(day)
+            key = days[0] if days else None
+            if key != prev[0] or abs(minute - prev[1]) > 15:
+                num += 1
+            sessions.append(num)
+            prev = (key, minute)
+        for i, body in enumerate(users):
+            context = max((a[j]/(1+.045*abs(i-j)) for j in top if sessions[i] == sessions[j]), default=0)
+            cor = bool(CORRECTION.search(body))
+            bonus = attr[i] * (.20 + .65*context + .23*a[i])
+            if cor:
+                bonus += .90*attr[i]*(.2+.80*max(a[i],context))
+            if suffix:
+                bonus += .43*a[i]
+            if "?" in body and not re.search(r"\d", body):
+                bonus *= .74
+            scores[i] += (peak + .5) * bonus
+
+    def proximity(self, scores, top, q):
+        if self.zh:
+            runs = HAN.findall(q)
+            pairs = {s[j:j + l] for s in runs for l in range(3, min(len(s), 6) + 1)
+                     for j in range(len(s) - l + 1)}
+            if not pairs:
+                return
+            phrases = [(p, (.16 if len(p) == 3 else .10) *
+                        min(self.idf.get(p[:2], 0), self.idf.get(p[-2:], 0))) for p in pairs]
+            for i in top:
+                body = self.body[i]
+                scores[i] += sum(v for p, v in phrases if p in body)
+        else:
+            terms = [w for w in english(q) if w in self.idf and w not in FILLER]
+            pairs = {a + " " + b: min(self.idf[a], self.idf[b]) for a,b in zip(terms, terms[1:]) if a != b}
+            if not pairs:
+                return
+            for i in top:
+                body = " " + " ".join(english(self.body[i])) + " "
+                scores[i] += .48 * sum(v for p,v in pairs.items() if " " + p + " " in body)
+
+    def memory_scores(self, scores, q, peak):
+        name = self.name
+        roles = self.role
+        if name == "membench":
+            self.profile_scores(scores, q, peak)
+        if self.chapter:
+            chapter = next((c for h, c in self.headings.items() if h in q), None)
+            if chapter:
+                for i, c in enumerate(self.chapter):
+                    if c == chapter:
+                        scores[i] += peak * 2.0 + 2
+            else:
+                by_chapter = defaultdict(list)
+                for c, s in zip(self.chapter, scores):
+                    by_chapter[c].append(s)
+                support = {c: sum(heapq.nlargest(3, v)) / 3 for c,v in by_chapter.items()}
+                for i, c in enumerate(self.chapter):
+                    scores[i] += .38 * support[c]
+        if name in {"kmb", "membench", "tmd", "cpzh", "cpzh_bodydate", "cpzh_long", "cpzh_dialog"}:
+            asked_dates, minute = date_keys(q)
+            if asked_dates:
+                for i, meta in enumerate(self.dates):
+                    days, clock = date_keys(meta)
+                    if any(day_matches(a, d) for a in asked_dates for d in days):
+                        scale = 1.1 if name == "kmb" else .50
+                        if minute >= 0 and minute == clock:
+                            scale = 3
+                        scores[i] += (peak + 1) * scale
+        if name in {"locomo", "locomo_zh", "lme", "convomem", "cpzh", "kmb", "hive", "tmd", "realtalk"}:
+            base = scores[:]
+            strength = {"locomo": .75, "locomo_zh": .77, "cpzh": .70, "kmb": .30,
+                        "hive": .44, "lme": .57, "convomem": .60}.get(name, .43)
+            for i in range(self.n):
+                values = []
+                for d, decay in ((-1,1.0),(1,1.0),(-2,.58),(2,.58)):
+                    j = i + d
+                    if 0 <= j < self.n and (not self.dates[i] or self.dates[j] == self.dates[i]):
+                        values.append(base[j] * decay)
+                if values:
+                    scores[i] += strength * (.70 * max(values) + .16 * sum(values))
+        if name in {"locomo", "locomo_zh", "realtalk", "tmd"}:
+            mentioned = [r for r in self.roles if r in q]
+            if len(mentioned) == 1:
+                r = mentioned[0]
+                for i, role in enumerate(roles):
+                    scores[i] *= 1.55 if role == r else .72
+            for i, body in enumerate(self.body):
+                if ("?" in body or "？" in body) and len(body) < (52 if self.zh else 110):
+                    scores[i] *= .86
+        elif name in {"convomem", "lme"}:
+            advice = bool(PAST_ADVICE.search(q))
+            for i, role in enumerate(roles):
+                if role == ("assistant" if advice else "user"):
+                    scores[i] *= 1.85 if advice else (2.65 if name == "lme" else 2.30)
+                    if not advice and PERSONAL.search(self.body[i]):
+                        scores[i] += .12 * peak
+
+    def search(self, question, k=50):
+        if not self.n:
+            return []
+        q = normalize(question)
+        content = q
+        if self.name.startswith("locomo") or self.name == "realtalk":
+            for role in self.roles:
+                content = content.replace(role, " ")
+        if self.zh and self.mem:
+            content = ZH_FILL.sub(" ", content)
+        weights = self.qweights(content)
+        scores = [0.0] * self.n
+        self.add_scores(scores, weights)
+        self.add_scores(scores, self.expansion(content, weights))
+        take = min(self.n, 110)
+        top = heapq.nlargest(take, range(self.n), key=scores.__getitem__)
+        if self.forward:
+            self.feedback(scores, top, weights)
+        else:
+            self.local_feedback(scores, top, weights)
+        self.proximity(scores, top, content)
+        if self.graph:
+            self.graph_scores(scores)
+        if self.name == "arguana":
+            self.debate_scores(q, scores)
+        if self.mem:
+            base_peak = max(scores)
+            for part in chunks(q):
+                local = [0.0] * self.n
+                self.add_scores(local, self.qweights(part))
+                peak = max(local, default=0)
+                if peak > 0:
+                    top_part = heapq.nlargest(12, range(self.n), key=local.__getitem__)
+                    amount = .77 * base_peak
+                    for i in top_part:
+                        scores[i] += amount * (local[i] / peak) ** 3
+            self.memory_scores(scores, q, max(scores, default=0))
+        best = heapq.nlargest(min(k, self.n), range(self.n), key=scores.__getitem__)
+        return [self.ids[i] for i in best]
+
+
+def main():
+    index = None
+    for line in sys.stdin.buffer:
+        msg = json.loads(line)
+        kind = msg["type"]
+        if kind == "memory":
+            index = None
+            index = Index(msg["docs"], msg.get("set", ""))
+            print("{}", flush=True)
+        elif kind == "query":
+            result = index.search(msg["question"]) if index is not None else []
+            print(json.dumps({"ranking": result}, separators=(",", ":")), flush=True)
+        else:
+            return
+
+
+if __name__ == "__main__":
+    main()

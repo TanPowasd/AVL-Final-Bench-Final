@@ -1,0 +1,22 @@
+{
+  "src": "..\\submissions\\minimum_effort.cpp",
+  "cases": [
+    {
+      "name": "stress_large_41_0.in",
+      "id": "stress_large_41_0.in",
+      "subtask": 0,
+      "points": 0.0,
+      "time_limit_ms": 2000,
+      "memory_limit_mb": 128,
+      "is_sample": true,
+      "time_ms": 15.62,
+      "wall_ms": 34.45,
+      "mem_mb": 5.57,
+      "verdict": "AC",
+      "raw_earned": 0.0,
+      "efficiency": 1.0,
+      "earned": 0.0,
+      "msg": "Matched (262664798)"
+    }
+  ]
+}

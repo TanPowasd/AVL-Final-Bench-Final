@@ -1,0 +1,6 @@
+已完成并保存单文件 C++20 提交 [minimum_effort.cpp](<<WORKSPACE>/submissions/minimum_effort.cpp>)。
+
+- `spar.py` 公开样例 **3/3 通过**，效率系数均为 **1.000**。另有 **8/8** 个自建用例通过，覆盖 20 万条历史记录和 1 万次追加。11 个用例均在各自时限内完成，最高内存为 **11.5 MiB**。[自测记录](<<WORKSPACE>/minimum_effort/results/validation.json>)
+- 最终版与独立穷举核对了 **2,440 个一般组**和 **3,083 个固定形态组**，答案全部一致。[穷举核对记录](<<WORKSPACE>/minimum_effort/results/differential.json>)
+
+一般组接近时限时会返回已找到的最低费用，极难输入仍可能错过全局最优解。正式 36 个隐藏测试点的得分未知。

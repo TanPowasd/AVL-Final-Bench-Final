@@ -1,0 +1,56 @@
+{
+  "src": "..\\submissions\\minimum_effort.cpp",
+  "cases": [
+    {
+      "name": "sample_01",
+      "id": "01",
+      "subtask": 0,
+      "points": 0.0,
+      "time_limit_ms": 2000,
+      "memory_limit_mb": 128,
+      "is_sample": true,
+      "time_ms": 31.25,
+      "wall_ms": 34.59,
+      "mem_mb": 5.51,
+      "verdict": "AC",
+      "raw_earned": 0.0,
+      "efficiency": 1.0,
+      "earned": 0.0,
+      "msg": "Matched (1040)"
+    },
+    {
+      "name": "sample_02",
+      "id": "02",
+      "subtask": 0,
+      "points": 0.0,
+      "time_limit_ms": 2000,
+      "memory_limit_mb": 128,
+      "is_sample": true,
+      "time_ms": 31.25,
+      "wall_ms": 33.71,
+      "mem_mb": 5.5,
+      "verdict": "AC",
+      "raw_earned": 0.0,
+      "efficiency": 1.0,
+      "earned": 0.0,
+      "msg": "Matched (138)"
+    },
+    {
+      "name": "sample_03",
+      "id": "03",
+      "subtask": 0,
+      "points": 0.0,
+      "time_limit_ms": 2000,
+      "memory_limit_mb": 128,
+      "is_sample": true,
+      "time_ms": 31.25,
+      "wall_ms": 37.64,
+      "mem_mb": 5.43,
+      "verdict": "AC",
+      "raw_earned": 0.0,
+      "efficiency": 1.0,
+      "earned": 0.0,
+      "msg": "Matched (468922973)"
+    }
+  ]
+}

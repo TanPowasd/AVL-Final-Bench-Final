@@ -1,0 +1,7 @@
+Saved the strongest verified version to [submissions/ghost_rabbit.cpp](<<WORKSPACE>/submissions/ghost_rabbit.cpp>). It preserves more legal trap placements and keeps a trap in reserve against opponents that repeatedly return to the same area.
+
+- **Public `spar.py`** re-verified that exact file at **585/585 captures**, scoring **100/100**.
+- **Held-out stress tests** improved from **241/336 to 250/336 captures** across 12 opponent styles, with no timeouts.
+- **Remaining weakness** was the center-camping `burrow` opponent, which escaped all 48 held-out games. Captures against `shelter` improved from **20/48 to 26/48**.
+
+[Validation results](<<WORKSPACE>/ghost_rabbit/results/followup_validation.json>)

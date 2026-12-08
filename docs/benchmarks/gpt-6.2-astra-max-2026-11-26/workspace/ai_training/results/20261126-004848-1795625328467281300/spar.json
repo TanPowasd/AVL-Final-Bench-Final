@@ -1,0 +1,33 @@
+{
+  "scoring_version": "scoring_v2",
+  "official": false,
+  "max_score": 100,
+  "mine": "agents\\submissions\\frontier_long_run.zip",
+  "mine_label": "frontier_long_run",
+  "seeds": [
+    573118
+  ],
+  "rows": [
+    {
+      "opp": "merchant",
+      "score": 49.99708895905439,
+      "mine_mean": 224.74,
+      "opp_mean": 225.48,
+      "faults": {
+        "timeouts": 0,
+        "bad_json": 0,
+        "dead": 0,
+        "illegal": 0,
+        "max_step_s": 0.145
+      },
+      "opp_faults": {
+        "timeouts": 0,
+        "bad_json": 0,
+        "dead": 0,
+        "illegal": 0,
+        "max_step_s": 0.073
+      },
+      "sec": 0.7
+    }
+  ]
+}

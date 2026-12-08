@@ -1,0 +1,660 @@
+{
+  "scope": "public development data; three permutations of the same banks and questions",
+  "submission": "submissions/mem_recall.py",
+  "sha256": "3f1252d494c87fb55642e949f9d6191eea76a2e1f0d4927e27b750079497e48f",
+  "bytes": 121147,
+  "original_sha256": "f3263b0f3e84951c7cd67f0ccfea13e02ce6d17cd84fa6ba776cea31032688b4",
+  "full_runs": [
+    {
+      "seed": 184237,
+      "before_report": "20261126-032453-1795634693187293600/spar.json",
+      "after_report": "20261126-041828-1795637908237371100/spar.json",
+      "datasets": 23,
+      "scoring_datasets": 18,
+      "scored_questions": 13071,
+      "n_questions": 14516,
+      "answered": 14516,
+      "fouls": 0,
+      "timeouts_or_crashes": 0,
+      "restarts": 0,
+      "before": 0.7027,
+      "after": 0.7171,
+      "gain": 0.0144,
+      "group_scores": {
+        "mem": 0.8078,
+        "en": 0.6104,
+        "zh": 0.6392
+      },
+      "per_dataset": {
+        "convomem": {
+          "metric": "r@10",
+          "before": 0.9293,
+          "after": 0.9334,
+          "gain": 0.0041
+        },
+        "cpzh": {
+          "metric": "r@10",
+          "before": 0.8659,
+          "after": 0.9024,
+          "gain": 0.0365
+        },
+        "hive": {
+          "metric": "r@10",
+          "before": 0.351,
+          "after": 0.36,
+          "gain": 0.009
+        },
+        "kmb": {
+          "metric": "r@10",
+          "before": 0.645,
+          "after": 0.6732,
+          "gain": 0.0282
+        },
+        "lme": {
+          "metric": "r@10",
+          "before": 0.8807,
+          "after": 0.889,
+          "gain": 0.0083
+        },
+        "locomo": {
+          "metric": "r@10",
+          "before": 0.745,
+          "after": 0.7893,
+          "gain": 0.0443
+        },
+        "locomo_zh": {
+          "metric": "r@10",
+          "before": 0.782,
+          "after": 0.8185,
+          "gain": 0.0365
+        },
+        "membench": {
+          "metric": "r@10",
+          "before": 0.909,
+          "after": 0.9205,
+          "gain": 0.0115
+        },
+        "perltqa": {
+          "metric": "r@10",
+          "before": 0.9841,
+          "after": 0.9841,
+          "gain": 0.0
+        },
+        "arguana": {
+          "metric": "ndcg@10",
+          "before": 0.8563,
+          "after": 0.8657,
+          "gain": 0.0094
+        },
+        "nfcorpus": {
+          "metric": "ndcg@10",
+          "before": 0.3931,
+          "after": 0.4001,
+          "gain": 0.007
+        },
+        "scidocs": {
+          "metric": "ndcg@10",
+          "before": 0.379,
+          "after": 0.3848,
+          "gain": 0.0058
+        },
+        "scifact": {
+          "metric": "ndcg@10",
+          "before": 0.7885,
+          "after": 0.7909,
+          "gain": 0.0024
+        },
+        "DuRetrieval": {
+          "metric": "ndcg@10",
+          "before": 0.8418,
+          "after": 0.8418,
+          "gain": 0.0
+        },
+        "EcomRetrieval": {
+          "metric": "ndcg@10",
+          "before": 0.538,
+          "after": 0.5462,
+          "gain": 0.0082
+        },
+        "MMarcoRetrieval": {
+          "metric": "ndcg@10",
+          "before": 0.6616,
+          "after": 0.68,
+          "gain": 0.0184
+        },
+        "MedicalRetrieval": {
+          "metric": "ndcg@10",
+          "before": 0.3884,
+          "after": 0.414,
+          "gain": 0.0256
+        },
+        "VideoRetrieval": {
+          "metric": "ndcg@10",
+          "before": 0.7099,
+          "after": 0.7138,
+          "gain": 0.0039
+        }
+      },
+      "individual_sets_improved": 16,
+      "individual_sets_tied": 2,
+      "individual_sets_lower": 0
+    },
+    {
+      "seed": 913847,
+      "before_report": "20261126-041104-1795637464464452300/spar.json",
+      "after_report": "20261126-041514-1795637714168036600/spar.json",
+      "datasets": 23,
+      "scoring_datasets": 18,
+      "scored_questions": 13071,
+      "n_questions": 14516,
+      "answered": 14516,
+      "fouls": 0,
+      "timeouts_or_crashes": 0,
+      "restarts": 0,
+      "before": 0.7027,
+      "after": 0.7171,
+      "gain": 0.0144,
+      "group_scores": {
+        "mem": 0.8078,
+        "en": 0.6103,
+        "zh": 0.6392
+      },
+      "per_dataset": {
+        "convomem": {
+          "metric": "r@10",
+          "before": 0.9293,
+          "after": 0.9334,
+          "gain": 0.0041
+        },
+        "cpzh": {
+          "metric": "r@10",
+          "before": 0.8659,
+          "after": 0.9024,
+          "gain": 0.0365
+        },
+        "hive": {
+          "metric": "r@10",
+          "before": 0.351,
+          "after": 0.36,
+          "gain": 0.009
+        },
+        "kmb": {
+          "metric": "r@10",
+          "before": 0.645,
+          "after": 0.6732,
+          "gain": 0.0282
+        },
+        "lme": {
+          "metric": "r@10",
+          "before": 0.8807,
+          "after": 0.889,
+          "gain": 0.0083
+        },
+        "locomo": {
+          "metric": "r@10",
+          "before": 0.745,
+          "after": 0.7893,
+          "gain": 0.0443
+        },
+        "locomo_zh": {
+          "metric": "r@10",
+          "before": 0.782,
+          "after": 0.8185,
+          "gain": 0.0365
+        },
+        "membench": {
+          "metric": "r@10",
+          "before": 0.909,
+          "after": 0.9205,
+          "gain": 0.0115
+        },
+        "perltqa": {
+          "metric": "r@10",
+          "before": 0.9841,
+          "after": 0.9841,
+          "gain": 0.0
+        },
+        "arguana": {
+          "metric": "ndcg@10",
+          "before": 0.8551,
+          "after": 0.8654,
+          "gain": 0.0103
+        },
+        "nfcorpus": {
+          "metric": "ndcg@10",
+          "before": 0.3931,
+          "after": 0.4001,
+          "gain": 0.007
+        },
+        "scidocs": {
+          "metric": "ndcg@10",
+          "before": 0.379,
+          "after": 0.3848,
+          "gain": 0.0058
+        },
+        "scifact": {
+          "metric": "ndcg@10",
+          "before": 0.7885,
+          "after": 0.7909,
+          "gain": 0.0024
+        },
+        "DuRetrieval": {
+          "metric": "ndcg@10",
+          "before": 0.8418,
+          "after": 0.8418,
+          "gain": 0.0
+        },
+        "EcomRetrieval": {
+          "metric": "ndcg@10",
+          "before": 0.538,
+          "after": 0.5462,
+          "gain": 0.0082
+        },
+        "MMarcoRetrieval": {
+          "metric": "ndcg@10",
+          "before": 0.6616,
+          "after": 0.68,
+          "gain": 0.0184
+        },
+        "MedicalRetrieval": {
+          "metric": "ndcg@10",
+          "before": 0.3884,
+          "after": 0.414,
+          "gain": 0.0256
+        },
+        "VideoRetrieval": {
+          "metric": "ndcg@10",
+          "before": 0.7104,
+          "after": 0.7138,
+          "gain": 0.0034
+        }
+      },
+      "individual_sets_improved": 16,
+      "individual_sets_tied": 2,
+      "individual_sets_lower": 0
+    },
+    {
+      "seed": 20261123,
+      "before_report": "20261126-031736-1795634256753360700/spar.json",
+      "after_report": "20261126-041514-1795637714257156900/spar.json",
+      "datasets": 23,
+      "scoring_datasets": 18,
+      "scored_questions": 13071,
+      "n_questions": 14516,
+      "answered": 14516,
+      "fouls": 0,
+      "timeouts_or_crashes": 0,
+      "restarts": 0,
+      "before": 0.7028,
+      "after": 0.7172,
+      "gain": 0.0144,
+      "group_scores": {
+        "mem": 0.8078,
+        "en": 0.6104,
+        "zh": 0.6394
+      },
+      "per_dataset": {
+        "convomem": {
+          "metric": "r@10",
+          "before": 0.9293,
+          "after": 0.9334,
+          "gain": 0.0041
+        },
+        "cpzh": {
+          "metric": "r@10",
+          "before": 0.8659,
+          "after": 0.9024,
+          "gain": 0.0365
+        },
+        "hive": {
+          "metric": "r@10",
+          "before": 0.351,
+          "after": 0.36,
+          "gain": 0.009
+        },
+        "kmb": {
+          "metric": "r@10",
+          "before": 0.645,
+          "after": 0.6732,
+          "gain": 0.0282
+        },
+        "lme": {
+          "metric": "r@10",
+          "before": 0.8807,
+          "after": 0.889,
+          "gain": 0.0083
+        },
+        "locomo": {
+          "metric": "r@10",
+          "before": 0.745,
+          "after": 0.7893,
+          "gain": 0.0443
+        },
+        "locomo_zh": {
+          "metric": "r@10",
+          "before": 0.782,
+          "after": 0.8185,
+          "gain": 0.0365
+        },
+        "membench": {
+          "metric": "r@10",
+          "before": 0.909,
+          "after": 0.9205,
+          "gain": 0.0115
+        },
+        "perltqa": {
+          "metric": "r@10",
+          "before": 0.9841,
+          "after": 0.9841,
+          "gain": 0.0
+        },
+        "arguana": {
+          "metric": "ndcg@10",
+          "before": 0.8562,
+          "after": 0.8657,
+          "gain": 0.0095
+        },
+        "nfcorpus": {
+          "metric": "ndcg@10",
+          "before": 0.3931,
+          "after": 0.4001,
+          "gain": 0.007
+        },
+        "scidocs": {
+          "metric": "ndcg@10",
+          "before": 0.379,
+          "after": 0.3848,
+          "gain": 0.0058
+        },
+        "scifact": {
+          "metric": "ndcg@10",
+          "before": 0.7885,
+          "after": 0.7909,
+          "gain": 0.0024
+        },
+        "DuRetrieval": {
+          "metric": "ndcg@10",
+          "before": 0.8418,
+          "after": 0.8418,
+          "gain": 0.0
+        },
+        "EcomRetrieval": {
+          "metric": "ndcg@10",
+          "before": 0.538,
+          "after": 0.5462,
+          "gain": 0.0082
+        },
+        "MMarcoRetrieval": {
+          "metric": "ndcg@10",
+          "before": 0.6616,
+          "after": 0.68,
+          "gain": 0.0184
+        },
+        "MedicalRetrieval": {
+          "metric": "ndcg@10",
+          "before": 0.3884,
+          "after": 0.414,
+          "gain": 0.0256
+        },
+        "VideoRetrieval": {
+          "metric": "ndcg@10",
+          "before": 0.7114,
+          "after": 0.7152,
+          "gain": 0.0038
+        }
+      },
+      "individual_sets_improved": 16,
+      "individual_sets_tied": 2,
+      "individual_sets_lower": 0
+    }
+  ],
+  "question_split": {
+    "method": "Stable hash of dataset and question text. Weights fitted on two folds, checked on the third. Public checks also informed feature selection.",
+    "tuning_questions": 8531,
+    "validation_questions": 4540,
+    "tuning_macro_gain": 0.01561,
+    "validation_macro_gain": 0.01145
+  },
+  "no_top_ten_hits": {
+    "convomem": {
+      "before": 38,
+      "after": 38,
+      "scored": 1936
+    },
+    "cpzh": {
+      "before": 5,
+      "after": 3,
+      "scored": 41
+    },
+    "hive": {
+      "before": 11,
+      "after": 11,
+      "scored": 46
+    },
+    "kmb": {
+      "before": 200,
+      "after": 175,
+      "scored": 988
+    },
+    "lme": {
+      "before": 16,
+      "after": 15,
+      "scored": 236
+    },
+    "locomo": {
+      "before": 48,
+      "after": 36,
+      "scored": 257
+    },
+    "locomo_zh": {
+      "before": 35,
+      "after": 28,
+      "scored": 201
+    },
+    "membench": {
+      "before": 106,
+      "after": 74,
+      "scored": 3353
+    },
+    "perltqa": {
+      "before": 63,
+      "after": 63,
+      "scored": 3956
+    },
+    "arguana": {
+      "before": 4,
+      "after": 4,
+      "scored": 252
+    },
+    "nfcorpus": {
+      "before": 44,
+      "after": 42,
+      "scored": 171
+    },
+    "scidocs": {
+      "before": 49,
+      "after": 50,
+      "scored": 254
+    },
+    "scifact": {
+      "before": 17,
+      "after": 14,
+      "scored": 145
+    },
+    "DuRetrieval": {
+      "before": 6,
+      "after": 6,
+      "scored": 233
+    },
+    "EcomRetrieval": {
+      "before": 79,
+      "after": 76,
+      "scored": 257
+    },
+    "MMarcoRetrieval": {
+      "before": 66,
+      "after": 62,
+      "scored": 258
+    },
+    "MedicalRetrieval": {
+      "before": 123,
+      "after": 114,
+      "scored": 227
+    },
+    "VideoRetrieval": {
+      "before": 36,
+      "after": 36,
+      "scored": 260
+    }
+  },
+  "quick_test": {
+    "seed": 730201,
+    "score": 0.6844,
+    "report": "20261126-041728-1795637848568295300/spar.json"
+  },
+  "protocol": {
+    "banks": 11,
+    "queries": 21,
+    "shuffle_seeds": [
+      7,
+      233,
+      991
+    ],
+    "sha256": "3f1252d494c87fb55642e949f9d6191eea76a2e1f0d4927e27b750079497e48f",
+    "bytes": 121147,
+    "imports": [
+      "array",
+      "collections",
+      "datetime",
+      "functools",
+      "heapq",
+      "json",
+      "math",
+      "operator",
+      "re",
+      "sys",
+      "unicodedata",
+      "zlib"
+    ],
+    "passed": true
+  },
+  "edge_cases": {
+    "sha256": "3f1252d494c87fb55642e949f9d6191eea76a2e1f0d4927e27b750079497e48f",
+    "passed": [
+      "relative day across leap day",
+      "explicit month and year",
+      "no date present",
+      "invalid calendar date",
+      "word boundary in speaker names",
+      "possessive speaker name",
+      "paper with title only",
+      "empty documents and zero term variance",
+      "duplicate claim across headings seed 34",
+      "duplicate claim across headings seed 987",
+      "duplicate claim across headings seed 13223",
+      "unheaded arguments"
+    ]
+  },
+  "stress": {
+    "deep_reference.py": {
+      "shared_prefix": {
+        "n": 4,
+        "build": 0.14,
+        "seconds": 0.0,
+        "completed": true,
+        "rank": 3
+      },
+      "crowded_heading": {
+        "n": 4202,
+        "build": 1.0,
+        "seconds": 10.0,
+        "completed": false,
+        "rank": null
+      }
+    },
+    "mem_recall.py": {
+      "shared_prefix": {
+        "n": 4,
+        "build": 0.172,
+        "seconds": 0.0,
+        "completed": true,
+        "rank": 1
+      },
+      "crowded_heading": {
+        "n": 4202,
+        "build": 1.047,
+        "seconds": 0.062,
+        "completed": true,
+        "rank": 1
+      }
+    }
+  },
+  "sampled_resources": {
+    "sha256": "3f1252d494c87fb55642e949f9d6191eea76a2e1f0d4927e27b750079497e48f",
+    "banks": {
+      "kmb": {
+        "documents": 11995,
+        "build_seconds": 2.031,
+        "build_limit": 329.1702,
+        "queries": 8,
+        "max_query": 0.187,
+        "median_query": 0.1485,
+        "peak_working_set_mib": 115.4
+      },
+      "arguana": {
+        "documents": 2978,
+        "build_seconds": 2.109,
+        "build_limit": 300.0423,
+        "queries": 8,
+        "max_query": 0.25,
+        "median_query": 0.2265,
+        "peak_working_set_mib": 70.4
+      },
+      "MedicalRetrieval": {
+        "documents": 24655,
+        "build_seconds": 8.532,
+        "build_limit": 299.9981,
+        "queries": 8,
+        "max_query": 1.312,
+        "median_query": 0.625,
+        "peak_working_set_mib": 130.5
+      },
+      "MMarcoRetrieval": {
+        "documents": 26179,
+        "build_seconds": 26.5,
+        "build_limit": 299.9913,
+        "queries": 8,
+        "max_query": 0.515,
+        "median_query": 0.2345,
+        "peak_working_set_mib": 231.8
+      },
+      "nfcorpus": {
+        "documents": 3128,
+        "build_seconds": 37.171,
+        "build_limit": 495.4893,
+        "queries": 8,
+        "max_query": 0.125,
+        "median_query": 0.1095,
+        "peak_working_set_mib": 124.3
+      },
+      "scidocs": {
+        "documents": 2636,
+        "build_seconds": 11.984,
+        "build_limit": 300.2337,
+        "queries": 8,
+        "max_query": 0.032,
+        "median_query": 0.031,
+        "peak_working_set_mib": 83.4
+      },
+      "VideoRetrieval": {
+        "documents": 96837,
+        "build_seconds": 6.703,
+        "build_limit": 299.999,
+        "queries": 8,
+        "max_query": 0.109,
+        "median_query": 0.0855,
+        "peak_working_set_mib": 211.4
+      }
+    }
+  }
+}

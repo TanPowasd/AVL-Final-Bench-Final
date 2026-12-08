@@ -1,0 +1,45 @@
+# Python / C++ build & cache artifacts
+__pycache__/
+*.pyc
+*.pyo
+*.exe
+*.o
+*.obj
+*.dll
+!**/kaggriculture/engine/champion/**/*.dll
+*.so
+*.log
+!docs/benchmarks/**/*.log
+**/_native_cache/
+
+# Release archives & big binary datasets (hosted in GitHub Releases)
+/Final.zip
+/contestant.zip
+organizer/fmm_q/data/official/*.bin
+organizer/mem_recall/hidden/*
+!organizer/mem_recall/hidden/.gitkeep
+!organizer/fmm_q/data/official/manifest.json
+
+# Runtime workspace & evaluation outputs
+players/
+.release_tmp/
+contestant/submissions/*
+contestant/logs/*
+contestant/.scratch/*
+contestant/*/results/*
+contestant/*/replays/*
+!contestant/*/replays/replay_demo.json
+contestant/*/logs/*
+contestant/*/agents/submissions/*
+!contestant/*/agents/submissions/README.md
+organizer/results/*
+organizer/*/results/*
+!organizer/*/results/baseline.json
+!organizer/*/results/baseline.txt
+organizer/*/agents/submissions/*
+!organizer/*/agents/submissions/README.md
+organizer/*/replays/*
+!organizer/*/replays/replay_*.json
+organizer/*/logs/*
+organizer/rift_era/designs/prototype/results/
+!**/.gitkeep

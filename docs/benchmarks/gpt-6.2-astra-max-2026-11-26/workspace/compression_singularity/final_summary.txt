@@ -1,0 +1,6 @@
+最终提交已保存为 [compression_singularity.cpp](<<WORKSPACE>/submissions/compression_singularity.cpp>)。
+
+- 官方 `spar.py` 逐位验证 **9/9 通过**。8 个公开标本均分 **66.42/100**，计入语法示例后为 **61.07/100**。起始程序在同一套测试上为 5.49/100。[自测记录](<<WORKSPACE>/compression_singularity/results/20261126-054651-940700/spar.json>)
+- 5 个种子、11 类输入，覆盖 10 万位和 100 万位，**110/110 通过**。另有 **107/107** 个边界用例通过。[多种子结果](<<WORKSPACE>/compression_singularity/results/verified_seeds.json>) · [边界测试结果](<<WORKSPACE>/compression_singularity/results/edge_checks.json>)
+
+这 226 个用例中，求解器单例最长用时 **0.87 秒**，峰值内存 **16.91 MiB**。变长替换序列仍是压缩效果较弱的一类，正式盲测分数待评。

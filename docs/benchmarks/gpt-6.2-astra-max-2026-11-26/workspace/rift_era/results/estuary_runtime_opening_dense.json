@@ -1,0 +1,17 @@
+{
+  "release_sha256": "d0cc8492d0e2e5d5976b4457ca5c6f26b6de7c1d12dc9e22c04b98f9a6bb6759",
+  "kind": "Windows worker resource stress, synthetic entity counts, genuine init and SDK transport",
+  "facilities": 512,
+  "lines": 1024,
+  "mines": 128,
+  "windows": 4,
+  "wire_bytes_per_frame": 20987139,
+  "raw_json_bytes": 15728636,
+  "peak_working_set_bytes": 199815168,
+  "peak_committed_private_bytes": 192901120,
+  "memory_limit_bytes": 1073741824,
+  "max_window_think_ms": 313.0,
+  "mean_window_think_ms": 301.0,
+  "startup_think_ms": 31.0,
+  "max_orders": 119
+}

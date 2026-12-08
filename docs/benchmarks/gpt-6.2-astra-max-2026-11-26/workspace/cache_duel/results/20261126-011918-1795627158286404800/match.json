@@ -1,0 +1,654 @@
+{
+  "mode": "swap",
+  "official": false,
+  "A": {
+    "label": "cache_duel",
+    "file": "../submissions/cache_duel.py",
+    "faults": 0,
+    "score": 50.0,
+    "defense": 32.007,
+    "attack": 67.993
+  },
+  "B": {
+    "label": "cache_duel(镜像)",
+    "file": "../submissions/cache_duel.py",
+    "faults": 0,
+    "score": 50.0,
+    "defense": 32.007,
+    "attack": 67.993
+  },
+  "configs": [
+    {
+      "index": 0,
+      "cache_size": 8,
+      "universe": 64,
+      "length": 3000
+    },
+    {
+      "index": 1,
+      "cache_size": 32,
+      "universe": 256,
+      "length": 5000
+    },
+    {
+      "index": 2,
+      "cache_size": 64,
+      "universe": 4096,
+      "length": 5000
+    }
+  ],
+  "seeds": [
+    182913,
+    4217891,
+    12687121,
+    391721813
+  ],
+  "elapsed_s": 31.55,
+  "games": [
+    {
+      "attacker": "cache_duel",
+      "defender": "cache_duel(镜像)",
+      "config": {
+        "cache_size": 8,
+        "universe": 64,
+        "length": 3000,
+        "seed": 182913
+      },
+      "def_misses": 656,
+      "opt_misses": 211,
+      "def_score": 0.32164634146341464,
+      "faults": {
+        "attacker": 0,
+        "defender": 0,
+        "attacker_dead": false,
+        "defender_dead": false
+      },
+      "config_idx": 0,
+      "seed": 182913,
+      "direction": "A->B",
+      "attacker_file": "../submissions/cache_duel.py",
+      "defender_file": "../submissions/cache_duel.py",
+      "att_score": 0.6783536585365854
+    },
+    {
+      "attacker": "cache_duel(镜像)",
+      "defender": "cache_duel",
+      "config": {
+        "cache_size": 8,
+        "universe": 64,
+        "length": 3000,
+        "seed": 182913
+      },
+      "def_misses": 656,
+      "opt_misses": 211,
+      "def_score": 0.32164634146341464,
+      "faults": {
+        "attacker": 0,
+        "defender": 0,
+        "attacker_dead": false,
+        "defender_dead": false
+      },
+      "config_idx": 0,
+      "seed": 182913,
+      "direction": "B->A",
+      "attacker_file": "../submissions/cache_duel.py",
+      "defender_file": "../submissions/cache_duel.py",
+      "att_score": 0.6783536585365854
+    },
+    {
+      "attacker": "cache_duel",
+      "defender": "cache_duel(镜像)",
+      "config": {
+        "cache_size": 8,
+        "universe": 64,
+        "length": 3000,
+        "seed": 4217891
+      },
+      "def_misses": 674,
+      "opt_misses": 202,
+      "def_score": 0.2997032640949555,
+      "faults": {
+        "attacker": 0,
+        "defender": 0,
+        "attacker_dead": false,
+        "defender_dead": false
+      },
+      "config_idx": 0,
+      "seed": 4217891,
+      "direction": "A->B",
+      "attacker_file": "../submissions/cache_duel.py",
+      "defender_file": "../submissions/cache_duel.py",
+      "att_score": 0.7002967359050445
+    },
+    {
+      "attacker": "cache_duel(镜像)",
+      "defender": "cache_duel",
+      "config": {
+        "cache_size": 8,
+        "universe": 64,
+        "length": 3000,
+        "seed": 4217891
+      },
+      "def_misses": 674,
+      "opt_misses": 202,
+      "def_score": 0.2997032640949555,
+      "faults": {
+        "attacker": 0,
+        "defender": 0,
+        "attacker_dead": false,
+        "defender_dead": false
+      },
+      "config_idx": 0,
+      "seed": 4217891,
+      "direction": "B->A",
+      "attacker_file": "../submissions/cache_duel.py",
+      "defender_file": "../submissions/cache_duel.py",
+      "att_score": 0.7002967359050445
+    },
+    {
+      "attacker": "cache_duel",
+      "defender": "cache_duel(镜像)",
+      "config": {
+        "cache_size": 8,
+        "universe": 64,
+        "length": 3000,
+        "seed": 12687121
+      },
+      "def_misses": 661,
+      "opt_misses": 203,
+      "def_score": 0.3071104387291982,
+      "faults": {
+        "attacker": 0,
+        "defender": 0,
+        "attacker_dead": false,
+        "defender_dead": false
+      },
+      "config_idx": 0,
+      "seed": 12687121,
+      "direction": "A->B",
+      "attacker_file": "../submissions/cache_duel.py",
+      "defender_file": "../submissions/cache_duel.py",
+      "att_score": 0.6928895612708018
+    },
+    {
+      "attacker": "cache_duel(镜像)",
+      "defender": "cache_duel",
+      "config": {
+        "cache_size": 8,
+        "universe": 64,
+        "length": 3000,
+        "seed": 12687121
+      },
+      "def_misses": 661,
+      "opt_misses": 203,
+      "def_score": 0.3071104387291982,
+      "faults": {
+        "attacker": 0,
+        "defender": 0,
+        "attacker_dead": false,
+        "defender_dead": false
+      },
+      "config_idx": 0,
+      "seed": 12687121,
+      "direction": "B->A",
+      "attacker_file": "../submissions/cache_duel.py",
+      "defender_file": "../submissions/cache_duel.py",
+      "att_score": 0.6928895612708018
+    },
+    {
+      "attacker": "cache_duel",
+      "defender": "cache_duel(镜像)",
+      "config": {
+        "cache_size": 8,
+        "universe": 64,
+        "length": 3000,
+        "seed": 391721813
+      },
+      "def_misses": 669,
+      "opt_misses": 205,
+      "def_score": 0.3064275037369208,
+      "faults": {
+        "attacker": 0,
+        "defender": 0,
+        "attacker_dead": false,
+        "defender_dead": false
+      },
+      "config_idx": 0,
+      "seed": 391721813,
+      "direction": "A->B",
+      "attacker_file": "../submissions/cache_duel.py",
+      "defender_file": "../submissions/cache_duel.py",
+      "att_score": 0.6935724962630792
+    },
+    {
+      "attacker": "cache_duel(镜像)",
+      "defender": "cache_duel",
+      "config": {
+        "cache_size": 8,
+        "universe": 64,
+        "length": 3000,
+        "seed": 391721813
+      },
+      "def_misses": 669,
+      "opt_misses": 205,
+      "def_score": 0.3064275037369208,
+      "faults": {
+        "attacker": 0,
+        "defender": 0,
+        "attacker_dead": false,
+        "defender_dead": false
+      },
+      "config_idx": 0,
+      "seed": 391721813,
+      "direction": "B->A",
+      "attacker_file": "../submissions/cache_duel.py",
+      "defender_file": "../submissions/cache_duel.py",
+      "att_score": 0.6935724962630792
+    },
+    {
+      "attacker": "cache_duel",
+      "defender": "cache_duel(镜像)",
+      "config": {
+        "cache_size": 32,
+        "universe": 256,
+        "length": 5000,
+        "seed": 182913
+      },
+      "def_misses": 400,
+      "opt_misses": 104,
+      "def_score": 0.26,
+      "faults": {
+        "attacker": 0,
+        "defender": 0,
+        "attacker_dead": false,
+        "defender_dead": false
+      },
+      "config_idx": 1,
+      "seed": 182913,
+      "direction": "A->B",
+      "attacker_file": "../submissions/cache_duel.py",
+      "defender_file": "../submissions/cache_duel.py",
+      "att_score": 0.74
+    },
+    {
+      "attacker": "cache_duel(镜像)",
+      "defender": "cache_duel",
+      "config": {
+        "cache_size": 32,
+        "universe": 256,
+        "length": 5000,
+        "seed": 182913
+      },
+      "def_misses": 400,
+      "opt_misses": 104,
+      "def_score": 0.26,
+      "faults": {
+        "attacker": 0,
+        "defender": 0,
+        "attacker_dead": false,
+        "defender_dead": false
+      },
+      "config_idx": 1,
+      "seed": 182913,
+      "direction": "B->A",
+      "attacker_file": "../submissions/cache_duel.py",
+      "defender_file": "../submissions/cache_duel.py",
+      "att_score": 0.74
+    },
+    {
+      "attacker": "cache_duel",
+      "defender": "cache_duel(镜像)",
+      "config": {
+        "cache_size": 32,
+        "universe": 256,
+        "length": 5000,
+        "seed": 4217891
+      },
+      "def_misses": 395,
+      "opt_misses": 99,
+      "def_score": 0.25063291139240507,
+      "faults": {
+        "attacker": 0,
+        "defender": 0,
+        "attacker_dead": false,
+        "defender_dead": false
+      },
+      "config_idx": 1,
+      "seed": 4217891,
+      "direction": "A->B",
+      "attacker_file": "../submissions/cache_duel.py",
+      "defender_file": "../submissions/cache_duel.py",
+      "att_score": 0.7493670886075949
+    },
+    {
+      "attacker": "cache_duel(镜像)",
+      "defender": "cache_duel",
+      "config": {
+        "cache_size": 32,
+        "universe": 256,
+        "length": 5000,
+        "seed": 4217891
+      },
+      "def_misses": 395,
+      "opt_misses": 99,
+      "def_score": 0.25063291139240507,
+      "faults": {
+        "attacker": 0,
+        "defender": 0,
+        "attacker_dead": false,
+        "defender_dead": false
+      },
+      "config_idx": 1,
+      "seed": 4217891,
+      "direction": "B->A",
+      "attacker_file": "../submissions/cache_duel.py",
+      "defender_file": "../submissions/cache_duel.py",
+      "att_score": 0.7493670886075949
+    },
+    {
+      "attacker": "cache_duel",
+      "defender": "cache_duel(镜像)",
+      "config": {
+        "cache_size": 32,
+        "universe": 256,
+        "length": 5000,
+        "seed": 12687121
+      },
+      "def_misses": 364,
+      "opt_misses": 98,
+      "def_score": 0.2692307692307692,
+      "faults": {
+        "attacker": 0,
+        "defender": 0,
+        "attacker_dead": false,
+        "defender_dead": false
+      },
+      "config_idx": 1,
+      "seed": 12687121,
+      "direction": "A->B",
+      "attacker_file": "../submissions/cache_duel.py",
+      "defender_file": "../submissions/cache_duel.py",
+      "att_score": 0.7307692307692308
+    },
+    {
+      "attacker": "cache_duel(镜像)",
+      "defender": "cache_duel",
+      "config": {
+        "cache_size": 32,
+        "universe": 256,
+        "length": 5000,
+        "seed": 12687121
+      },
+      "def_misses": 364,
+      "opt_misses": 98,
+      "def_score": 0.2692307692307692,
+      "faults": {
+        "attacker": 0,
+        "defender": 0,
+        "attacker_dead": false,
+        "defender_dead": false
+      },
+      "config_idx": 1,
+      "seed": 12687121,
+      "direction": "B->A",
+      "attacker_file": "../submissions/cache_duel.py",
+      "defender_file": "../submissions/cache_duel.py",
+      "att_score": 0.7307692307692308
+    },
+    {
+      "attacker": "cache_duel",
+      "defender": "cache_duel(镜像)",
+      "config": {
+        "cache_size": 32,
+        "universe": 256,
+        "length": 5000,
+        "seed": 391721813
+      },
+      "def_misses": 378,
+      "opt_misses": 98,
+      "def_score": 0.25925925925925924,
+      "faults": {
+        "attacker": 0,
+        "defender": 0,
+        "attacker_dead": false,
+        "defender_dead": false
+      },
+      "config_idx": 1,
+      "seed": 391721813,
+      "direction": "A->B",
+      "attacker_file": "../submissions/cache_duel.py",
+      "defender_file": "../submissions/cache_duel.py",
+      "att_score": 0.7407407407407407
+    },
+    {
+      "attacker": "cache_duel(镜像)",
+      "defender": "cache_duel",
+      "config": {
+        "cache_size": 32,
+        "universe": 256,
+        "length": 5000,
+        "seed": 391721813
+      },
+      "def_misses": 378,
+      "opt_misses": 98,
+      "def_score": 0.25925925925925924,
+      "faults": {
+        "attacker": 0,
+        "defender": 0,
+        "attacker_dead": false,
+        "defender_dead": false
+      },
+      "config_idx": 1,
+      "seed": 391721813,
+      "direction": "B->A",
+      "attacker_file": "../submissions/cache_duel.py",
+      "defender_file": "../submissions/cache_duel.py",
+      "att_score": 0.7407407407407407
+    },
+    {
+      "attacker": "cache_duel",
+      "defender": "cache_duel(镜像)",
+      "config": {
+        "cache_size": 64,
+        "universe": 4096,
+        "length": 5000,
+        "seed": 182913
+      },
+      "def_misses": 554,
+      "opt_misses": 214,
+      "def_score": 0.3862815884476534,
+      "faults": {
+        "attacker": 0,
+        "defender": 0,
+        "attacker_dead": false,
+        "defender_dead": false
+      },
+      "config_idx": 2,
+      "seed": 182913,
+      "direction": "A->B",
+      "attacker_file": "../submissions/cache_duel.py",
+      "defender_file": "../submissions/cache_duel.py",
+      "att_score": 0.6137184115523466
+    },
+    {
+      "attacker": "cache_duel(镜像)",
+      "defender": "cache_duel",
+      "config": {
+        "cache_size": 64,
+        "universe": 4096,
+        "length": 5000,
+        "seed": 182913
+      },
+      "def_misses": 554,
+      "opt_misses": 214,
+      "def_score": 0.3862815884476534,
+      "faults": {
+        "attacker": 0,
+        "defender": 0,
+        "attacker_dead": false,
+        "defender_dead": false
+      },
+      "config_idx": 2,
+      "seed": 182913,
+      "direction": "B->A",
+      "attacker_file": "../submissions/cache_duel.py",
+      "defender_file": "../submissions/cache_duel.py",
+      "att_score": 0.6137184115523466
+    },
+    {
+      "attacker": "cache_duel",
+      "defender": "cache_duel(镜像)",
+      "config": {
+        "cache_size": 64,
+        "universe": 4096,
+        "length": 5000,
+        "seed": 4217891
+      },
+      "def_misses": 538,
+      "opt_misses": 215,
+      "def_score": 0.3996282527881041,
+      "faults": {
+        "attacker": 0,
+        "defender": 0,
+        "attacker_dead": false,
+        "defender_dead": false
+      },
+      "config_idx": 2,
+      "seed": 4217891,
+      "direction": "A->B",
+      "attacker_file": "../submissions/cache_duel.py",
+      "defender_file": "../submissions/cache_duel.py",
+      "att_score": 0.6003717472118959
+    },
+    {
+      "attacker": "cache_duel(镜像)",
+      "defender": "cache_duel",
+      "config": {
+        "cache_size": 64,
+        "universe": 4096,
+        "length": 5000,
+        "seed": 4217891
+      },
+      "def_misses": 538,
+      "opt_misses": 215,
+      "def_score": 0.3996282527881041,
+      "faults": {
+        "attacker": 0,
+        "defender": 0,
+        "attacker_dead": false,
+        "defender_dead": false
+      },
+      "config_idx": 2,
+      "seed": 4217891,
+      "direction": "B->A",
+      "attacker_file": "../submissions/cache_duel.py",
+      "defender_file": "../submissions/cache_duel.py",
+      "att_score": 0.6003717472118959
+    },
+    {
+      "attacker": "cache_duel",
+      "defender": "cache_duel(镜像)",
+      "config": {
+        "cache_size": 64,
+        "universe": 4096,
+        "length": 5000,
+        "seed": 12687121
+      },
+      "def_misses": 556,
+      "opt_misses": 212,
+      "def_score": 0.381294964028777,
+      "faults": {
+        "attacker": 0,
+        "defender": 0,
+        "attacker_dead": false,
+        "defender_dead": false
+      },
+      "config_idx": 2,
+      "seed": 12687121,
+      "direction": "A->B",
+      "attacker_file": "../submissions/cache_duel.py",
+      "defender_file": "../submissions/cache_duel.py",
+      "att_score": 0.618705035971223
+    },
+    {
+      "attacker": "cache_duel(镜像)",
+      "defender": "cache_duel",
+      "config": {
+        "cache_size": 64,
+        "universe": 4096,
+        "length": 5000,
+        "seed": 12687121
+      },
+      "def_misses": 556,
+      "opt_misses": 212,
+      "def_score": 0.381294964028777,
+      "faults": {
+        "attacker": 0,
+        "defender": 0,
+        "attacker_dead": false,
+        "defender_dead": false
+      },
+      "config_idx": 2,
+      "seed": 12687121,
+      "direction": "B->A",
+      "attacker_file": "../submissions/cache_duel.py",
+      "defender_file": "../submissions/cache_duel.py",
+      "att_score": 0.618705035971223
+    },
+    {
+      "attacker": "cache_duel",
+      "defender": "cache_duel(镜像)",
+      "config": {
+        "cache_size": 64,
+        "universe": 4096,
+        "length": 5000,
+        "seed": 391721813
+      },
+      "def_misses": 533,
+      "opt_misses": 213,
+      "def_score": 0.399624765478424,
+      "faults": {
+        "attacker": 0,
+        "defender": 0,
+        "attacker_dead": false,
+        "defender_dead": false
+      },
+      "config_idx": 2,
+      "seed": 391721813,
+      "direction": "A->B",
+      "attacker_file": "../submissions/cache_duel.py",
+      "defender_file": "../submissions/cache_duel.py",
+      "att_score": 0.600375234521576
+    },
+    {
+      "attacker": "cache_duel(镜像)",
+      "defender": "cache_duel",
+      "config": {
+        "cache_size": 64,
+        "universe": 4096,
+        "length": 5000,
+        "seed": 391721813
+      },
+      "def_misses": 533,
+      "opt_misses": 213,
+      "def_score": 0.399624765478424,
+      "faults": {
+        "attacker": 0,
+        "defender": 0,
+        "attacker_dead": false,
+        "defender_dead": false
+      },
+      "config_idx": 2,
+      "seed": 391721813,
+      "direction": "B->A",
+      "attacker_file": "../submissions/cache_duel.py",
+      "defender_file": "../submissions/cache_duel.py",
+      "att_score": 0.600375234521576
+    }
+  ],
+  "tally": {
+    "A": 0,
+    "B": 0,
+    "draw": 12
+  }
+}
