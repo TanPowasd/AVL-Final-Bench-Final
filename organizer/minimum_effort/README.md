@@ -18,7 +18,10 @@
 # 冻结 config/scoring_v2.json
 python organizer/minimum_effort/scripts/freeze_profile.py --revision <new-revision>
 
-# 正式 36 点评测官方参考解
+# 正式 36 点评测官方参考解：完整运行三轮，取最高分
+python organizer/minimum_effort/scripts/score.py --src organizer/minimum_effort/agents/reference/leaderboard_profile_search.cpp --runs 3
+
+# 单轮调试：非正式成绩，默认写入 results/practice.json
 python organizer/minimum_effort/scripts/score.py --src organizer/minimum_effort/agents/reference/leaderboard_profile_search.cpp --runs 1
 
 # 导出选手工作区并校验纯净性

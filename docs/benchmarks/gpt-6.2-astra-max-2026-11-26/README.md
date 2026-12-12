@@ -23,13 +23,19 @@ Sanitized contestant workspace, untouched final submissions, and official hidden
 - **8-problem official average (`evaluated_8prob_mean`)**: **`68.84 / 100`** (`550.75 / 8`)
 - **9-problem official total (counting pending `rift_era` as 0)**: **`61.19 / 100`** (`550.75 / 9`)
 
-## Reproducing Official Scoring
+## Inspecting the archive and rescoring under current rules
+
+The scores above are from the frozen nine-problem `AVL-AFB-v1-pre` run. See the [archived score report](official_results/summary.json) for the results and the [run protocol](PROTOCOL.md) for the original setup.
+
+The current Final roster averages six algorithm problems, including `fmm_q`, which has no submission in this archive. Its four arena problems do not count toward the algorithm total. Neither a default run nor `--track all` reproduces the archived 68.84 or 61.19 aggregates.
+
+To rescore the archived submissions under today's algorithm rules, run from the repository root in a clean working copy with the current official data installed:
 
 ```bash
-python organizer/score_all.py docs/benchmarks/gpt-6.2-astra-max-2026-11-26/submissions --name gpt_6_2_astra_max
+python organizer/score_all.py docs/benchmarks/gpt-6.2-astra-max-2026-11-26/submissions --track algorithm --name gpt_6_2_astra_max --out organizer/results/gpt_6_2_astra_max_current.json
 ```
 
-(If `compression_singularity` hits the 60 s `gcc` JIT compile timeout under `--vm-mode auto`, run `python organizer/compression_singularity/scripts/score.py --vm-mode fast`.)
+The missing `fmm_q` submission counts as zero. The separate output path protects the default aggregate report, not the per-problem result files in that working copy.
 
 ## Directory Layout
 
