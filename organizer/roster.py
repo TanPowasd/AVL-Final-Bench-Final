@@ -20,10 +20,29 @@ def load_roster(path: Path = ROSTER_PATH) -> dict[str, Any]:
     if not path.is_file():
         raise FileNotFoundError(f"找不到正式赛题清单：{path}")
     data = json.loads(path.read_text(encoding="utf-8"))
-    if not isinstance(data.get("problems"), list) or not isinstance(data.get("catalog"), dict):
+    if not isinstance(data, dict) or not isinstance(data.get("catalog"), dict):
         raise ValueError(f"赛题清单格式无效：{path}")
     data.setdefault("arena", [])
     data.setdefault("provisional", [])
+
+    def problem_ids(field: str) -> set[str]:
+        names = data.get(field)
+        if not isinstance(names, list):
+            raise ValueError(f"赛题清单 {field} 必须是列表：{path}")
+        seen: set[str] = set()
+        for name in names:
+            if not isinstance(name, str) or not name or name != name.strip():
+                raise ValueError(f"赛题清单 {field} 中的赛题名无效：{name!r}（{path}）")
+            if name in seen:
+                raise ValueError(f"赛题清单 {field} 中的赛题重复：{name}（{path}）")
+            seen.add(name)
+        return seen
+
+    selected = problem_ids("problems")
+    for field in ("arena", "provisional"):
+        unknown = problem_ids(field) - selected
+        if unknown:
+            raise ValueError(f"赛题清单 {field} 包含未入选赛题：{', '.join(sorted(unknown))}（{path}）")
     return data
 
 
