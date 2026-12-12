@@ -20,6 +20,9 @@
 
 ## 常用维护命令
 
+- **恢复原冻结数据**：按[仓库说明](../../README.md)解压 `fmm_q_official_data.zip`，保留原版清单和配置，无需执行下方第 1–5 步。[评分脚本](scripts/score.py)默认按文件内容校验 SHA-256；重新生成时，`manifest.json` 中的 `total_elapsed_s`、`solve_elapsed_s` 和 `oracle_peak_mem_mb` 都可能变化。
+- **生成新版本或迁移评测机**：在独立副本中按需构建数据，再执行第 4–5 步。仅迁移评测机、沿用原数据时可跳过第 1–3 步。请为新配置分配独立的 `--revision`，不要将其成绩与原冻结配置的成绩混报。
+
 ```bash
 # 1. 构建并验证 8 个公开匿名标本（含 §3.4 全量配对机制验收）
 python organizer/fmm_q/scripts/build_samples.py --threads 8
@@ -35,7 +38,7 @@ python organizer/fmm_q/scripts/calibrate_machine.py --mode official --threads 8 
 # （可在公开标本上快速验证校准流水线：--mode samples）
 
 # 5. 冻结 config/scoring_v2.json
-python organizer/fmm_q/scripts/freeze_profile.py --revision 2026-11-25-fmmq-v2.8
+python organizer/fmm_q/scripts/freeze_profile.py --revision local-fmmq-v2.8-01
 
 # 6. 正式 24 场景串行评测
 python organizer/fmm_q/scripts/score.py --src path/to/fmm_q.cpp --name candidate_a
