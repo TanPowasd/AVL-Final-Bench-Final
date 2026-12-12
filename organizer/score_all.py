@@ -627,7 +627,9 @@ def main() -> None:
             if rc == 0:
                 try:
                     metric = extract_problem_metric(prob, model_stem, score_path, practice=practice)
-                except (OSError, ValueError, KeyError, TypeError, AttributeError) as exc:
+                    # 附加指标也必须能写入严格 JSON 汇总，不能先覆盖上次有效的单题成绩。
+                    json.dumps(metric, ensure_ascii=False, allow_nan=False).encode("utf-8")
+                except (OSError, ValueError, OverflowError, KeyError, TypeError, AttributeError) as exc:
                     metric = {"status": "invalid_result", "display": f"成绩字段非法：{exc}"}
                 if "score" in metric:
                     name = "leaderboard.json"
