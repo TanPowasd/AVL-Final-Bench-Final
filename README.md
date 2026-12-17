@@ -65,30 +65,61 @@ AVL-Final-Bench-Final/
 
 ## 三、大数据文件下载与复原（GitHub Releases）
 
-为了保持 Git 仓库轻量、避免超过 GitHub 仓库体积与单文件限制，以下两项大体积正式测试数据未直接放入 Git 历史，已完整上传至本仓库的 **GitHub Releases（`v1.0-final-data`）**：
+为了保持 Git 仓库轻量、避免超过 GitHub 仓库体积与单文件限制，以下两项大体积正式测试数据未直接放入 Git 历史，已完整上传至本仓库的 [**GitHub Releases（`v1.0-final-data`）**](https://github.com/TanPowasd/AVL-Final-Bench-Final/releases/tag/v1.0-final-data)：
 
 | Release 附件 | 大小 | 对应解压目标路径 | 说明 |
 |---|---:|---|---|
-| `fmm_q_official_data.zip` | ~1.23 GiB | `organizer/fmm_q/data/official/` | 24 个正式二进制场景及精确参考解（`slot_01..24.bin` / `.ref.bin`）；亦可不下载而在本地运行 `python organizer/fmm_q/scripts/build_official.py` 复现。 |
+| `fmm_q_official_data.zip` | ~1.27 GiB | `organizer/fmm_q/data/official/` | 24 个正式二进制场景及精确参考解（`slot_01..24.bin` / `.ref.bin`）。请使用此包恢复原冻结版本的测试数据。 |
 | `mem_recall_hidden_data.zip` | ~116 MiB | `organizer/mem_recall/hidden/` | 18 个正式隐藏评测集（9 记忆 + 4 英文检索 + 5 中文检索）与 `SHA256SUMS.json`。 |
 | `SHA256SUMS.txt` | < 1 KiB | — | 上述压缩包的 SHA-256 校验值。 |
 
-### 一键下载并解压（需已安装 GitHub CLI `gh`）
+> **《FMM?》：恢复原版数据不等于本地重建。** [冻结配置](organizer/fmm_q/config/scoring_v2.json)同时记录了 48 个正式二进制文件和 `data/official/manifest.json` 的 SHA-256。[本地生成脚本](organizer/fmm_q/scripts/build_official.py)会把本次耗时和峰值内存写入清单，即使二进制内容相同，清单也可能无法通过原配置校验。需要重新生成或迁移评测机时，请在独立副本中按[维护手册](organizer/fmm_q/README.md)校准并重新冻结。
+
+### 下载、校验并解压（需已安装 GitHub CLI `gh`）
+
+先按 `SHA256SUMS.txt` 校验两个 ZIP，再解压到仓库根目录。若校验失败，不解压，保留下载目录供检查。
 
 **Windows PowerShell（在仓库根目录执行）**：
 ```powershell
-gh release download v1.0-final-data --repo TanPowasd/AVL-Final-Bench-Final --dir .release_tmp
-Expand-Archive -Path .release_tmp/fmm_q_official_data.zip -DestinationPath . -Force
-Expand-Archive -Path .release_tmp/mem_recall_hidden_data.zip -DestinationPath . -Force
-Remove-Item -Recurse -Force .release_tmp
+& {
+    $ErrorActionPreference = 'Stop'
+    gh release download v1.0-final-data --repo TanPowasd/AVL-Final-Bench-Final --dir .release_tmp
+    if ($LASTEXITCODE -ne 0) { throw 'Release 下载失败' }
+
+    $archives = 'fmm_q_official_data.zip', 'mem_recall_hidden_data.zip'
+    $lines = @(Get-Content -LiteralPath .release_tmp/SHA256SUMS.txt)
+    if ($lines.Count -ne $archives.Count) { throw 'SHA256SUMS.txt 条目数量不符' }
+    foreach ($name in $archives) {
+        $pattern = '^([0-9a-fA-F]{64})  ' + [regex]::Escape($name) + '$'
+        $entries = @($lines | Where-Object { $_ -cmatch $pattern })
+        if ($entries.Count -ne 1) { throw "SHA-256 校验项缺失或重复：$name" }
+        $path = Join-Path .release_tmp $name
+        $hash = (Get-FileHash -LiteralPath $path -Algorithm SHA256).Hash
+        if ($hash -ine $entries[0].Substring(0, 64)) { throw "SHA-256 不匹配：$name" }
+    }
+    foreach ($name in $archives) {
+        Expand-Archive -LiteralPath (Join-Path .release_tmp $name) -DestinationPath . -Force
+    }
+    Remove-Item -Recurse -Force .release_tmp
+}
 ```
 
-**Linux / macOS Bash（在仓库根目录执行）**：
+**Linux / macOS Bash（在仓库根目录执行，另需 `shasum` 与 `unzip`）**：
 ```bash
-gh release download v1.0-final-data --repo TanPowasd/AVL-Final-Bench-Final --dir .release_tmp
-unzip -o .release_tmp/fmm_q_official_data.zip -d .
-unzip -o .release_tmp/mem_recall_hidden_data.zip -d .
-rm -rf .release_tmp
+(
+    set -e
+    gh release download v1.0-final-data --repo TanPowasd/AVL-Final-Bench-Final --dir .release_tmp
+    cd .release_tmp
+    awk 'NF != 2 || length($1) != 64 || $1 ~ /[^[:xdigit:]]/ { exit 1 }
+         { count[$2]++ }
+         END { if (NR != 2 || count["fmm_q_official_data.zip"] != 1 ||
+                   count["mem_recall_hidden_data.zip"] != 1) exit 1 }' SHA256SUMS.txt
+    shasum -a 256 -c SHA256SUMS.txt
+    unzip -o fmm_q_official_data.zip -d ..
+    unzip -o mem_recall_hidden_data.zip -d ..
+    cd ..
+    rm -rf .release_tmp
+)
 ```
 
 > 仅修改单题代码或运行 `spar.py` 本地自测时，无需下载这两个大文件；仅在本地完整复现 `fmm_q` 或 `mem_recall` 正式评分时需要。
