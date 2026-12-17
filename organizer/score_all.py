@@ -569,16 +569,22 @@ def main() -> None:
     arena_only = bool(target_problems) and not any(p in SCORED_PROBLEMS for p in target_problems)
     results_dir = ORGANIZER_ROOT / "results"
     official_summary_path = results_dir / "summary.json"
+    official_arena_path = results_dir / "arena_summary.json"
     if ns.out:
         summary_path = ns.out
     elif arena_only:
         summary_path = results_dir / ("arena_summary.json" if official_summary else "practice_arena_summary.json")
     else:
         summary_path = official_summary_path if official_summary else results_dir / "practice_summary.json"
-    if not official_summary and summary_path.resolve() == official_summary_path.resolve():
+    resolved_summary_path = summary_path.resolve()
+    if not official_summary and resolved_summary_path in {
+        official_summary_path.resolve(), official_arena_path.resolve()
+    }:
         ap.error("练习汇总不能覆盖正式汇总")
-    if arena_only and summary_path.resolve() == official_summary_path.resolve():
+    if arena_only and resolved_summary_path == official_summary_path.resolve():
         ap.error("模型对抗赛道汇总不能覆盖算法总分正式汇总 summary.json")
+    if not arena_only and resolved_summary_path == official_arena_path.resolve():
+        ap.error("非模型对抗赛道汇总不能覆盖正式 arena_summary.json")
 
     if not ns.score_existing:
         if not ns.keep_existing:
@@ -705,8 +711,11 @@ def main() -> None:
         "provisional_problems": sorted(PROVISIONAL),
         "problems": summary_rows,
     }
-    if failures and summary_path.resolve() == official_summary_path.resolve():
-        summary_path = summary_path.with_name("failed_summary.json")
+    if failures:
+        if resolved_summary_path == official_summary_path.resolve():
+            summary_path = official_summary_path.with_name("failed_summary.json")
+        elif resolved_summary_path == official_arena_path.resolve():
+            summary_path = official_arena_path.with_name("failed_arena_summary.json")
     with tempfile.TemporaryDirectory(prefix="summary-", dir=summary_path.parent) as staging:
         staged_summary = Path(staging) / "summary.json"
         staged_summary.write_text(json.dumps(payload, ensure_ascii=False, indent=2, allow_nan=False) + "\n", encoding="utf-8")
